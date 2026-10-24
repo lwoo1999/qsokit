@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from goldenutil import GoldenCase
+from goldenutil import GoldenCase, same
 from qsokit.errors import ContractError
 from qsokit.sed.censoring import threshold_censor
 
@@ -43,7 +43,5 @@ def test_refuses_bad_threshold():
 def test_golden_threshold_censor():
     golden = GoldenCase("censoring_threshold__threshold_censor", "")
     for nsigma in (3.0, 5.0):
-        pd.testing.assert_frame_equal(
-            threshold_censor(_rows(), nsigma), golden("line_48_47"), check_exact=True
-        )
+        same(threshold_censor(_rows(), nsigma), golden("line_48_47"))
     golden.finish()

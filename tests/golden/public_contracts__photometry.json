@@ -56,10 +56,6 @@
                             "(self, /, *args, **kwargs)"
                           ],
                           [
-                            "SkyCoord",
-                            "(self, *args, copy=True, **kwargs)"
-                          ],
-                          [
                             "SourceId",
                             "(self, survey: 'Survey', key: 'str') -> None"
                           ],

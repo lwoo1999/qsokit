@@ -56,8 +56,8 @@ def test_golden_sdsswise():
         wide[f"{band}_profracflux"] = [0.9, 0.8, 0.7]
         wide[f"{band}_npix"] = [12.0, 12.0, 12.0]
     got = dedupe_matches(wide)
-    pd.testing.assert_frame_equal(got, golden("line_68_39"))
+    same(got, golden("line_68_39"))
     from qsokit.wise.sdsswise import matches_to_long
 
-    pd.testing.assert_frame_equal(matches_to_long(got), golden("line_71_56"))
+    same(matches_to_long(got), golden("line_71_56"))
     golden.finish()

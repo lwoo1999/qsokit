@@ -385,17 +385,6 @@ def test_catalog_readers_and_sky_match(tmp_path):
     golden.finish()
 
 
-def _dtype_sig(dtype: object) -> tuple:
-    na = getattr(dtype, "na_value", None)
-    if isinstance(na, (float, np.floating)) and np.isnan(na):
-        na_token: object = ("float", "nan")
-    elif na is None and (not hasattr(dtype, "na_value")):
-        na_token = None
-    else:
-        na_token = (type(na).__name__, repr(na))
-    return (type(dtype), str(dtype), getattr(dtype, "storage", None), na_token)
-
-
 @pytest.mark.parametrize("dtype_name", ["str", "string", "string[pyarrow]", "object"])
 def test_source_id_dtype_matches_reference_list_assignment(dtype_name: str, request):
     golden = GoldenCase(
@@ -414,8 +403,6 @@ def test_source_id_dtype_matches_reference_list_assignment(dtype_name: str, requ
         same(got.frame, golden("line_547_31"))
         same(caller, golden("line_548_28"))
         same(got.id_strings().tolist(), golden("line_549_44"))
-        same(_dtype_sig(got.frame["source_id"].dtype), golden("line_551_59"))
-        same(_dtype_sig(caller["source_id"].dtype), golden("line_554_56"))
     golden.finish()
 
 

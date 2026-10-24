@@ -28,20 +28,12 @@
                             "(img, iv, wcs, ra, dec) -> 'Stamp | None'"
                           ],
                           [
-                            "dataclass",
-                            "(cls=None, /, *, init=True, repr=True, eq=True, order=False, unsafe_hash=False, frozen=False, match_args=True, kw_only=False, slots=False, weakref_slot=False)"
-                          ],
-                          [
                             "lanczos3_upsample2",
                             "(psf: 'np.ndarray') -> 'np.ndarray'"
                           ],
                           [
                             "load_tile_band",
                             "(tile_dir: 'Path', tile: 'str', band: 'int', return_n: 'bool' = False)"
-                          ],
-                          [
-                            "map_coordinates",
-                            "(input, coordinates, output=None, order=3, mode='constant', cval=0.0, prefilter=True)"
                           ],
                           [
                             "measure_stamp",
@@ -72,16 +64,8 @@
                         "tag": "dict",
                         "items": [
                           [
-                            "Path",
-                            "(self, *args, **kwargs)"
-                          ],
-                          [
                             "Stamp",
                             "(self, img: 'np.ndarray', iv: 'np.ndarray', x: 'float', y: 'float', wcs: 'WCS', x0: 'int', y0: 'int') -> None"
-                          ],
-                          [
-                            "WCS",
-                            "(self, header=None, fobj=None, key=' ', minerr=0.0, relax=True, naxis=None, keysel=None, colsel=None, fix=True, translate_units='', _do_set=True, preserve_units=False)"
                           ]
                         ]
                       }

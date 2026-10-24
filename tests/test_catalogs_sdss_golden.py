@@ -1,7 +1,6 @@
 """Frozen numerical contracts for catalogs_sdss."""
 
 import numpy as np
-import pandas as pd
 import pytest
 from astropy.table import Table
 
@@ -22,7 +21,7 @@ def test_parent_matches(tmp_path, optional, request):
         table["LOGLEDD_RATIO"] = [-0.2, 0.0, np.nan]
         table.write(ws, overwrite=True)
     got = new.load_sdss_parent(lyke, ws).frame
-    pd.testing.assert_frame_equal(got, golden("line_26_39"), check_exact=True)
+    same(got, golden("line_26_39"))
     for name in got:
         a = got[name].to_numpy()
         same(a.dtype, golden("line_29_26"))

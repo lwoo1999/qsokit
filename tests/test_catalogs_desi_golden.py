@@ -1,7 +1,6 @@
 """Frozen numerical contracts for catalogs_desi."""
 
 import numpy as np
-import pandas as pd
 import pytest
 from astropy.table import Table
 
@@ -24,15 +23,14 @@ def test_parent_matches(tmp_path, optional, request):
         table.remove_column("LOGLEDD_RATIO")
     table.write(path, overwrite=True)
     got = new.load_desi_parent(path, log_l3000_min=golden("line_31_51")).frame
-    pd.testing.assert_frame_equal(got, golden("line_33_39"), check_exact=True)
+    same(got, golden("line_33_39"))
     for name in got:
         a = got[name].to_numpy()
         same(a.dtype, golden("line_36_26"))
-        assert (
-            np.array_equal(a, golden("line_38_30"), equal_nan=True)
-            if a.dtype.kind == "f"
-            else np.array_equal(a, golden("line_40_35"))
-        )
+        if a.dtype.kind == "f":
+            same(a, golden("line_38_30"))
+        else:
+            same(a, golden("line_40_35"))
     golden.finish()
 
 

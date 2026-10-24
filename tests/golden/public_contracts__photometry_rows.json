@@ -32,10 +32,6 @@
                             "(rec, *names)"
                           ],
                           [
-                            "dataclass",
-                            "(cls=None, /, *, init=True, repr=True, eq=True, order=False, unsafe_hash=False, frozen=False, match_args=True, kw_only=False, slots=False, weakref_slot=False)"
-                          ],
-                          [
                             "load_desi_bl_w12_by_id",
                             "(path: 'Path', source_ids) -> 'DesiW12Rows'"
                           ],
@@ -92,20 +88,12 @@
                             "(self, source_id: 'np.ndarray', w1: 'np.ndarray', w1_err: 'np.ndarray', w2: 'np.ndarray', w2_err: 'np.ndarray', raw_multiplicity: 'np.ndarray') -> None"
                           ],
                           [
-                            "Path",
-                            "(self, *args, **kwargs)"
-                          ],
-                          [
                             "SdssRows",
                             "(self, source_id: 'np.ndarray', psfflux: 'np.ndarray', psfflux_ivar: 'np.ndarray', extinction: 'np.ndarray', w1_flux: 'np.ndarray', w1_ivar: 'np.ndarray', w2_flux: 'np.ndarray', w2_ivar: 'np.ndarray', raw_multiplicity: 'np.ndarray') -> None"
                           ],
                           [
                             "SourceId",
                             "(self, survey: 'Survey', key: 'str') -> None"
-                          ],
-                          [
-                            "defaultdict",
-                            "(self, /, *args, **kwargs)"
                           ]
                         ]
                       }

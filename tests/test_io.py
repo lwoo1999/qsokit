@@ -152,7 +152,7 @@ def test_reference_io_equivalence(tmp_path):
     )
     ours_pq = tmp_path / "ours.parquet"
     write_parquet_atomic(ours_pq, frame)
-    pd.testing.assert_frame_equal(pd.read_parquet(ours_pq), golden("line_166_60"))
+    same(pd.read_parquet(ours_pq), golden("line_166_60"))
     golden.finish()
 
 

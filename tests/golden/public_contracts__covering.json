@@ -32,10 +32,6 @@
                             "(l_dust_1to3, log_l5100) -> 'np.ndarray'"
                           ],
                           [
-                            "lsq_linear",
-                            "(A, b, bounds=(-inf, inf), method='trf', tol=1e-10, lsq_solver=None, lsmr_tol=None, max_iter=None, verbose=0, *, lsmr_maxiter=None)"
-                          ],
-                          [
                             "residual_cf_k",
                             "(logcf, log_l5100, z, log_mbh)"
                           ]

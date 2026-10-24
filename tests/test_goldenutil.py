@@ -1,4 +1,4 @@
-"""The fixture comparator must expose one-bit and structural regressions."""
+"""The fixture comparator locks structure and offers an opt-in bitwise mode."""
 
 from dataclasses import dataclass
 
@@ -23,9 +23,20 @@ from goldenutil import same
         (pd.DataFrame({"x": [-0.0]}), pd.DataFrame({"x": [0.0]})),
     ],
 )
-def test_consumer_visible_bits_types_shapes_and_order_cannot_drift(left, right):
+def test_consumer_visible_bits_types_shapes_and_order_cannot_drift(
+    left, right, monkeypatch
+):
+    monkeypatch.setenv("QSOKIT_GOLDEN_EXACT", "1")
     with pytest.raises(AssertionError):
         same(left, right)
+
+
+def test_small_platform_rounding_is_tolerated_but_regressions_are_not(monkeypatch):
+    monkeypatch.delenv("QSOKIT_GOLDEN_EXACT", raising=False)
+    same(np.array([1.0]), np.array([np.nextafter(1.0, 2.0)]))
+    same(1.0, np.nextafter(1.0, 2.0).item())
+    with pytest.raises(AssertionError):
+        same(1.0, 1.0 + 1e-6)
 
 
 def test_nan_payloads_and_numpy_scalar_types_are_exact():

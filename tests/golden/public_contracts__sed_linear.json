@@ -44,10 +44,6 @@
                             "(source_id: 'SourceId | str', *, z: 'float', optical: 'tuple[BandMeasurement, ...]' = (), w12: 'tuple[BandMeasurement, ...]' = (), w34: 'tuple[BandMeasurement, ...]' = (), w34_source: 'str' = 'allwise_dn') -> 'SourcePhotometry'"
                           ],
                           [
-                            "dataclass",
-                            "(cls=None, /, *, init=True, repr=True, eq=True, order=False, unsafe_hash=False, frozen=False, match_args=True, kw_only=False, slots=False, weakref_slot=False)"
-                          ],
-                          [
                             "desi_bl_vega_to_jy",
                             "(mag, mag_err, *, band_idx: 'int')"
                           ],

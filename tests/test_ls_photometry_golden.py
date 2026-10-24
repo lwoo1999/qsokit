@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from goldenutil import GoldenCase
+from goldenutil import GoldenCase, same, same_frame
 from qsokit.errors import ContractError
 from qsokit.sed.ls_photometry import ls_dr9_photometry
 
@@ -46,13 +46,10 @@ def test_same_ls_identity_is_bitwise_equal_to_production_converters(
     )
     row = ls_row(release, flux_w3=w3_flux)
     got = ls_dr9_photometry(pd.DataFrame([row]), include_ls_w4=include_w4)
-    pd.testing.assert_frame_equal(
-        got, golden("line_81_39"), check_exact=True, check_dtype=False
-    )
+    same_frame(got, golden("line_81_39"), check_dtype=False)
     for col in ("fnu_jy", "sigma_stat_jy", "cal_frac", "limit_nsigma"):
-        np.testing.assert_array_equal(
-            got[col].to_numpy(float).view(np.uint64), golden("line_85_12")
-        )
+        expected = golden("line_85_12")
+        same(got[col].to_numpy(float), expected.view(np.float64))
     golden.finish()
 
 

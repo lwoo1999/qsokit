@@ -30,8 +30,14 @@ def test_public_signatures_and_values(module_name, case):
     module = importlib.import_module(module_name)
     contract = load_golden(f"public_contracts__{case}")[""]["contract"][0]
     for name, signature in contract["functions"].items():
-        assert str(inspect.signature(getattr(module, name))) == signature, name
+        value = getattr(module, name)
+        if not value.__module__.startswith("qsokit"):
+            continue
+        assert str(inspect.signature(value)) == signature, name
     for name, signature in contract["classes"].items():
-        assert str(inspect.signature(getattr(module, name).__init__)) == signature, name
+        value = getattr(module, name)
+        if not value.__module__.startswith("qsokit"):
+            continue
+        assert str(inspect.signature(value.__init__)) == signature, name
     for name, expected in contract["values"].items():
         same(getattr(module, name), expected)

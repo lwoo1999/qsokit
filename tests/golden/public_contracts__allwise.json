@@ -40,10 +40,6 @@
                             "(chunk_dir: 'Path', index: 'int') -> 'dict[str, Path]'"
                           ],
                           [
-                            "dataclass",
-                            "(cls=None, /, *, init=True, repr=True, eq=True, order=False, unsafe_hash=False, frozen=False, match_args=True, kw_only=False, slots=False, weakref_slot=False)"
-                          ],
-                          [
                             "default_maxrec",
                             "(n_sources: 'int') -> 'int'"
                           ],
@@ -108,10 +104,6 @@
                         "tag": "dict",
                         "items": [
                           [
-                            "BytesIO",
-                            "(self, /, *args, **kwargs)"
-                          ],
-                          [
                             "ContractError",
                             "(self, /, *args, **kwargs)"
                           ],
@@ -120,20 +112,8 @@
                             "(self, *, async_url: 'str' = 'https://irsa.ipac.caltech.edu/TAP/async')"
                           ],
                           [
-                            "Path",
-                            "(self, *args, **kwargs)"
-                          ],
-                          [
-                            "SkyCoord",
-                            "(self, *args, copy=True, **kwargs)"
-                          ],
-                          [
                             "SourceId",
                             "(self, survey: 'Survey', key: 'str') -> None"
-                          ],
-                          [
-                            "Table",
-                            "(self, data=None, masked=False, names=None, dtype=None, meta=None, copy=True, rows=None, copy_indices=True, units=None, descriptions=None, **kwargs)"
                           ],
                           [
                             "TapJob",
