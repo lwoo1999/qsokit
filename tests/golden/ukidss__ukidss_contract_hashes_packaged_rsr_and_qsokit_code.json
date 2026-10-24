@@ -1,0 +1,321 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_114_24",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "kind",
+                    "photometry_cal_version",
+                    "error_policy",
+                    "n_param",
+                    "include_cal",
+                    "bounds_lb",
+                    "bounds_ub",
+                    "initial_params",
+                    "temp_starts",
+                    "code_files",
+                    "templates",
+                    "rsr_packaged",
+                    "rsr_data",
+                    "ukidss_bands",
+                    "ukidss_zp_jy",
+                    "ukidss_a_over_ebv",
+                    "ukidss_cal_frac",
+                    "ukidss_rsr_sha256"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_116_23",
+            {
+              "tag": "list",
+              "items": [
+                "sed_model_ukidss_v2",
+                {
+                  "tag": "list",
+                  "items": [
+                    "ukidss_y",
+                    "ukidss_j",
+                    "ukidss_h",
+                    "ukidss_k"
+                  ]
+                },
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "ukidss_y",
+                      {
+                        "tag": "float",
+                        "bits": "409fa80000000000"
+                      }
+                    ],
+                    [
+                      "ukidss_j",
+                      {
+                        "tag": "float",
+                        "bits": "4097e80000000000"
+                      }
+                    ],
+                    [
+                      "ukidss_h",
+                      {
+                        "tag": "float",
+                        "bits": "408fd80000000000"
+                      }
+                    ],
+                    [
+                      "ukidss_k",
+                      {
+                        "tag": "float",
+                        "bits": "4083b80000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "ukidss_y",
+                      {
+                        "tag": "float",
+                        "bits": "3ff2147ae147ae14"
+                      }
+                    ],
+                    [
+                      "ukidss_j",
+                      {
+                        "tag": "float",
+                        "bits": "3febd70a3d70a3d7"
+                      }
+                    ],
+                    [
+                      "ukidss_h",
+                      {
+                        "tag": "float",
+                        "bits": "3fe147ae147ae148"
+                      }
+                    ],
+                    [
+                      "ukidss_k",
+                      {
+                        "tag": "float",
+                        "bits": "3fd6666666666666"
+                      }
+                    ]
+                  ]
+                },
+                null,
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "ukidss_y",
+                      "534ff59415c70e8d7e5d081b2095714e8f577ed2eb9a75b2c63357a27ecd6a81"
+                    ],
+                    [
+                      "ukidss_j",
+                      "6cbcd396b4f1df2dcbb31a2456ec0cdc0ee9b7947615a3dcdb723fe5d09960ac"
+                    ],
+                    [
+                      "ukidss_h",
+                      "709e769eacd6a7287d1c59e3b67c8d411f1fe67ce6d6a4de3e9be2049fa8443d"
+                    ],
+                    [
+                      "ukidss_k",
+                      "c127bf54a9fd789b83407f4f127bd932cb374303786258b51f7c11b964382cb9"
+                    ]
+                  ]
+                },
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "model/smc",
+                      "136d8e863d3f0971bdd32f6d029c32ecaae75e0359ebd95fc6fc3d0a66f31282"
+                    ],
+                    [
+                      "model/disk",
+                      "a4ab43164f3489c2a43e836ee58ddc21fd2759f97f26188c0f7ba3bb69f1d270"
+                    ],
+                    [
+                      "model/dust/wavelength.csv",
+                      "99e73c51adbf0cc22d5771ddac3c8a5016a4b201e35bee2bc55c8e3d9da98c9c"
+                    ],
+                    [
+                      "model/dust/model1.csv",
+                      "f787b31911c007aa5e45edefab21f86f224fb42afbe57e3a1b6bcecbef44f923"
+                    ],
+                    [
+                      "model/dust/model2.csv",
+                      "a547d159ee2bb14eefdf1105720dd189eb0edc4497793a0205a5dc74dfaa13e3"
+                    ],
+                    [
+                      "model/dust/model3.csv",
+                      "fb42871aa254da790c69c3316c758bbd0ad5f5f63fd4248518a1a645bf1ebf1d"
+                    ]
+                  ]
+                },
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "assets/rsr/bass-g.txt",
+                      "6e42218fac15b94b9797d0fdb299f86cf3207362b341b782a1aa15a4cd75b8e0"
+                    ],
+                    [
+                      "assets/rsr/bass-r.txt",
+                      "6794fcb4d14b69a493f54e5717f5fc1a82c16e755ce2b1706b98e5b8d1e4d2f0"
+                    ],
+                    [
+                      "assets/rsr/kpzdccdcorr3.txt",
+                      "28bc8dcbd37ebe03a1dfd761679efe89e6556dc715852bfdb177b3db56c27c3e"
+                    ]
+                  ]
+                },
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "data/rsr/U",
+                      "22969750e6b9503f2d0ea6b574aab320adae83dfb77da2c080a501c98bebf7f4"
+                    ],
+                    [
+                      "data/rsr/G",
+                      "327b6609ae8739088e065ad520ca5e916366d68c71ea3a3683e9ab37c60e79d3"
+                    ],
+                    [
+                      "data/rsr/R",
+                      "9597f19e6d11eded08c3f941a20d0d7a90e910de86065eb09bd06c8b3fe5949c"
+                    ],
+                    [
+                      "data/rsr/I",
+                      "ad24041ec8564b65f3b884b9fb49c7dff0b2bb917155bdeb061c3a018b36f1fc"
+                    ],
+                    [
+                      "data/rsr/Z",
+                      "d85113719e69095e4197e8534c5e17ad7963474904b36c099b062045d1e6f957"
+                    ],
+                    [
+                      "data/rsr/decam/g",
+                      "35936fc027e8e88576c863ac9fe329fb13d0422c57552120dcee0543bf9bca3f"
+                    ],
+                    [
+                      "data/rsr/decam/r",
+                      "15c0d56823563a9829233a70d19a229593d7eb516560177dabbfd8a93d083956"
+                    ],
+                    [
+                      "data/rsr/decam/z",
+                      "c5e6ab3c3806b0a058bfb97bd4758a4b30ade19096e3085231edf1a2ddbba96e"
+                    ],
+                    [
+                      "data/rsr/W1",
+                      "871b97c5e9b063d5f1fccf24fa19445148e3b070ec779a05b70ea68fc57bf06b"
+                    ],
+                    [
+                      "data/rsr/W2",
+                      "9838f5f35fe19d51161bd8dc6bcecbf981c520069c0cb030408307f9a90c0a65"
+                    ],
+                    [
+                      "data/rsr/W3",
+                      "366926ac3833a5fe4edd016dabe59c71c9595d39636878a334160f75c306caf9"
+                    ],
+                    [
+                      "data/rsr/W4",
+                      "10c33b865a0a23371e0bd137653af1fc42c85844f43d56faf1fa875b5b317b54"
+                    ]
+                  ]
+                },
+                "v20260914",
+                "prepare stores sigma_stat and optional cal_frac separately; the fitter must declare whether chi2 uses sigma_stat or hypot(sigma_stat, cal_frac*|fnu_jy|). Do not mix here. Default include_cal=True uses hypot(sigma_stat, cal_frac*|fnu_jy|); chi2_stat is sigma_stat only at the same best-fit parameters. Signed flux enters the Gaussian residual; no log, clip, or UL. ok requires optimizer success, finite params/prediction/derived, and Ldust>0. ndof/jac diagnostics and temperature bounds are not gates. Censored W3/W4 bands (upper_limit, blend_upper) enter only through -2 log Phi (sed.censoring); chi2 sums Gaussian bands only and the censored terms are reported separately as cens_deviance.",
+                5,
+                true,
+                {
+                  "tag": "list",
+                  "items": [
+                    "-inf",
+                    "500",
+                    "-inf",
+                    "-inf",
+                    "-inf"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "+inf",
+                    "2000",
+                    "+inf",
+                    "0.5",
+                    "+inf"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "45.698970004336019",
+                    "1500",
+                    "45.698970004336019",
+                    "-0.20000000000000001",
+                    "46"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "1000",
+                    "1500"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_117_38",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "sed/hc.py",
+                    "sed/models.py",
+                    "sed/linear_fit.py",
+                    "sed/photon.py",
+                    "constants.py"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_119_41",
+            {
+              "tag": "list",
+              "items": [
+                "e7b5ebefc94934cfe84d3349bf33f590415ed942ed432e1d10d8b31219d15b6b",
+                "c5090c6ea938e3926c1bc7f4c5aca45451098065258877db11037125b5e3c3dd",
+                "20c093bf5729bf543fe6d7729dde3254dd753df22d42a141ea0a0a40cedfa34e",
+                "50cf26f488c856b766694fefeb43589a25872f023697c159bc76eb95e0fadcb5",
+                "2a87143d4bd2049da05548a24cc3d6616600a94d3050815ef29cf7b9b147661b"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

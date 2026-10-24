@@ -1,0 +1,288 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_43_18",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_44_15",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0001"
+                }
+              ]
+            }
+          ],
+          [
+            "line_47_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3feb76018674aac8"
+                }
+              ]
+            }
+          ],
+          [
+            "line_52_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "mean",
+                      {
+                        "tag": "float",
+                        "bits": "400decc84d103ac8"
+                      }
+                    ],
+                    [
+                      "A",
+                      {
+                        "tag": "float",
+                        "bits": "400814a2b035aa7b"
+                      }
+                    ],
+                    [
+                      "B",
+                      {
+                        "tag": "float",
+                        "bits": "400ac3f5ea3a1eac"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_56_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "dict",
+                      "items": [
+                        [
+                          "noise",
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          }
+                        ],
+                        [
+                          "sigma_lognormal",
+                          {
+                            "tag": "float",
+                            "bits": "3fe3333333333333"
+                          }
+                        ],
+                        [
+                          "true_mean",
+                          {
+                            "tag": "float",
+                            "bits": "3ff21f062d59bc75"
+                          }
+                        ],
+                        [
+                          "true_median",
+                          {
+                            "tag": "float",
+                            "bits": "3fef7150df78f463"
+                          }
+                        ],
+                        [
+                          "mean_rel_bias_vs_target",
+                          {
+                            "tag": "float",
+                            "bits": "be271170b0000000"
+                          }
+                        ],
+                        [
+                          "mean_rel_bias_vs_mean",
+                          {
+                            "tag": "float",
+                            "bits": "be271170b0000000"
+                          }
+                        ],
+                        [
+                          "mean_rel_scatter",
+                          {
+                            "tag": "float",
+                            "bits": "3fca52d86f85231e"
+                          }
+                        ],
+                        [
+                          "A_rel_bias_vs_target",
+                          {
+                            "tag": "float",
+                            "bits": "be271170d0000000"
+                          }
+                        ],
+                        [
+                          "A_rel_bias_vs_mean",
+                          {
+                            "tag": "float",
+                            "bits": "bfc0f39beba152dc"
+                          }
+                        ],
+                        [
+                          "A_rel_scatter",
+                          {
+                            "tag": "float",
+                            "bits": "3fbf4ba55531ca6a"
+                          }
+                        ],
+                        [
+                          "B_rel_bias_vs_target",
+                          {
+                            "tag": "float",
+                            "bits": "be271170e0000000"
+                          }
+                        ],
+                        [
+                          "B_rel_bias_vs_mean",
+                          {
+                            "tag": "float",
+                            "bits": "bfd0e1defda8d920"
+                          }
+                        ],
+                        [
+                          "B_rel_scatter",
+                          {
+                            "tag": "float",
+                            "bits": "3f9ab96b640eaa40"
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "dict",
+                      "items": [
+                        [
+                          "noise",
+                          {
+                            "tag": "float",
+                            "bits": "3fc999999999999a"
+                          }
+                        ],
+                        [
+                          "sigma_lognormal",
+                          {
+                            "tag": "float",
+                            "bits": "3fe3333333333333"
+                          }
+                        ],
+                        [
+                          "true_mean",
+                          {
+                            "tag": "float",
+                            "bits": "3ff027fdfb375fc4"
+                          }
+                        ],
+                        [
+                          "true_median",
+                          {
+                            "tag": "float",
+                            "bits": "3fe982730dd7b841"
+                          }
+                        ],
+                        [
+                          "mean_rel_bias_vs_target",
+                          {
+                            "tag": "float",
+                            "bits": "3fa2e7fbca2c4d20"
+                          }
+                        ],
+                        [
+                          "mean_rel_bias_vs_mean",
+                          {
+                            "tag": "float",
+                            "bits": "3fa2e7fbca2c4d20"
+                          }
+                        ],
+                        [
+                          "mean_rel_scatter",
+                          {
+                            "tag": "float",
+                            "bits": "3fba8956661f108d"
+                          }
+                        ],
+                        [
+                          "A_rel_bias_vs_target",
+                          {
+                            "tag": "float",
+                            "bits": "3fc648f31ccca510"
+                          }
+                        ],
+                        [
+                          "A_rel_bias_vs_mean",
+                          {
+                            "tag": "float",
+                            "bits": "bfb2b5d635a02858"
+                          }
+                        ],
+                        [
+                          "A_rel_scatter",
+                          {
+                            "tag": "float",
+                            "bits": "3fbbd50366d66a67"
+                          }
+                        ],
+                        [
+                          "B_rel_bias_vs_target",
+                          {
+                            "tag": "float",
+                            "bits": "3fb709cd71d494c0"
+                          }
+                        ],
+                        [
+                          "B_rel_bias_vs_mean",
+                          {
+                            "tag": "float",
+                            "bits": "bfb76206fc557d58"
+                          }
+                        ],
+                        [
+                          "B_rel_scatter",
+                          {
+                            "tag": "float",
+                            "bits": "3fbfe9d04ddb339a"
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

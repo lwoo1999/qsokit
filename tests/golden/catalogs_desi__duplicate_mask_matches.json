@@ -1,0 +1,197 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "False-0.1",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_90_24",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dtype",
+                  "value": "|b1"
+                }
+              ]
+            }
+          ],
+          [
+            "line_91_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "False-2.0",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_90_24",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dtype",
+                  "value": "|b1"
+                }
+              ]
+            }
+          ],
+          [
+            "line_91_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0001"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "False-3.0",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_90_24",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dtype",
+                  "value": "|b1"
+                }
+              ]
+            }
+          ],
+          [
+            "line_91_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0002"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "True-0.1",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_90_24",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dtype",
+                  "value": "|b1"
+                }
+              ]
+            }
+          ],
+          [
+            "line_91_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0003"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "True-2.0",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_90_24",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dtype",
+                  "value": "|b1"
+                }
+              ]
+            }
+          ],
+          [
+            "line_91_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0004"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "True-3.0",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_90_24",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dtype",
+                  "value": "|b1"
+                }
+              ]
+            }
+          ],
+          [
+            "line_91_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0005"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

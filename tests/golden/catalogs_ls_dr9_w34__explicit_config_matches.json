@@ -1,0 +1,81 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_150_56",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "desi_parquet",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/tractor.parquet"
+                      }
+                    ],
+                    [
+                      "desi_parent_map",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/mapping.parquet"
+                      }
+                    ],
+                    [
+                      "sdss_north",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/north.fits"
+                      }
+                    ],
+                    [
+                      "sdss_south",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/south.fits"
+                      }
+                    ],
+                    [
+                      "dr16q",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/dr16q.fits"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_153_68",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "missing ls_dr9.desi_parquet: <tmp>/missing"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

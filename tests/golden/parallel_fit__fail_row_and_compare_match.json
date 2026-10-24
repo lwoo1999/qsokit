@@ -1,0 +1,133 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_67_28",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "source_id",
+                      "sdss:7167-56604-12"
+                    ],
+                    [
+                      "status",
+                      "worker_error"
+                    ],
+                    [
+                      "success",
+                      false
+                    ],
+                    [
+                      "nband",
+                      2
+                    ],
+                    [
+                      "n_optical",
+                      1
+                    ],
+                    [
+                      "n_ir",
+                      1
+                    ],
+                    [
+                      "ndof",
+                      -3
+                    ],
+                    [
+                      "include_cal",
+                      true
+                    ],
+                    [
+                      "dust_model",
+                      -1
+                    ],
+                    [
+                      "optimizer_status",
+                      -1
+                    ],
+                    [
+                      "worker_ok",
+                      false
+                    ],
+                    [
+                      "error_policy",
+                      "prepare stores sigma_stat and optional cal_frac separately; the fitter must declare whether chi2 uses sigma_stat or hypot(sigma_stat, cal_frac*|fnu_jy|). Do not mix here. Default include_cal=True uses hypot(sigma_stat, cal_frac*|fnu_jy|); chi2_stat is sigma_stat only at the same best-fit parameters. Signed flux enters the Gaussian residual; no log, clip, or UL. ok requires optimizer success, finite params/prediction/derived, and Ldust>0. ndof/jac diagnostics and temperature bounds are not gates. Censored W3/W4 bands (upper_limit, blend_upper) enter only through -2 log Phi (sed.censoring); chi2 sums Gaussian bands only and the censored terms are reported separately as cens_deviance."
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_68_34",
+            {
+              "tag": "list",
+              "items": [
+                "RuntimeError: trial"
+              ]
+            }
+          ],
+          [
+            "line_103_54",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "n_source",
+                      1
+                    ],
+                    [
+                      "n_compared",
+                      1
+                    ],
+                    [
+                      "order_match",
+                      true
+                    ],
+                    [
+                      "n_mismatch",
+                      0
+                    ],
+                    [
+                      "mismatches",
+                      {
+                        "tag": "list",
+                        "items": []
+                      }
+                    ],
+                    [
+                      "rtol",
+                      {
+                        "tag": "float",
+                        "bits": "3e45798ee2308c3a"
+                      }
+                    ],
+                    [
+                      "atol",
+                      {
+                        "tag": "float",
+                        "bits": "3ddb7cdfd9d7bdbb"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

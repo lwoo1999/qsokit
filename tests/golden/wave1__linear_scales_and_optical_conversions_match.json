@@ -1,0 +1,539 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_145_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "float",
+                      "bits": "3e94c5db512a0039"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "float",
+                      "bits": "3e870e8e6e97f2bf"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "unWISE catalog scale is only defined for W1/W2"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "unWISE catalog scale is only defined for W1/W2"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_146_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "float",
+                      "bits": "3ec0622d09f0124b"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "float",
+                      "bits": "3ec6d6d36d3c6604"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "float",
+                      "bits": "3ec0c3bbdb46b041"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "AllWISE band_idx 4 not in 0..3"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_148_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "array",
+                      "key": "a0000"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_149_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "array",
+                      "key": "a0001"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_152_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "array",
+                      "key": "a0002"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_153_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        {
+                          "tag": "array",
+                          "key": "a0003"
+                        },
+                        {
+                          "tag": "array",
+                          "key": "a0004"
+                        },
+                        {
+                          "tag": "array",
+                          "key": "a0005"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_161_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        {
+                          "tag": "scalar",
+                          "array": {
+                            "tag": "array",
+                            "key": "a0006"
+                          }
+                        },
+                        {
+                          "tag": "array",
+                          "key": "a0007"
+                        },
+                        {
+                          "tag": "scalar",
+                          "array": {
+                            "tag": "array",
+                            "key": "a0008"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_169_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "DESI optical band 'u' not in g/r/z"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_173_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "bass_mzls"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_174_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "unknown LS release 0 from ls_id=3"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_175_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    true
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_184_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        {
+                          "tag": "record",
+                          "name": "BandMeasurement",
+                          "fields": [
+                            [
+                              "band",
+                              "sdss_u"
+                            ],
+                            [
+                              "fnu_jy",
+                              {
+                                "tag": "float",
+                                "bits": "3ed2ff3ea2365762"
+                              }
+                            ],
+                            [
+                              "sigma_stat_jy",
+                              {
+                                "tag": "float",
+                                "bits": "3eb807926d59f003"
+                              }
+                            ],
+                            [
+                              "cal_version",
+                              "sdss_ab_nmgy_v20260914"
+                            ],
+                            [
+                              "source",
+                              "dr16q_psfflux"
+                            ],
+                            [
+                              "kind",
+                              "gaussian"
+                            ],
+                            [
+                              "cal_frac",
+                              {
+                                "tag": "float",
+                                "bits": "3f8ba5e353f7ced9"
+                              }
+                            ],
+                            [
+                              "ph_qual",
+                              null
+                            ],
+                            [
+                              "cc_flag",
+                              null
+                            ],
+                            [
+                              "limit_nsigma",
+                              null
+                            ]
+                          ]
+                        },
+                        {
+                          "tag": "record",
+                          "name": "BandMeasurement",
+                          "fields": [
+                            [
+                              "band",
+                              "sdss_i"
+                            ],
+                            [
+                              "fnu_jy",
+                              {
+                                "tag": "float",
+                                "bits": "3ef064e035814234"
+                              }
+                            ],
+                            [
+                              "sigma_stat_jy",
+                              {
+                                "tag": "float",
+                                "bits": "3ec064e035814234"
+                              }
+                            ],
+                            [
+                              "cal_version",
+                              "sdss_ab_nmgy_v20260914"
+                            ],
+                            [
+                              "source",
+                              "dr16q_psfflux"
+                            ],
+                            [
+                              "kind",
+                              "gaussian"
+                            ],
+                            [
+                              "cal_frac",
+                              {
+                                "tag": "float",
+                                "bits": "3f826e978d4fdf3b"
+                              }
+                            ],
+                            [
+                              "ph_qual",
+                              null
+                            ],
+                            [
+                              "cc_flag",
+                              null
+                            ],
+                            [
+                              "limit_nsigma",
+                              null
+                            ]
+                          ]
+                        },
+                        {
+                          "tag": "record",
+                          "name": "BandMeasurement",
+                          "fields": [
+                            [
+                              "band",
+                              "sdss_z"
+                            ],
+                            [
+                              "fnu_jy",
+                              {
+                                "tag": "float",
+                                "bits": "3ef391fb4ae2c776"
+                              }
+                            ],
+                            [
+                              "sigma_stat_jy",
+                              {
+                                "tag": "float",
+                                "bits": "3eb62425abdd2920"
+                              }
+                            ],
+                            [
+                              "cal_version",
+                              "sdss_ab_nmgy_v20260914"
+                            ],
+                            [
+                              "source",
+                              "dr16q_psfflux"
+                            ],
+                            [
+                              "kind",
+                              "gaussian"
+                            ],
+                            [
+                              "cal_frac",
+                              {
+                                "tag": "float",
+                                "bits": "3f8ba5e353f7ced9"
+                              }
+                            ],
+                            [
+                              "ph_qual",
+                              null
+                            ],
+                            [
+                              "cc_flag",
+                              null
+                            ],
+                            [
+                              "limit_nsigma",
+                              null
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_199_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "float",
+                      "bits": "3fb9ba4957373fec"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

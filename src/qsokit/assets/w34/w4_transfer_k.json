@@ -1,0 +1,11 @@
+{
+  "band": "w4",
+  "execution": "provisional_review_required",
+  "scientific_acceptance": false,
+  "K": 0.9098448921610497,
+  "sigma_K_shared_systematic": 0.0029526838491061936,
+  "frozen_A2_A3": "FAILED",
+  "held_out_T1_T3": "passed",
+  "provenance": "AllWISE-transfer K for the pooled W4 core, fit on an SDSS/DESI quasar sample. Provisional: use only with that caveat.",
+  "w3_note": "No W3 image-photometry K is packaged. W3 image fluxes are returned unscaled (k_w3 = 1)."
+}

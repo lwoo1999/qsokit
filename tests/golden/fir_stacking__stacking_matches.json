@@ -1,0 +1,532 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_101_28",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "250um",
+                      "hatlas/PSF250_fromNeptune_wcs.fits"
+                    ],
+                    [
+                      "350um",
+                      "hatlas/PSF350_fromNeptune_wcs.fits"
+                    ],
+                    [
+                      "500um",
+                      "hatlas/PSF500_fromNeptune_wcs.fits"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_103_34",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "pixscale",
+                      {
+                        "tag": "float",
+                        "bits": "4008000000000000"
+                      }
+                    ],
+                    [
+                      "fwhm",
+                      {
+                        "tag": "float",
+                        "bits": "4026cccccccccccd"
+                      }
+                    ],
+                    [
+                      "kind",
+                      "pacs"
+                    ]
+                  ]
+                },
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "pixscale",
+                      {
+                        "tag": "float",
+                        "bits": "4010000000000000"
+                      }
+                    ],
+                    [
+                      "fwhm",
+                      {
+                        "tag": "float",
+                        "bits": "402b666666666666"
+                      }
+                    ],
+                    [
+                      "kind",
+                      "pacs"
+                    ]
+                  ]
+                },
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "pixscale",
+                      {
+                        "tag": "float",
+                        "bits": "4018000000000000"
+                      }
+                    ],
+                    [
+                      "fwhm",
+                      {
+                        "tag": "float",
+                        "bits": "403219999999999a"
+                      }
+                    ],
+                    [
+                      "kind",
+                      "spire"
+                    ]
+                  ]
+                },
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "pixscale",
+                      {
+                        "tag": "float",
+                        "bits": "4020000000000000"
+                      }
+                    ],
+                    [
+                      "fwhm",
+                      {
+                        "tag": "float",
+                        "bits": "4039333333333333"
+                      }
+                    ],
+                    [
+                      "kind",
+                      "spire"
+                    ]
+                  ]
+                },
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "pixscale",
+                      {
+                        "tag": "float",
+                        "bits": "4028000000000000"
+                      }
+                    ],
+                    [
+                      "fwhm",
+                      {
+                        "tag": "float",
+                        "bits": "4042266666666666"
+                      }
+                    ],
+                    [
+                      "kind",
+                      "spire"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_104_66",
+            {
+              "tag": "list",
+              "items": [
+                101,
+                75,
+                51,
+                39,
+                25
+              ]
+            }
+          ],
+          [
+            "line_109_42",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_115_43",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0001"
+                }
+              ]
+            }
+          ],
+          [
+            "line_116_41",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0002"
+                }
+              ]
+            }
+          ],
+          [
+            "line_120_45",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "flux",
+                      {
+                        "tag": "scalar",
+                        "array": {
+                          "tag": "array",
+                          "key": "a0003"
+                        }
+                      }
+                    ],
+                    [
+                      "flux_err",
+                      {
+                        "tag": "scalar",
+                        "array": {
+                          "tag": "array",
+                          "key": "a0004"
+                        }
+                      }
+                    ],
+                    [
+                      "flux_raw",
+                      {
+                        "tag": "scalar",
+                        "array": {
+                          "tag": "array",
+                          "key": "a0005"
+                        }
+                      }
+                    ],
+                    [
+                      "bg_per_pix",
+                      {
+                        "tag": "scalar",
+                        "array": {
+                          "tag": "array",
+                          "key": "a0006"
+                        }
+                      }
+                    ],
+                    [
+                      "n_ap_pix",
+                      49
+                    ],
+                    [
+                      "eef",
+                      {
+                        "tag": "float",
+                        "bits": "3fe691a5afdb0222"
+                      }
+                    ],
+                    [
+                      "method",
+                      "pacs_aperture"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_125_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "flux",
+                      {
+                        "tag": "float",
+                        "bits": "4004000000000000"
+                      }
+                    ],
+                    [
+                      "flux_err",
+                      {
+                        "tag": "float",
+                        "bits": "0000000000000000"
+                      }
+                    ],
+                    [
+                      "flux_peak",
+                      {
+                        "tag": "float",
+                        "bits": "4004000000000000"
+                      }
+                    ],
+                    [
+                      "bg",
+                      {
+                        "tag": "float",
+                        "bits": "3f847ae147ae147b"
+                      }
+                    ],
+                    [
+                      "peak_pixel",
+                      {
+                        "tag": "float",
+                        "bits": "4004147ae147ae14"
+                      }
+                    ],
+                    [
+                      "fwhm_nominal",
+                      {
+                        "tag": "float",
+                        "bits": "4039333333333333"
+                      }
+                    ],
+                    [
+                      "method",
+                      "spire_psf_fit"
+                    ],
+                    [
+                      "success",
+                      true
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_129_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "flux",
+                      {
+                        "tag": "float",
+                        "bits": "4004000000000000"
+                      }
+                    ],
+                    [
+                      "flux_err",
+                      {
+                        "tag": "float",
+                        "bits": "0000000000000000"
+                      }
+                    ],
+                    [
+                      "flux_peak",
+                      {
+                        "tag": "float",
+                        "bits": "4004000000000000"
+                      }
+                    ],
+                    [
+                      "bg",
+                      {
+                        "tag": "float",
+                        "bits": "3f847ae147ae147b"
+                      }
+                    ],
+                    [
+                      "peak_pixel",
+                      {
+                        "tag": "float",
+                        "bits": "4004147ae147ae14"
+                      }
+                    ],
+                    [
+                      "fwhm_nominal",
+                      {
+                        "tag": "float",
+                        "bits": "403219999999999a"
+                      }
+                    ],
+                    [
+                      "method",
+                      "spire_psf_fit"
+                    ],
+                    [
+                      "success",
+                      true
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_131_39",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "flux",
+                      {
+                        "tag": "float",
+                        "bits": "7ff8000000000000"
+                      }
+                    ],
+                    [
+                      "flux_err",
+                      {
+                        "tag": "float",
+                        "bits": "7ff8000000000000"
+                      }
+                    ],
+                    [
+                      "method",
+                      "none"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_134_38",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3ff4000000000000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_145_13",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3ff0666666666666"
+                },
+                {
+                  "tag": "float",
+                  "bits": "3ff0000000000000"
+                },
+                {
+                  "tag": "float",
+                  "bits": "3ff0000000000000"
+                },
+                {
+                  "tag": "float",
+                  "bits": "3ff0000000000000"
+                },
+                {
+                  "tag": "float",
+                  "bits": "3ff0000000000000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_162_20",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0007"
+                }
+              ]
+            }
+          ],
+          [
+            "line_163_18",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0008"
+                }
+              ]
+            }
+          ],
+          [
+            "line_174_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0009"
+                }
+              ]
+            }
+          ],
+          [
+            "line_182_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "400051145a6b1d80"
+                    },
+                    {
+                      "tag": "array",
+                      "key": "a0010"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

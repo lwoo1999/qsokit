@@ -1,0 +1,240 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "blank_sigma_scale",
+                            "(img, iv, wcs, band, psf, outer: 'pd.DataFrame', parents: 'pd.DataFrame', rng) -> 'tuple[float, int]'"
+                          ],
+                          [
+                            "cut_stamp",
+                            "(img, iv, wcs, ra, dec) -> 'Stamp | None'"
+                          ],
+                          [
+                            "dataclass",
+                            "(cls=None, /, *, init=True, repr=True, eq=True, order=False, unsafe_hash=False, frozen=False, match_args=True, kw_only=False, slots=False, weakref_slot=False)"
+                          ],
+                          [
+                            "lanczos3_upsample2",
+                            "(psf: 'np.ndarray') -> 'np.ndarray'"
+                          ],
+                          [
+                            "load_tile_band",
+                            "(tile_dir: 'Path', tile: 'str', band: 'int', return_n: 'bool' = False)"
+                          ],
+                          [
+                            "map_coordinates",
+                            "(input, coordinates, output=None, order=3, mode='constant', cval=0.0, prefilter=True)"
+                          ],
+                          [
+                            "measure_stamp",
+                            "(st: 'Stamp', band: 'int', psf: 'np.ndarray', partners, far) -> 'dict'"
+                          ],
+                          [
+                            "measure_tile",
+                            "(tile: 'str', tile_dir: 'Path', parents: 'pd.DataFrame', neighbours: 'pd.DataFrame', psf_for, seed: 'int' = 0, bands: 'tuple[int, ...]' = (3, 4)) -> 'pd.DataFrame'"
+                          ],
+                          [
+                            "render",
+                            "(psf: 'np.ndarray', x: 'float', y: 'float', shape) -> 'np.ndarray'"
+                          ],
+                          [
+                            "solve",
+                            "(img, iv, cols, mask)"
+                          ],
+                          [
+                            "unwise_model_psf",
+                            "(band: 'int', tile_ra: 'float', tile_dec: 'float', psf_dir: 'Path') -> 'np.ndarray'"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "Path",
+                            "(self, *args, **kwargs)"
+                          ],
+                          [
+                            "Stamp",
+                            "(self, img: 'np.ndarray', iv: 'np.ndarray', x: 'float', y: 'float', wcs: 'WCS', x0: 'int', y0: 'int') -> None"
+                          ],
+                          [
+                            "WCS",
+                            "(self, header=None, fobj=None, key=' ', minerr=0.0, relax=True, naxis=None, keysel=None, colsel=None, fix=True, translate_units='', _do_set=True, preserve_units=False)"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "CODE_VERSION",
+                            "w34_forced_v1_20260923"
+                          ],
+                          [
+                            "DUPLICATE_ARCSEC",
+                            {
+                              "tag": "float",
+                              "bits": "3fa999999999999a"
+                            }
+                          ],
+                          [
+                            "FIT_RADIUS_ARCSEC",
+                            {
+                              "tag": "dict",
+                              "items": [
+                                [
+                                  3,
+                                  {
+                                    "tag": "float",
+                                    "bits": "4034000000000000"
+                                  }
+                                ],
+                                [
+                                  4,
+                                  {
+                                    "tag": "float",
+                                    "bits": "4046800000000000"
+                                  }
+                                ]
+                              ]
+                            }
+                          ],
+                          [
+                            "FWHM_ARCSEC",
+                            {
+                              "tag": "dict",
+                              "items": [
+                                [
+                                  3,
+                                  {
+                                    "tag": "float",
+                                    "bits": "401a000000000000"
+                                  }
+                                ],
+                                [
+                                  4,
+                                  {
+                                    "tag": "float",
+                                    "bits": "4028000000000000"
+                                  }
+                                ]
+                              ]
+                            }
+                          ],
+                          [
+                            "JY_PER_AB_NMGY",
+                            {
+                              "tag": "float",
+                              "bits": "3ece75835c37dbb1"
+                            }
+                          ],
+                          [
+                            "MIN_FIT_PIXELS",
+                            20
+                          ],
+                          [
+                            "NEIGHBOUR_RADIUS_ARCSEC",
+                            {
+                              "tag": "float",
+                              "bits": "404e000000000000"
+                            }
+                          ],
+                          [
+                            "N_BLANK",
+                            60
+                          ],
+                          [
+                            "OBLIQUITY",
+                            {
+                              "tag": "scalar",
+                              "array": {
+                                "tag": "array",
+                                "key": "a0000"
+                              }
+                            }
+                          ],
+                          [
+                            "PIX_ARCSEC",
+                            {
+                              "tag": "float",
+                              "bits": "4006000000000000"
+                            }
+                          ],
+                          [
+                            "STAMP_HALF",
+                            30
+                          ],
+                          [
+                            "TARGET_MATCH_ARCSEC",
+                            {
+                              "tag": "float",
+                              "bits": "3ff8000000000000"
+                            }
+                          ],
+                          [
+                            "VEGA_TO_AB",
+                            {
+                              "tag": "dict",
+                              "items": [
+                                [
+                                  3,
+                                  {
+                                    "tag": "float",
+                                    "bits": "4014b22d0e560419"
+                                  }
+                                ],
+                                [
+                                  4,
+                                  {
+                                    "tag": "float",
+                                    "bits": "401a7ae147ae147b"
+                                  }
+                                ]
+                              ]
+                            }
+                          ],
+                          [
+                            "W4_IVAR_FACTOR",
+                            {
+                              "tag": "float",
+                              "bits": "3fd0000000000000"
+                            }
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

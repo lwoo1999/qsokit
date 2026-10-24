@@ -1,0 +1,25 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_198_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

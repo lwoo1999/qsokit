@@ -1,0 +1,29 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_48_47",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "censoring_threshold__threshold_censor__frame000.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "censoring_threshold__threshold_censor__frame001.parquet"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

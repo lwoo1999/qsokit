@@ -1,0 +1,141 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "length",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_0",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "Lyke20 (3) and WS22 (2) length mismatch"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "PLATE",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_0",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "Lyke20/WS22 PLATE mismatch at row 1: 7167 vs 7168"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "MJD",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_0",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "Lyke20/WS22 MJD mismatch at row 1: 56604 vs 56605"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "FIBERID",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_0",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "Lyke20/WS22 FIBERID mismatch at row 1: 2 vs 3"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

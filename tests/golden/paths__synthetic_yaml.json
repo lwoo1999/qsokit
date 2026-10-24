@@ -1,0 +1,96 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "state",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "analysis",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "alpha",
+                            1
+                          ],
+                          [
+                            "nested",
+                            {
+                              "tag": "dict",
+                              "items": [
+                                [
+                                  "threshold",
+                                  {
+                                    "tag": "float",
+                                    "bits": "3fb999999999999a"
+                                  }
+                                ],
+                                [
+                                  "active",
+                                  true
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "fallback",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "catalogue",
+                            "public.csv"
+                          ],
+                          [
+                            "mode",
+                            "example"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "primary",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "catalogue",
+                            "local.csv"
+                          ],
+                          [
+                            "mode",
+                            "primary"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "empty",
+                      {
+                        "tag": "dict",
+                        "items": []
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

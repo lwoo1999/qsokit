@@ -1,0 +1,231 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_96_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "500"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "0.10000000000000001"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "nan"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "+inf"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "-inf"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_97_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "TypeError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "num_token expects a scalar"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_113_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "fa945b3ce968539a074ee0be8f26a3e8af58a202cfe5f35b144900208e9eca26"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_119_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "SED chunk hash requires model_contract from startup"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_128_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    null
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_129_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "chunk.parquet missing result_hash; refusing resume"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_130_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "chunk.parquet result_hash mismatch; refusing stale chunk"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_131_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "26b9c89dfb173230a04f17e13b9e058033feec1932e0ca40b30c074409925de0"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_139_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "photometry chunk hash requires input_contract"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

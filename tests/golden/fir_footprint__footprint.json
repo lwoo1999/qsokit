@@ -1,0 +1,49 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_63_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_65_39",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0001"
+                }
+              ]
+            }
+          ],
+          [
+            "line_70_16",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0002"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

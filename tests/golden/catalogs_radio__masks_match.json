@@ -1,0 +1,939 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "False-first",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_34_11",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "RA",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "4066800000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4066a00000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4066c00000000000"
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      "DEC",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      "SNR",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "401399999999999a"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4014000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "7ff8000000000000"
+                          }
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_43_9",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_53_10",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0001"
+                }
+              ]
+            }
+          ],
+          [
+            "line_54_13",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "catalog_path",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/radio.fits"
+                      }
+                    ],
+                    [
+                      "radius_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "4000000000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_57_52",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0002"
+                }
+              ]
+            }
+          ],
+          [
+            "line_57_56",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0003"
+                }
+              ]
+            }
+          ],
+          [
+            "line_57_63",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "catalog_path",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/radio.fits"
+                      }
+                    ],
+                    [
+                      "radius_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "4000000000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_59_14",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0004"
+                }
+              ]
+            }
+          ],
+          [
+            "line_61_71",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0005"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "False-vlass",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_34_11",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "RA",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "4066800000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4066a00000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4066c00000000000"
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      "DEC",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      "SNR",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "401399999999999a"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4014000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "7ff8000000000000"
+                          }
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_43_9",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0006"
+                }
+              ]
+            }
+          ],
+          [
+            "line_53_10",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0007"
+                }
+              ]
+            }
+          ],
+          [
+            "line_54_13",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "catalog_path",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/radio.fits"
+                      }
+                    ],
+                    [
+                      "radius_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "4008000000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_56_28",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "4014000000000000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_57_52",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0008"
+                }
+              ]
+            }
+          ],
+          [
+            "line_57_56",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0009"
+                }
+              ]
+            }
+          ],
+          [
+            "line_57_63",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "catalog_path",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/radio.fits"
+                      }
+                    ],
+                    [
+                      "radius_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "4008000000000000"
+                      }
+                    ],
+                    [
+                      "snr_min",
+                      {
+                        "tag": "float",
+                        "bits": "4014000000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_59_14",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0010"
+                }
+              ]
+            }
+          ],
+          [
+            "line_61_71",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0011"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "True-first",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_34_11",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "RA",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "4066800000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4066a00000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4066c00000000000"
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      "DEC",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      "SNR",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "401399999999999a"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4014000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "7ff8000000000000"
+                          }
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_40_15",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "RA",
+                      {
+                        "tag": "array",
+                        "key": "a0012"
+                      }
+                    ],
+                    [
+                      "DEC",
+                      {
+                        "tag": "array",
+                        "key": "a0013"
+                      }
+                    ],
+                    [
+                      "SNR",
+                      {
+                        "tag": "array",
+                        "key": "a0014"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_43_9",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0015"
+                }
+              ]
+            }
+          ],
+          [
+            "line_53_10",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0016"
+                }
+              ]
+            }
+          ],
+          [
+            "line_54_13",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "catalog_path",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/radio.fits"
+                      }
+                    ],
+                    [
+                      "radius_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "4000000000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_57_52",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0017"
+                }
+              ]
+            }
+          ],
+          [
+            "line_57_56",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0018"
+                }
+              ]
+            }
+          ],
+          [
+            "line_57_63",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "catalog_path",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/radio.fits"
+                      }
+                    ],
+                    [
+                      "radius_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "4000000000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_59_14",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0019"
+                }
+              ]
+            }
+          ],
+          [
+            "line_61_71",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0020"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "True-vlass",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_34_11",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "RA",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "4066800000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4066a00000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4066c00000000000"
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      "DEC",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      "SNR",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "401399999999999a"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4014000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "7ff8000000000000"
+                          }
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_40_15",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "RA",
+                      {
+                        "tag": "array",
+                        "key": "a0021"
+                      }
+                    ],
+                    [
+                      "DEC",
+                      {
+                        "tag": "array",
+                        "key": "a0022"
+                      }
+                    ],
+                    [
+                      "SNR",
+                      {
+                        "tag": "array",
+                        "key": "a0023"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_43_9",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0024"
+                }
+              ]
+            }
+          ],
+          [
+            "line_53_10",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0025"
+                }
+              ]
+            }
+          ],
+          [
+            "line_54_13",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "catalog_path",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/radio.fits"
+                      }
+                    ],
+                    [
+                      "radius_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "4008000000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_56_28",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "4014000000000000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_57_52",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0026"
+                }
+              ]
+            }
+          ],
+          [
+            "line_57_56",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0027"
+                }
+              ]
+            }
+          ],
+          [
+            "line_57_63",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "catalog_path",
+                      {
+                        "tag": "path",
+                        "value": "<tmp>/radio.fits"
+                      }
+                    ],
+                    [
+                      "radius_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "4008000000000000"
+                      }
+                    ],
+                    [
+                      "snr_min",
+                      {
+                        "tag": "float",
+                        "bits": "4014000000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_59_14",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0028"
+                }
+              ]
+            }
+          ],
+          [
+            "line_61_71",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0029"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

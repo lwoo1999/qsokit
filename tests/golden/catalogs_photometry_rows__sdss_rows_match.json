@@ -1,0 +1,735 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "order0",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_36_14",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "SdssRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          2
+                        ],
+                        "items": [
+                          "sdss:7167-56604-2",
+                          "sdss:7167-56604-1"
+                        ]
+                      }
+                    ],
+                    [
+                      "psfflux",
+                      {
+                        "tag": "array",
+                        "key": "a0000"
+                      }
+                    ],
+                    [
+                      "psfflux_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0001"
+                      }
+                    ],
+                    [
+                      "extinction",
+                      {
+                        "tag": "array",
+                        "key": "a0002"
+                      }
+                    ],
+                    [
+                      "w1_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0003"
+                      }
+                    ],
+                    [
+                      "w1_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0004"
+                      }
+                    ],
+                    [
+                      "w2_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0005"
+                      }
+                    ],
+                    [
+                      "w2_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0006"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0007"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_38_43",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "SdssRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          2
+                        ],
+                        "items": [
+                          "sdss:7167-56604-1",
+                          "sdss:7167-56604-2"
+                        ]
+                      }
+                    ],
+                    [
+                      "psfflux",
+                      {
+                        "tag": "array",
+                        "key": "a0008"
+                      }
+                    ],
+                    [
+                      "psfflux_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0009"
+                      }
+                    ],
+                    [
+                      "extinction",
+                      {
+                        "tag": "array",
+                        "key": "a0010"
+                      }
+                    ],
+                    [
+                      "w1_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0011"
+                      }
+                    ],
+                    [
+                      "w1_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0012"
+                      }
+                    ],
+                    [
+                      "w2_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0013"
+                      }
+                    ],
+                    [
+                      "w2_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0014"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0015"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "SdssRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "psfflux",
+                      {
+                        "tag": "array",
+                        "key": "a0016"
+                      }
+                    ],
+                    [
+                      "psfflux_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0017"
+                      }
+                    ],
+                    [
+                      "extinction",
+                      {
+                        "tag": "array",
+                        "key": "a0018"
+                      }
+                    ],
+                    [
+                      "w1_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0019"
+                      }
+                    ],
+                    [
+                      "w1_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0020"
+                      }
+                    ],
+                    [
+                      "w2_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0021"
+                      }
+                    ],
+                    [
+                      "w2_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0022"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0023"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "order1",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_36_14",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "SdssRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          1
+                        ],
+                        "items": [
+                          "sdss:7167-56604-1"
+                        ]
+                      }
+                    ],
+                    [
+                      "psfflux",
+                      {
+                        "tag": "array",
+                        "key": "a0024"
+                      }
+                    ],
+                    [
+                      "psfflux_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0025"
+                      }
+                    ],
+                    [
+                      "extinction",
+                      {
+                        "tag": "array",
+                        "key": "a0026"
+                      }
+                    ],
+                    [
+                      "w1_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0027"
+                      }
+                    ],
+                    [
+                      "w1_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0028"
+                      }
+                    ],
+                    [
+                      "w2_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0029"
+                      }
+                    ],
+                    [
+                      "w2_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0030"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0031"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_38_43",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "SdssRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          1
+                        ],
+                        "items": [
+                          "sdss:7167-56604-1"
+                        ]
+                      }
+                    ],
+                    [
+                      "psfflux",
+                      {
+                        "tag": "array",
+                        "key": "a0032"
+                      }
+                    ],
+                    [
+                      "psfflux_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0033"
+                      }
+                    ],
+                    [
+                      "extinction",
+                      {
+                        "tag": "array",
+                        "key": "a0034"
+                      }
+                    ],
+                    [
+                      "w1_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0035"
+                      }
+                    ],
+                    [
+                      "w1_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0036"
+                      }
+                    ],
+                    [
+                      "w2_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0037"
+                      }
+                    ],
+                    [
+                      "w2_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0038"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0039"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "SdssRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "psfflux",
+                      {
+                        "tag": "array",
+                        "key": "a0040"
+                      }
+                    ],
+                    [
+                      "psfflux_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0041"
+                      }
+                    ],
+                    [
+                      "extinction",
+                      {
+                        "tag": "array",
+                        "key": "a0042"
+                      }
+                    ],
+                    [
+                      "w1_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0043"
+                      }
+                    ],
+                    [
+                      "w1_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0044"
+                      }
+                    ],
+                    [
+                      "w2_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0045"
+                      }
+                    ],
+                    [
+                      "w2_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0046"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0047"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "order2",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_36_14",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "SdssRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "psfflux",
+                      {
+                        "tag": "array",
+                        "key": "a0048"
+                      }
+                    ],
+                    [
+                      "psfflux_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0049"
+                      }
+                    ],
+                    [
+                      "extinction",
+                      {
+                        "tag": "array",
+                        "key": "a0050"
+                      }
+                    ],
+                    [
+                      "w1_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0051"
+                      }
+                    ],
+                    [
+                      "w1_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0052"
+                      }
+                    ],
+                    [
+                      "w2_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0053"
+                      }
+                    ],
+                    [
+                      "w2_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0054"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0055"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_38_43",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "SdssRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "psfflux",
+                      {
+                        "tag": "array",
+                        "key": "a0056"
+                      }
+                    ],
+                    [
+                      "psfflux_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0057"
+                      }
+                    ],
+                    [
+                      "extinction",
+                      {
+                        "tag": "array",
+                        "key": "a0058"
+                      }
+                    ],
+                    [
+                      "w1_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0059"
+                      }
+                    ],
+                    [
+                      "w1_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0060"
+                      }
+                    ],
+                    [
+                      "w2_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0061"
+                      }
+                    ],
+                    [
+                      "w2_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0062"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0063"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "SdssRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "psfflux",
+                      {
+                        "tag": "array",
+                        "key": "a0064"
+                      }
+                    ],
+                    [
+                      "psfflux_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0065"
+                      }
+                    ],
+                    [
+                      "extinction",
+                      {
+                        "tag": "array",
+                        "key": "a0066"
+                      }
+                    ],
+                    [
+                      "w1_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0067"
+                      }
+                    ],
+                    [
+                      "w1_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0068"
+                      }
+                    ],
+                    [
+                      "w2_flux",
+                      {
+                        "tag": "array",
+                        "key": "a0069"
+                      }
+                    ],
+                    [
+                      "w2_ivar",
+                      {
+                        "tag": "array",
+                        "key": "a0070"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0071"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

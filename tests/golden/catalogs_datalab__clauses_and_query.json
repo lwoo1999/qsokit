@@ -1,0 +1,1458 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_55_52",
+            {
+              "tag": "list",
+              "items": [
+                "(dec BETWEEN -32.501005 AND -31.692333 AND (ra BETWEEN 230.196402 AND 231.155247))",
+                "(dec BETWEEN -57.499437 AND -53.747816 AND (ra BETWEEN 91.329957 AND 98.312211))",
+                "(dec BETWEEN 30.520187 AND 30.899294 AND (ra BETWEEN 9.939298 AND 10.381110))",
+                "(dec BETWEEN -54.280682 AND -54.261084 AND (ra BETWEEN 1.098441 AND 1.132009))",
+                "(dec BETWEEN 13.182603 AND 14.474286 AND (ra BETWEEN 295.242976 AND 296.577001))",
+                "(dec BETWEEN 16.217084 AND 20.180063 AND (ra BETWEEN 330.608481 AND 334.830646))",
+                "(dec BETWEEN 81.781920 AND 82.840701 AND (ra BETWEEN 215.207489 AND 223.702985))",
+                "(dec BETWEEN -77.798171 AND -74.475394 AND (ra BETWEEN 257.053110 AND 272.774345))",
+                "(dec BETWEEN -0.351065 AND 0.341390 AND (ra BETWEEN 195.795013 AND 196.487481))",
+                "(dec BETWEEN 42.276595 AND 44.622108 AND (ra BETWEEN 339.329100 AND 342.624494))",
+                "(dec BETWEEN -59.370459 AND -55.536822 AND (ra BETWEEN 293.103549 AND 300.628081))",
+                "(dec BETWEEN -21.357148 AND -18.491095 AND (ra BETWEEN 354.474554 AND 357.551936))",
+                "(dec BETWEEN -79.765617 AND -75.843585 AND (ra BETWEEN 301.202506 AND 323.276658))",
+                "(dec BETWEEN 39.057680 AND 41.355907 AND (ra BETWEEN 5.895777 AND 8.957549))",
+                "(dec BETWEEN -75.343986 AND -71.410647 AND (ra BETWEEN 257.199589 AND 272.745442))",
+                "(dec BETWEEN -20.347770 AND -16.999582 AND (ra BETWEEN 58.207069 AND 61.778091))",
+                "(dec BETWEEN 64.930532 AND 68.043525 AND (ra BETWEEN 310.213357 AND 318.539046))",
+                "(dec BETWEEN -6.707520 AND -3.153560 AND (ra BETWEEN 193.551425 AND 197.129878))",
+                "(dec BETWEEN 72.183721 AND 74.709687 AND (ra BETWEEN 101.104111 AND 110.682688))",
+                "(dec BETWEEN 46.620518 AND 48.045976 AND (ra BETWEEN 150.328164 AND 152.460379))",
+                "(dec BETWEEN 72.871100 AND 74.984230 AND (ra BETWEEN 1.400214 AND 9.556343))",
+                "(dec BETWEEN -66.775265 AND -65.869264 AND (ra BETWEEN 39.836052 AND 42.133573))",
+                "(dec BETWEEN -77.460891 AND -74.350715 AND (ra BETWEEN 235.968226 AND 250.293841))",
+                "(dec BETWEEN -76.822084 AND -76.141770 AND (ra BETWEEN 232.968043 AND 235.952196))",
+                "(dec BETWEEN 64.501668 AND 66.810460 AND (ra BETWEEN 219.760872 AND 225.624111))",
+                "(dec BETWEEN 22.792658 AND 24.936254 AND (ra BETWEEN 135.778709 AND 138.142681))",
+                "(dec BETWEEN -1.954044 AND 0.733567 AND (ra BETWEEN 2.623089 AND 5.312264))",
+                "(dec BETWEEN -61.410245 AND -58.368299 AND (ra BETWEEN 354.730680 AND 360 OR ra BETWEEN 0 AND 1.087471))",
+                "(dec BETWEEN 30.704896 AND 31.144208 AND (ra BETWEEN 248.393888 AND 248.907181))",
+                "(dec BETWEEN -33.642787 AND -31.143023 AND (ra BETWEEN 234.168587 AND 237.171278))",
+                "(dec BETWEEN 36.708704 AND 38.364527 AND (ra BETWEEN 248.669385 AND 250.781195))",
+                "(dec BETWEEN -8.285154 AND -5.828349 AND (ra BETWEEN 137.659568 AND 140.142286))",
+                "(dec BETWEEN -0.058334 AND 2.717604 AND (ra BETWEEN 43.596175 AND 46.375239))",
+                "(dec BETWEEN 50.389541 AND 52.731460 AND (ra BETWEEN 260.016979 AND 263.884393))",
+                "(dec BETWEEN -73.957078 AND -71.025533 AND (ra BETWEEN 184.077199 AND 194.685000))",
+                "(dec BETWEEN 12.978963 AND 15.059064 AND (ra BETWEEN 108.712456 AND 110.866532))",
+                "(dec BETWEEN -54.817915 AND -52.966444 AND (ra BETWEEN 173.152396 AND 176.365770))",
+                "(dec BETWEEN 54.274804 AND 55.421880 AND (ra BETWEEN 323.099912 AND 325.121086))",
+                "(dec BETWEEN -2.443709 AND -1.527102 AND (ra BETWEEN 340.137380 AND 341.054821))",
+                "(dec BETWEEN 85.597165 AND 88.378374 AND (ra BETWEEN 78.244428 AND 176.524017))",
+                "(dec BETWEEN -57.827511 AND -55.044666 AND (ra BETWEEN 203.852889 AND 209.079185))",
+                "(dec BETWEEN 82.026442 AND 82.808372 AND (ra BETWEEN 110.968658 AND 117.214691))",
+                "(dec BETWEEN 51.619558 AND 55.506907 AND (ra BETWEEN 211.458818 AND 218.323205))",
+                "(dec BETWEEN -4.677933 AND -1.993330 AND (ra BETWEEN 118.680366 AND 121.373941))",
+                "(dec BETWEEN 54.746631 AND 56.871496 AND (ra BETWEEN 137.955030 AND 141.843030))",
+                "(dec BETWEEN 16.624754 AND 19.989456 AND (ra BETWEEN 322.611310 AND 326.191711))",
+                "(dec BETWEEN 26.638509 AND 28.584590 AND (ra BETWEEN 77.940204 AND 80.156416))",
+                "(dec BETWEEN 72.685066 AND 74.588846 AND (ra BETWEEN 221.997261 AND 229.161226))",
+                "(dec BETWEEN -77.898415 AND -76.865317 AND (ra BETWEEN 23.621763 AND 28.549591))",
+                "(dec BETWEEN 59.315629 AND 59.940171 AND (ra BETWEEN 302.454920 AND 303.701749))",
+                "(dec BETWEEN -22.460210 AND -19.613728 AND (ra BETWEEN 284.686311 AND 287.766436))",
+                "(dec BETWEEN -32.741102 AND -29.364658 AND (ra BETWEEN 81.559589 AND 85.573799))",
+                "(dec BETWEEN 86.581168 AND 89.292363 AND (ra BETWEEN 209.536710 AND 360 OR ra BETWEEN 0 AND 69.061621))",
+                "(dec BETWEEN 49.314266 AND 50.789552 AND (ra BETWEEN 15.503331 AND 17.837015))",
+                "(dec BETWEEN -3.726189 AND -1.423301 AND (ra BETWEEN 118.209429 AND 120.517196))",
+                "(dec BETWEEN -14.898970 AND -12.645320 AND (ra BETWEEN 49.437377 AND 51.769429))",
+                "(dec BETWEEN 65.327013 AND 69.073277 AND (ra BETWEEN 156.381248 AND 166.869883))",
+                "(dec BETWEEN -74.322301 AND -72.771604 AND (ra BETWEEN 286.770718 AND 292.509242))",
+                "(dec BETWEEN 36.768973 AND 37.428104 AND (ra BETWEEN 79.922609 AND 80.752626))",
+                "(dec BETWEEN 49.715657 AND 53.223389 AND (ra BETWEEN 11.318408 AND 17.177354))",
+                "(dec BETWEEN 51.467499 AND 55.046413 AND (ra BETWEEN 141.560743 AND 147.807618))",
+                "(dec BETWEEN -31.729494 AND -31.536432 AND (ra BETWEEN 68.336333 AND 68.563320))",
+                "(dec BETWEEN 52.405326 AND 53.198223 AND (ra BETWEEN 27.916831 AND 29.240423))",
+                "(dec BETWEEN -50.164105 AND -47.618970 AND (ra BETWEEN 207.736431 AND 211.709535))",
+                "(dec BETWEEN -26.086875 AND -22.931495 AND (ra BETWEEN 103.760927 AND 107.274212))",
+                "(dec BETWEEN -15.907621 AND -13.480851 AND (ra BETWEEN 242.376403 AND 244.899807))",
+                "(dec BETWEEN 6.987799 AND 7.754155 AND (ra BETWEEN 68.434000 AND 69.207429))",
+                "(dec BETWEEN -69.190051 AND -68.719484 AND (ra BETWEEN 342.919584 AND 344.244118))",
+                "(dec BETWEEN -17.575237 AND -15.551346 AND (ra BETWEEN 129.029268 AND 131.152257))",
+                "(dec BETWEEN -90.577498 AND -87.315456 AND (1=1))",
+                "(dec BETWEEN 43.065635 AND 43.933904 AND (ra BETWEEN 227.167169 AND 228.372863))",
+                "(dec BETWEEN 62.483647 AND 62.784178 AND (ra BETWEEN 337.718623 AND 338.375746))",
+                "(dec BETWEEN -65.372251 AND -63.168071 AND (ra BETWEEN 155.294877 AND 160.584218))",
+                "(dec BETWEEN 35.890233 AND 36.657501 AND (ra BETWEEN 347.720266 AND 348.676699))",
+                "(dec BETWEEN 57.021502 AND 57.291197 AND (ra BETWEEN 179.711904 AND 180.210998))",
+                "(dec BETWEEN 84.218912 AND 87.311971 AND (ra BETWEEN 119.357976 AND 185.311207))",
+                "(dec BETWEEN 59.552267 AND 62.837173 AND (ra BETWEEN 220.881215 AND 228.076739))",
+                "(dec BETWEEN -14.305717 AND -12.712374 AND (ra BETWEEN 2.363541 AND 4.007873))",
+                "(dec BETWEEN 84.796437 AND 85.972743 AND (ra BETWEEN 337.734618 AND 354.483701))",
+                "(dec BETWEEN 83.814982 AND 84.923466 AND (ra BETWEEN 158.953117 AND 171.480286))",
+                "(dec BETWEEN -0.067441 AND 1.376445 AND (ra BETWEEN 274.637522 AND 276.081824))",
+                "(dec BETWEEN 43.959669 AND 46.267299 AND (ra BETWEEN 177.377334 AND 180.715461))",
+                "(dec BETWEEN 72.607465 AND 74.718745 AND (ra BETWEEN 186.840148 AND 194.850850))",
+                "(dec BETWEEN -4.956520 AND -3.535123 AND (ra BETWEEN 285.027343 AND 286.454075))",
+                "(dec BETWEEN 63.479109 AND 66.028793 AND (ra BETWEEN 145.284804 AND 151.560524))",
+                "(dec BETWEEN 34.527670 AND 37.230740 AND (ra BETWEEN 265.061451 AND 268.456392))",
+                "(dec BETWEEN -37.798040 AND -35.564925 AND (ra BETWEEN 256.709815 AND 259.535915))",
+                "(dec BETWEEN 46.867514 AND 48.416694 AND (ra BETWEEN 338.695020 AND 341.029148))",
+                "(dec BETWEEN 11.334086 AND 13.829697 AND (ra BETWEEN 36.240016 AND 38.810133))",
+                "(dec BETWEEN -73.479368 AND -71.111757 AND (ra BETWEEN 260.572550 AND 268.898637))",
+                "(dec BETWEEN -20.014932 AND -18.653636 AND (ra BETWEEN 337.422455 AND 338.871252))",
+                "(dec BETWEEN -76.480502 AND -75.267698 AND (ra BETWEEN 350.538748 AND 355.726632))",
+                "(dec BETWEEN -5.333778 AND -3.150783 AND (ra BETWEEN 359.345088 AND 360 OR ra BETWEEN 0 AND 1.537577))",
+                "(dec BETWEEN -13.944633 AND -11.495266 AND (ra BETWEEN 313.284961 AND 315.808705))",
+                "(dec BETWEEN -14.796332 AND -12.353138 AND (ra BETWEEN 356.778670 AND 359.305660))",
+                "(dec BETWEEN 14.595787 AND 16.127139 AND (ra BETWEEN 348.370725 AND 349.964808))",
+                "(dec BETWEEN -68.292610 AND -66.029515 AND (ra BETWEEN 46.983344 AND 53.102025))",
+                "(dec BETWEEN 75.239327 AND 79.182405 AND (ra BETWEEN 344.368035 AND 360 OR ra BETWEEN 0 AND 5.377287))",
+                "(dec BETWEEN 31.904931 AND 33.617029 AND (ra BETWEEN 323.248185 AND 325.304126))",
+                "(dec BETWEEN 55.947052 AND 59.319111 AND (ra BETWEEN 295.974035 AND 302.582597))",
+                "(dec BETWEEN 70.467972 AND 70.793267 AND (ra BETWEEN 172.101129 AND 173.089934))",
+                "(dec BETWEEN 13.080512 AND 16.581425 AND (ra BETWEEN 79.151573 AND 82.804388))",
+                "(dec BETWEEN -83.724569 AND -79.957744 AND (ra BETWEEN 274.465502 AND 308.926126))",
+                "(dec BETWEEN 37.120927 AND 38.168383 AND (ra BETWEEN 336.040006 AND 337.372312))",
+                "(dec BETWEEN 12.262399 AND 12.310805 AND (ra BETWEEN 93.443428 AND 93.492973))",
+                "(dec BETWEEN 57.054369 AND 58.986402 AND (ra BETWEEN 192.530849 AND 196.280613))",
+                "(dec BETWEEN 5.359140 AND 6.089989 AND (ra BETWEEN 158.451048 AND 159.186045))",
+                "(dec BETWEEN 53.814186 AND 57.700711 AND (ra BETWEEN 335.839667 AND 343.113147))",
+                "(dec BETWEEN 86.672435 AND 90.263229 AND (1=1))",
+                "(dec BETWEEN -28.522573 AND -24.679914 AND (ra BETWEEN 263.655556 AND 268.029028))",
+                "(dec BETWEEN -59.765923 AND -57.350444 AND (ra BETWEEN 219.919575 AND 224.716628))",
+                "(dec BETWEEN -20.312206 AND -18.251565 AND (ra BETWEEN 4.396545 AND 6.593825))",
+                "(dec BETWEEN 43.377462 AND 46.708334 AND (ra BETWEEN 258.682549 AND 263.540083))",
+                "(dec BETWEEN -12.121948 AND -9.512552 AND (ra BETWEEN 359.582488 AND 360 OR ra BETWEEN 0 AND 2.251392))",
+                "(dec BETWEEN 15.234544 AND 16.228775 AND (ra BETWEEN 274.924125 AND 275.959617))",
+                "(dec BETWEEN -68.198764 AND -64.461620 AND (ra BETWEEN 179.689405 AND 189.752050))",
+                "(dec BETWEEN 39.370586 AND 41.129384 AND (ra BETWEEN 337.601052 AND 339.936071))",
+                "(dec BETWEEN -40.692445 AND -37.598220 AND (ra BETWEEN 17.410071 AND 21.490976))",
+                "(dec BETWEEN -56.071950 AND -54.068198 AND (ra BETWEEN 304.492404 AND 308.082383))",
+                "(dec BETWEEN 64.238387 AND 64.971812 AND (ra BETWEEN 18.808502 AND 20.542105))",
+                "(dec BETWEEN 10.873628 AND 12.057336 AND (ra BETWEEN 121.789487 AND 122.999897))",
+                "(dec BETWEEN -3.908010 AND -1.610367 AND (ra BETWEEN 153.059032 AND 155.362030))",
+                "(dec BETWEEN 70.704626 AND 71.276634 AND (ra BETWEEN 351.551989 AND 353.333951))",
+                "(dec BETWEEN -73.717262 AND -73.662311 AND (ra BETWEEN 202.927786 AND 203.123777))",
+                "(dec BETWEEN 34.047710 AND 35.783275 AND (ra BETWEEN 89.710193 AND 91.849605))",
+                "(dec BETWEEN -32.143547 AND -29.094758 AND (ra BETWEEN 82.619657 AND 86.220371))",
+                "(dec BETWEEN -59.005379 AND -56.548750 AND (ra BETWEEN 321.218505 AND 325.989052))",
+                "(dec BETWEEN 30.465867 AND 31.762452 AND (ra BETWEEN 77.809205 AND 79.334173))",
+                "(dec BETWEEN -25.852175 AND -22.983211 AND (ra BETWEEN 39.491234 AND 42.679248))",
+                "(dec BETWEEN -31.247571 AND -29.309513 AND (ra BETWEEN 100.548925 AND 102.815835))",
+                "(dec BETWEEN 76.975640 AND 80.973645 AND (ra BETWEEN 199.124006 AND 224.607062))",
+                "(dec BETWEEN -55.076959 AND -51.972832 AND (ra BETWEEN 197.302343 AND 202.724629))",
+                "(dec BETWEEN 0.505648 AND 3.828174 AND (ra BETWEEN 292.928009 AND 296.257965))",
+                "(dec BETWEEN -85.244748 AND -84.206552 AND (ra BETWEEN 196.114334 AND 208.637871))",
+                "(dec BETWEEN -60.225070 AND -59.615890 AND (ra BETWEEN 101.102492 AND 102.329207))",
+                "(dec BETWEEN 67.849927 AND 68.647142 AND (ra BETWEEN 146.676903 AND 148.866391))",
+                "(dec BETWEEN 50.621534 AND 52.350594 AND (ra BETWEEN 296.289419 AND 299.120100))",
+                "(dec BETWEEN 9.092419 AND 11.141015 AND (ra BETWEEN 225.763419 AND 227.851363))",
+                "(dec BETWEEN -49.792514 AND -49.014077 AND (ra BETWEEN 349.255809 AND 350.461647))",
+                "(dec BETWEEN 8.719180 AND 11.838959 AND (ra BETWEEN 130.085840 AND 133.273425))",
+                "(dec BETWEEN -88.574781 AND -85.101056 AND (ra BETWEEN 129.634802 AND 269.297716))",
+                "(dec BETWEEN 37.280856 AND 38.544876 AND (ra BETWEEN 213.943882 AND 215.560027))",
+                "(dec BETWEEN 37.565493 AND 39.597750 AND (ra BETWEEN 307.549022 AND 310.186472))",
+                "(dec BETWEEN 24.807265 AND 27.184763 AND (ra BETWEEN 47.488842 AND 50.161576))",
+                "(dec BETWEEN 18.373529 AND 21.263042 AND (ra BETWEEN 143.858533 AND 146.959117))",
+                "(dec BETWEEN -76.173420 AND -75.583530 AND (ra BETWEEN 330.450654 AND 332.918978))",
+                "(dec BETWEEN -45.701480 AND -44.577995 AND (ra BETWEEN 10.130418 AND 11.739080))",
+                "(dec BETWEEN 11.777881 AND 14.700705 AND (ra BETWEEN 297.890453 AND 300.912195))",
+                "(dec BETWEEN -19.971140 AND -17.698371 AND (ra BETWEEN 147.483000 AND 149.901188))",
+                "(dec BETWEEN 85.780243 AND 89.380026 AND (ra BETWEEN 135.684612 AND 360 OR ra BETWEEN 0 AND 108.370337))",
+                "(dec BETWEEN 74.530957 AND 76.322390 AND (ra BETWEEN 354.895136 AND 360 OR ra BETWEEN 0 AND 2.471239))",
+                "(dec BETWEEN -62.755819 AND -61.129368 AND (ra BETWEEN 128.290637 AND 131.843520))",
+                "(dec BETWEEN 15.399971 AND 16.626000 AND (ra BETWEEN 23.453353 AND 24.732875))",
+                "(dec BETWEEN 34.463544 AND 35.389034 AND (ra BETWEEN 235.899774 AND 237.035012))",
+                "(dec BETWEEN -65.996805 AND -63.393740 AND (ra BETWEEN 93.124628 AND 99.523705))",
+                "(dec BETWEEN -33.887347 AND -32.828603 AND (ra BETWEEN 254.343573 AND 255.618960))",
+                "(dec BETWEEN 36.708826 AND 40.157928 AND (ra BETWEEN 341.950059 AND 346.462997))",
+                "(dec BETWEEN 70.855944 AND 71.938537 AND (ra BETWEEN 40.176418 AND 43.668238))",
+                "(dec BETWEEN -29.516528 AND -26.823089 AND (ra BETWEEN 313.420396 AND 316.515542))",
+                "(dec BETWEEN -47.604388 AND -45.331651 AND (ra BETWEEN 15.316344 AND 18.687128))",
+                "(dec BETWEEN 56.022059 AND 58.535894 AND (ra BETWEEN 133.477035 AND 138.293141))",
+                "(dec BETWEEN 13.336084 AND 16.917751 AND (ra BETWEEN 152.144562 AND 155.888243))",
+                "(dec BETWEEN -4.507238 AND -3.827284 AND (ra BETWEEN 175.533301 AND 176.215364))",
+                "(dec BETWEEN -43.704927 AND -43.105665 AND (ra BETWEEN 355.876579 AND 356.705540))",
+                "(dec BETWEEN -76.310618 AND -75.823009 AND (ra BETWEEN 280.975543 AND 283.035937))",
+                "(dec BETWEEN -85.968205 AND -85.662449 AND (ra BETWEEN 107.102883 AND 111.451566))",
+                "(dec BETWEEN 13.166230 AND 15.303154 AND (ra BETWEEN 93.731871 AND 95.947350))",
+                "(dec BETWEEN -55.313834 AND -54.650909 AND (ra BETWEEN 313.772024 AND 314.936927))",
+                "(dec BETWEEN 83.030534 AND 86.259206 AND (ra BETWEEN 296.340143 AND 345.827165))",
+                "(dec BETWEEN -69.914274 AND -69.823832 AND (ra BETWEEN 183.829731 AND 184.093083))",
+                "(dec BETWEEN -9.277410 AND -7.778982 AND (ra BETWEEN 121.630276 AND 123.148564))",
+                "(dec BETWEEN -19.696964 AND -17.804148 AND (ra BETWEEN 2.114194 AND 4.124644))",
+                "(dec BETWEEN -48.081614 AND -47.215501 AND (ra BETWEEN 111.250893 AND 112.547331))",
+                "(dec BETWEEN 43.566707 AND 44.990331 AND (ra BETWEEN 61.597095 AND 63.610065))",
+                "(dec BETWEEN 25.133865 AND 26.025031 AND (ra BETWEEN 320.140443 AND 321.132167))",
+                "(dec BETWEEN 39.621212 AND 40.748524 AND (ra BETWEEN 294.820077 AND 296.308118))",
+                "(dec BETWEEN -76.113816 AND -72.406331 AND (ra BETWEEN 234.394960 AND 249.843200))",
+                "(dec BETWEEN -27.046023 AND -25.377321 AND (ra BETWEEN 348.676246 AND 350.549841))",
+                "(dec BETWEEN 2.758557 AND 4.302017 AND (ra BETWEEN 336.740483 AND 338.288304))",
+                "(dec BETWEEN -14.265985 AND -11.821288 AND (ra BETWEEN 270.590703 AND 273.113189))",
+                "(dec BETWEEN -83.098358 AND -80.441790 AND (ra BETWEEN 302.405717 AND 324.513326))",
+                "(dec BETWEEN -55.783666 AND -53.142560 AND (ra BETWEEN 84.095889 AND 88.792699))",
+                "(dec BETWEEN 79.044869 AND 79.383905 AND (ra BETWEEN 46.341070 AND 48.181382))",
+                "(dec BETWEEN -61.226394 AND -58.898784 AND (ra BETWEEN 240.505090 AND 245.340679))",
+                "(dec BETWEEN 61.193468 AND 64.137162 AND (ra BETWEEN 256.034751 AND 262.782966))",
+                "(dec BETWEEN 55.749278 AND 58.931551 AND (ra BETWEEN 53.726354 AND 59.892813))",
+                "(dec BETWEEN -20.526780 AND -18.172643 AND (ra BETWEEN 140.099322 AND 142.613060))",
+                "(dec BETWEEN -6.173680 AND -5.651387 AND (ra BETWEEN 331.531964 AND 332.057303))",
+                "(dec BETWEEN 57.504841 AND 57.839802 AND (ra BETWEEN 202.403641 AND 203.032927))",
+                "(dec BETWEEN 31.516059 AND 32.808273 AND (ra BETWEEN 208.215560 AND 209.753017))",
+                "(dec BETWEEN 58.120867 AND 61.831103 AND (ra BETWEEN 62.898284 AND 70.757748))",
+                "(dec BETWEEN 44.906957 AND 46.797427 AND (ra BETWEEN 188.247480 AND 191.008984))",
+                "(dec BETWEEN 32.255376 AND 35.837271 AND (ra BETWEEN 186.461666 AND 190.880033))",
+                "(dec BETWEEN 72.590041 AND 74.428741 AND (ra BETWEEN 24.481357 AND 31.331017))",
+                "(dec BETWEEN 55.949433 AND 58.969906 AND (ra BETWEEN 355.389076 AND 360 OR ra BETWEEN 0 AND 1.248517))",
+                "(dec BETWEEN -58.097096 AND -56.156587 AND (ra BETWEEN 204.580443 AND 208.252301))",
+                "(dec BETWEEN 42.766516 AND 45.601325 AND (ra BETWEEN 355.345401 AND 359.397172))",
+                "(dec BETWEEN -74.205083 AND -72.936366 AND (ra BETWEEN 278.549674 AND 283.210735))",
+                "(dec BETWEEN -14.977320 AND -11.417859 AND (ra BETWEEN 355.115997 AND 358.800631))",
+                "(dec BETWEEN -18.909580 AND -17.846748 AND (ra BETWEEN 212.690178 AND 213.813643))"
+              ]
+            }
+          ],
+          [
+            "line_56_59",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 230.271488 AND 231.080160"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 92.945274 AND 96.696894"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 9.970650 AND 10.349757"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 1.105426 AND 1.125024"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 295.264147 AND 296.555830"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 330.738074 AND 334.701053"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 218.925847 AND 219.984627"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 263.252339 AND 266.575116"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 195.795020 AND 196.487474"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 339.804040 AND 342.149554"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 294.948996 AND 298.782634"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 354.580219 AND 357.446272"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 310.278566 AND 314.200598"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 6.277550 AND 8.575776"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 263.005846 AND 266.939185"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 58.318486 AND 61.666674"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 312.819705 AND 315.932698"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 193.563672 AND 197.117631"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 104.630416 AND 107.156383"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 150.681543 AND 152.107001"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 4.421713 AND 6.534843"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 40.531812 AND 41.437813"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 241.575945 AND 244.686122"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 234.119962 AND 234.800276"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 221.538095 AND 223.846887"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 135.888897 AND 138.032493"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 2.623871 AND 5.311482"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 356.388102 AND 359.430049"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 248.430878 AND 248.870190"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 234.420050 AND 236.919814"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 248.897379 AND 250.553202"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 137.672524 AND 140.129330"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 43.597738 AND 46.373676"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 260.779727 AND 263.121645"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 187.915327 AND 190.846871"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 108.749443 AND 110.829544"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 173.833347 AND 175.684818"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 323.536961 AND 324.684036"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 340.137798 AND 341.054404"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 125.993619 AND 128.774827"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 205.074615 AND 207.857460"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 113.700710 AND 114.482640"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 212.947336 AND 216.834686"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 118.684852 AND 121.369455"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 138.836598 AND 140.961462"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 322.719160 AND 326.083861"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 78.075269 AND 80.021350"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 224.627354 AND 226.531133"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 25.569128 AND 26.602226"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 302.766064 AND 303.390606"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 284.803133 AND 287.649615"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 81.878472 AND 85.254916"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 317.943568 AND 320.654763"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 15.932530 AND 17.407816"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 118.211868 AND 120.514757"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 49.476578 AND 51.730228"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 159.752433 AND 163.498698"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 288.864632 AND 290.415328"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 80.008052 AND 80.667183"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 12.494016 AND 16.001747"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 142.894724 AND 146.473638"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 68.353295 AND 68.546358"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 28.182179 AND 28.975075"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 208.450416 AND 210.995550"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 103.939879 AND 107.095259"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 242.424720 AND 244.851490"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 68.437536 AND 69.203893"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 343.346568 AND 343.817134"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 129.078817 AND 131.102708"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 32.402233 AND 35.664274"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 227.335882 AND 228.204150"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 337.896919 AND 338.197450"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 156.837457 AND 159.041637"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 347.814848 AND 348.582117"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 179.826604 AND 180.096299"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 150.788062 AND 153.881120"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 222.836524 AND 226.121430"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 2.389036 AND 3.982378"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 345.521007 AND 346.697312"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 164.662460 AND 165.770943"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 274.637730 AND 276.081616"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 177.892582 AND 180.200213"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 189.789859 AND 191.901139"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 285.030011 AND 286.451408"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 147.147822 AND 149.697506"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 265.407387 AND 268.110456"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 257.006307 AND 259.239423"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 339.087494 AND 340.636674"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 36.277269 AND 38.772880"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 263.551788 AND 265.919399"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 337.466206 AND 338.827501"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 352.526288 AND 353.739092"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 359.349835 AND 360",
+                    "ra BETWEEN 0 AND 1.532831"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 313.322150 AND 315.771517"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 356.820568 AND 359.263762"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 348.402090 AND 349.933442"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 48.911137 AND 51.174232"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 352.901122 AND 356.844200"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 323.420107 AND 325.132205"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 297.592287 AND 300.964346"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 172.432884 AND 172.758179"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 79.227524 AND 82.728437"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 289.812402 AND 293.579226"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 336.182431 AND 337.229887"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 93.443998 AND 93.492404"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 193.439714 AND 195.371748"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 158.453122 AND 159.183971"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 337.533144 AND 341.419669"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 8.193566 AND 11.784360"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 263.920963 AND 267.763622"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 221.110362 AND 223.525841"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 4.464864 AND 6.525506"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 259.445880 AND 262.776752"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 359.612242 AND 360",
+                    "ra BETWEEN 0 AND 2.221638"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 274.944756 AND 275.938986"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 182.852156 AND 186.589300"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 337.889163 AND 339.647961"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 17.903411 AND 20.997636"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 305.285518 AND 307.289269"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 19.308591 AND 20.042016"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 121.802838 AND 122.986546"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 153.061709 AND 155.359352"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 352.156966 AND 352.728974"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 202.998306 AND 203.053257"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 89.912117 AND 91.647682"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 82.895620 AND 85.944409"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 322.375464 AND 324.832093"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 77.923396 AND 79.219981"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 39.650759 AND 42.519723"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 100.713351 AND 102.651409"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 209.866531 AND 213.864537"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 198.461422 AND 201.565549"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 292.931724 AND 296.254250"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 201.857004 AND 202.895200"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 101.411259 AND 102.020439"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 147.373039 AND 148.170255"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 296.840229 AND 298.569289"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 225.783093 AND 227.831689"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 349.469509 AND 350.247946"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 130.119743 AND 133.239522"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 197.729397 AND 201.203121"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 214.119945 AND 215.383965"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 307.851619 AND 309.883875"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 47.636460 AND 50.013958"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 143.964068 AND 146.853581"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 331.389871 AND 331.979761"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 10.373007 AND 11.496491"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 297.939912 AND 300.862736"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 147.555709 AND 149.828478"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 300.227583 AND 303.827366"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 357.787471 AND 359.578904"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 129.253853 AND 130.880304"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 23.480099 AND 24.706128"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 236.004648 AND 236.930138"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 95.022634 AND 97.625699"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 254.451894 AND 255.510638"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 342.481977 AND 345.931079"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 41.381031 AND 42.463625"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 313.621250 AND 316.314689"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 15.865368 AND 18.138104"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 134.628170 AND 137.142006"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 152.225569 AND 155.807236"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 175.534355 AND 176.214309"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 355.991428 AND 356.590690"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 281.761935 AND 282.249544"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 109.124346 AND 109.430102"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 93.771149 AND 95.908073"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 314.023013 AND 314.685938"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 319.469318 AND 322.697990"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 183.916186 AND 184.006628"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 121.640207 AND 123.138634"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 2.173011 AND 4.065827"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 111.466055 AND 112.332168"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 61.891768 AND 63.315393"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 320.190722 AND 321.081888"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 295.000441 AND 296.127754"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 240.265338 AND 243.972822"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 348.778693 AND 350.447394"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 336.742664 AND 338.286123"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 270.629597 AND 273.074295"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 312.131238 AND 314.787805"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 85.123741 AND 87.764847"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 47.091708 AND 47.430744"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 241.759079 AND 244.086689"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 257.937011 AND 260.880706"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 55.218447 AND 58.400720"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 140.179123 AND 142.533260"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 331.533487 AND 332.055780"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 202.550803 AND 202.885765"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 208.338181 AND 209.630396"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 64.972898 AND 68.683134"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 188.682997 AND 190.573467"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 186.879901 AND 190.461797"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 26.986837 AND 28.825537"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 356.808560 AND 359.829033"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 205.446118 AND 207.386627"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 355.953882 AND 358.788691"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 280.245846 AND 281.514563"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 355.178584 AND 358.738045"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "ra BETWEEN 212.720494 AND 213.783327"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_59_26",
+            {
+              "tag": "list",
+              "items": [
+                "https://datalab.noirlab.edu/tap/sync"
+              ]
+            }
+          ],
+          [
+            "line_60_32",
+            {
+              "tag": "list",
+              "items": [
+                120
+              ]
+            }
+          ],
+          [
+            "line_61_30",
+            {
+              "tag": "list",
+              "items": [
+                4
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

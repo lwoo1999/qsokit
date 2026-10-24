@@ -1,0 +1,263 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "adql_xmatch",
+                            "(*, radius_arcsec: 'float' = 2.0, table: 'str' = 'allwise_p3as_psd', upload_name: 'str' = 'parents') -> 'str'"
+                          ],
+                          [
+                            "assemble_matches",
+                            "(parent_ids, parent_ra, parent_dec, hits: 'pd.DataFrame') -> 'tuple[pd.DataFrame, pd.DataFrame]'"
+                          ],
+                          [
+                            "chunk_bounds",
+                            "(n: 'int', chunk_size: 'int') -> 'list[tuple[int, int]]'"
+                          ],
+                          [
+                            "chunk_input_hash",
+                            "(source_ids, ra, dec, *, radius_arcsec: 'float', query: 'str') -> 'str'"
+                          ],
+                          [
+                            "chunk_paths",
+                            "(chunk_dir: 'Path', index: 'int') -> 'dict[str, Path]'"
+                          ],
+                          [
+                            "dataclass",
+                            "(cls=None, /, *, init=True, repr=True, eq=True, order=False, unsafe_hash=False, frozen=False, match_args=True, kw_only=False, slots=False, weakref_slot=False)"
+                          ],
+                          [
+                            "default_maxrec",
+                            "(n_sources: 'int') -> 'int'"
+                          ],
+                          [
+                            "hits_from_votable",
+                            "(xml: 'bytes') -> 'pd.DataFrame'"
+                          ],
+                          [
+                            "load_or_build_chunk_tables",
+                            "(chunk_dir: 'Path', index: 'int', source_ids, ra, dec) -> 'tuple[pd.DataFrame, pd.DataFrame]'"
+                          ],
+                          [
+                            "merge_chunk_tables",
+                            "(chunk_dir: 'Path', parent_ids, *, n_chunks: 'int') -> 'tuple[pd.DataFrame, pd.DataFrame]'"
+                          ],
+                          [
+                            "parent_input_hash",
+                            "(source_ids, ra, dec, *, radius_arcsec: 'float', query: 'str', chunk_size: 'int') -> 'str'"
+                          ],
+                          [
+                            "parse_source_id",
+                            "(value) -> 'str'"
+                          ],
+                          [
+                            "parse_source_ids",
+                            "(source_ids) -> 'list[str]'"
+                          ],
+                          [
+                            "photometry_columns",
+                            "() -> 'tuple[str, ...]'"
+                          ],
+                          [
+                            "refuse_truncated",
+                            "(xml: 'bytes') -> 'str | None'"
+                          ],
+                          [
+                            "run_or_resume_chunk",
+                            "(chunk_dir: 'Path', index: 'int', source_ids, ra, dec, *, client: 'TapClient', radius_arcsec: 'float' = 2.0, maxrec: 'int | None' = None, wait_timeout_s: 'float' = 600.0, poll_s: 'float' = 2.0) -> 'dict'"
+                          ],
+                          [
+                            "sources_votable",
+                            "(source_ids, ra, dec) -> 'bytes'"
+                          ],
+                          [
+                            "votable_field_names",
+                            "(xml: 'bytes') -> 'list[str]'"
+                          ],
+                          [
+                            "votable_query_statuses",
+                            "(xml: 'bytes') -> 'list[str]'"
+                          ],
+                          [
+                            "write_json_atomic",
+                            "(path: 'Path', rec: 'dict') -> 'None'"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "BytesIO",
+                            "(self, /, *args, **kwargs)"
+                          ],
+                          [
+                            "ContractError",
+                            "(self, /, *args, **kwargs)"
+                          ],
+                          [
+                            "IrsaTapClient",
+                            "(self, *, async_url: 'str' = 'https://irsa.ipac.caltech.edu/TAP/async')"
+                          ],
+                          [
+                            "Path",
+                            "(self, *args, **kwargs)"
+                          ],
+                          [
+                            "SkyCoord",
+                            "(self, *args, copy=True, **kwargs)"
+                          ],
+                          [
+                            "SourceId",
+                            "(self, survey: 'Survey', key: 'str') -> None"
+                          ],
+                          [
+                            "Table",
+                            "(self, data=None, masked=False, names=None, dtype=None, meta=None, copy=True, rows=None, copy_indices=True, units=None, descriptions=None, **kwargs)"
+                          ],
+                          [
+                            "TapJob",
+                            "(self, url: 'str', phase: 'str' = 'UNKNOWN') -> None"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "ALLWISE_TABLE",
+                            "allwise_p3as_psd"
+                          ],
+                          [
+                            "DEFAULT_RADIUS_ARCSEC",
+                            {
+                              "tag": "float",
+                              "bits": "4000000000000000"
+                            }
+                          ],
+                          [
+                            "FAIL_STATUSES",
+                            {
+                              "tag": "frozenset",
+                              "items": [
+                                "ABORT",
+                                "ABORTED",
+                                "ERROR",
+                                "OVERFLOW"
+                              ]
+                            }
+                          ],
+                          [
+                            "IRSA_TAP_ASYNC",
+                            "https://irsa.ipac.caltech.edu/TAP/async"
+                          ],
+                          [
+                            "JOB_FAIL_PHASES",
+                            {
+                              "tag": "frozenset",
+                              "items": [
+                                "ABORT",
+                                "ABORTED",
+                                "ERROR"
+                              ]
+                            }
+                          ],
+                          [
+                            "PHOT_STEMS",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                "flux",
+                                "sigflux",
+                                "mpro",
+                                "sigmpro",
+                                "snr"
+                              ]
+                            }
+                          ],
+                          [
+                            "RESULT_COLUMNS",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                "source_id",
+                                "designation",
+                                "wise_ra",
+                                "wise_dec",
+                                "w1flux",
+                                "w1sigflux",
+                                "w1mpro",
+                                "w1sigmpro",
+                                "w1snr",
+                                "w2flux",
+                                "w2sigflux",
+                                "w2mpro",
+                                "w2sigmpro",
+                                "w2snr",
+                                "w3flux",
+                                "w3sigflux",
+                                "w3mpro",
+                                "w3sigmpro",
+                                "w3snr",
+                                "w4flux",
+                                "w4sigflux",
+                                "w4mpro",
+                                "w4sigmpro",
+                                "w4snr",
+                                "ph_qual",
+                                "cc_flags"
+                              ]
+                            }
+                          ],
+                          [
+                            "SOURCE_ID_COL",
+                            "source_id"
+                          ],
+                          [
+                            "UPLOAD_NAME",
+                            "parents"
+                          ],
+                          [
+                            "WISE_DEC_COL",
+                            "wise_dec"
+                          ],
+                          [
+                            "WISE_RA_COL",
+                            "wise_ra"
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

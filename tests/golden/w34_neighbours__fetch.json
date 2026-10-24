@@ -1,0 +1,63 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "state",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "queries",
+                      {
+                        "tag": "list",
+                        "items": [
+                          "SELECT ls_id, ra, dec, type, flux_w1, flux_ivar_w1 FROM ls_dr9.tractor WHERE brick_primary=1 AND flux_w1*sqrt(flux_ivar_w1) >= 5 AND (dec BETWEEN 0.201333 AND 1.798667 AND (ra BETWEEN 9.200940 AND 10.799060))",
+                          "SELECT ls_id, ra, dec, type, flux_w1, flux_ivar_w1 FROM ls_dr9.tractor WHERE brick_primary=1 AND ((dec BETWEEN 0.998333 AND 1.001667 AND (ra BETWEEN 9.998333 AND 10.001667)))"
+                        ]
+                      }
+                    ],
+                    [
+                      "counts",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "n_outer",
+                            1
+                          ],
+                          [
+                            "n_inner",
+                            1
+                          ],
+                          [
+                            "n_parents",
+                            1
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "frame",
+                      {
+                        "tag": "frame",
+                        "file": "w34_neighbours__fetch__frame000.parquet"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

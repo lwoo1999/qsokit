@@ -1,0 +1,313 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_358_37",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frozenset",
+                  "items": [
+                    1,
+                    3,
+                    5
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_360_36",
+            {
+              "tag": "list",
+              "items": [
+                "1,3,8"
+              ]
+            }
+          ],
+          [
+            "line_361_36",
+            {
+              "tag": "list",
+              "items": [
+                ""
+              ]
+            }
+          ],
+          [
+            "line_362_34",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "affinity",
+                      "1,3,5"
+                    ],
+                    [
+                      "n_affinity",
+                      3
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_375_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "affinity_before",
+                      "1,3,5"
+                    ],
+                    [
+                      "affinity_after_limit",
+                      "1,3,5"
+                    ],
+                    [
+                      "affinity_after",
+                      "1,3,5"
+                    ],
+                    [
+                      "n_affinity_before",
+                      3
+                    ],
+                    [
+                      "n_affinity_after_limit",
+                      3
+                    ],
+                    [
+                      "n_affinity_after",
+                      3
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_376_27",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "OMP_NUM_THREADS",
+                      "1"
+                    ],
+                    [
+                      "MKL_NUM_THREADS",
+                      "1"
+                    ],
+                    [
+                      "OPENBLAS_NUM_THREADS",
+                      "1"
+                    ],
+                    [
+                      "NUMEXPR_NUM_THREADS",
+                      "1"
+                    ],
+                    [
+                      "VECLIB_MAXIMUM_THREADS",
+                      "1"
+                    ],
+                    [
+                      "BLIS_NUM_THREADS",
+                      "1"
+                    ],
+                    [
+                      "KMP_AFFINITY",
+                      "disabled"
+                    ],
+                    [
+                      "OMP_PROC_BIND",
+                      "false"
+                    ],
+                    [
+                      "OMP_PLACES",
+                      null
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_385_48",
+            {
+              "tag": "list",
+              "items": [
+                "ContractError",
+                "ContractError"
+              ]
+            }
+          ],
+          [
+            "line_386_38",
+            {
+              "tag": "list",
+              "items": [
+                "blas_threads must be >= 1",
+                "blas_threads must be >= 1"
+              ]
+            }
+          ],
+          [
+            "line_403_29",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "frozenset",
+                      "items": [
+                        1,
+                        3
+                      ]
+                    },
+                    {
+                      "tag": "dict",
+                      "items": [
+                        [
+                          "affinity_before",
+                          "1,3,5"
+                        ],
+                        [
+                          "affinity_after_limit",
+                          "1,3,5"
+                        ],
+                        [
+                          "affinity_after",
+                          "1,3,5"
+                        ],
+                        [
+                          "n_affinity_before",
+                          3
+                        ],
+                        [
+                          "n_affinity_after_limit",
+                          3
+                        ],
+                        [
+                          "n_affinity_after",
+                          3
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "dict",
+                      "items": [
+                        [
+                          "OMP_NUM_THREADS",
+                          "2"
+                        ],
+                        [
+                          "MKL_NUM_THREADS",
+                          "2"
+                        ],
+                        [
+                          "OPENBLAS_NUM_THREADS",
+                          "2"
+                        ],
+                        [
+                          "NUMEXPR_NUM_THREADS",
+                          "2"
+                        ],
+                        [
+                          "VECLIB_MAXIMUM_THREADS",
+                          "2"
+                        ],
+                        [
+                          "BLIS_NUM_THREADS",
+                          "2"
+                        ],
+                        [
+                          "KMP_AFFINITY",
+                          "disabled"
+                        ],
+                        [
+                          "OMP_PROC_BIND",
+                          "false"
+                        ],
+                        [
+                          "OMP_PLACES",
+                          null
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_417_27",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "OMP_NUM_THREADS",
+                      "1"
+                    ],
+                    [
+                      "MKL_NUM_THREADS",
+                      "6"
+                    ],
+                    [
+                      "OPENBLAS_NUM_THREADS",
+                      "1"
+                    ],
+                    [
+                      "NUMEXPR_NUM_THREADS",
+                      "1"
+                    ],
+                    [
+                      "VECLIB_MAXIMUM_THREADS",
+                      "1"
+                    ],
+                    [
+                      "BLIS_NUM_THREADS",
+                      "1"
+                    ],
+                    [
+                      "KMP_AFFINITY",
+                      null
+                    ],
+                    [
+                      "OMP_PROC_BIND",
+                      null
+                    ],
+                    [
+                      "OMP_PLACES",
+                      null
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

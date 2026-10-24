@@ -1,0 +1,514 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_36_24",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "sdss_u",
+                    "sdss_g",
+                    "sdss_r",
+                    "sdss_i",
+                    "sdss_z",
+                    "decam_g",
+                    "decam_r",
+                    "decam_z",
+                    "bass_g",
+                    "bass_r",
+                    "mzls_z",
+                    "wise_w1",
+                    "wise_w2",
+                    "wise_w3",
+                    "wise_w4"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_38_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "sdss_u"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0000"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0001"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "40ac5e0000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "sdss_g"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0002"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0003"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "40ac5e0000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "sdss_r"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0004"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0005"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "40ac5e0000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "sdss_i"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0006"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0007"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "40ac5e0000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "sdss_z"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0008"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0009"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "40ac5e0000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "decam_g"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0010"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0011"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "40ac5e0000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "decam_r"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0012"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0013"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "40ac5e0000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "decam_z"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0014"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0015"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "40ac5e0000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "bass_g"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0016"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0017"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "40ac5e0000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "bass_r"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0018"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0019"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "40ac5e0000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "mzls_z"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0020"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0021"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "40ac5e0000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "wise_w1"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0022"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0023"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "407358a3d70a3d71"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "wise_w2"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0024"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0025"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "4065792f1a9fbe77"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "wise_w3"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0026"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0027"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "403fac8b43958106"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "wise_w4"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0028"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0029"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "4020b9db22d0e560"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

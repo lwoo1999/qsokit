@@ -1,0 +1,621 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "str",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_547_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame000.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame002.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_548_28",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame001.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame003.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_549_44",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "desi:7",
+                    "sdss:1-2-3"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "desi:7",
+                    "sdss:1-2-3"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_551_59",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_554_56",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "string",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_547_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame004.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame006.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_548_28",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame005.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame007.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_549_44",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "desi:7",
+                    "sdss:1-2-3"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "desi:7",
+                    "sdss:1-2-3"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_551_59",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_554_56",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "string[pyarrow]",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_547_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame008.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame010.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_548_28",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame009.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame011.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_549_44",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "desi:7",
+                    "sdss:1-2-3"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "desi:7",
+                    "sdss:1-2-3"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_551_59",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_554_56",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "object",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_547_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame012.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame014.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_548_28",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame013.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_id_dtype_matches_reference_list_assignment__frame015.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_549_44",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "desi:7",
+                    "sdss:1-2-3"
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    "desi:7",
+                    "sdss:1-2-3"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_551_59",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_554_56",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "type",
+                      "module": "pandas",
+                      "name": "StringDtype"
+                    },
+                    "str",
+                    "pyarrow",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "float",
+                        "nan"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

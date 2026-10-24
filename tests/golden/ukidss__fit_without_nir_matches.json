@@ -1,0 +1,235 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_153_38",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_159_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "LinearFitResult",
+                  "fields": [
+                    [
+                      "source_id",
+                      "sdss:7167-56604-12"
+                    ],
+                    [
+                      "z",
+                      {
+                        "tag": "float",
+                        "bits": "3ff0cccccccccccd"
+                      }
+                    ],
+                    [
+                      "status",
+                      "ok"
+                    ],
+                    [
+                      "success",
+                      true
+                    ],
+                    [
+                      "nband",
+                      7
+                    ],
+                    [
+                      "n_optical",
+                      3
+                    ],
+                    [
+                      "n_ir",
+                      4
+                    ],
+                    [
+                      "ndof",
+                      2
+                    ],
+                    [
+                      "include_cal",
+                      true
+                    ],
+                    [
+                      "error_policy",
+                      "prepare stores sigma_stat and optional cal_frac separately; the fitter must declare whether chi2 uses sigma_stat or hypot(sigma_stat, cal_frac*|fnu_jy|). Do not mix here. Default include_cal=True uses hypot(sigma_stat, cal_frac*|fnu_jy|); chi2_stat is sigma_stat only at the same best-fit parameters. Signed flux enters the Gaussian residual; no log, clip, or UL. ok requires optimizer success, finite params/prediction/derived, and Ldust>0. ndof/jac diagnostics and temperature bounds are not gates. Censored W3/W4 bands (upper_limit, blend_upper) enter only through -2 log Phi (sed.censoring); chi2 sums Gaussian bands only and the censored terms are reported separately as cens_deviance."
+                    ],
+                    [
+                      "chi2",
+                      {
+                        "tag": "float",
+                        "bits": "0000000000000000"
+                      }
+                    ],
+                    [
+                      "chi2_stat",
+                      {
+                        "tag": "float",
+                        "bits": "0000000000000000"
+                      }
+                    ],
+                    [
+                      "dust_model",
+                      0
+                    ],
+                    [
+                      "optimizer_status",
+                      1
+                    ],
+                    [
+                      "temp_at_lo_bound",
+                      false
+                    ],
+                    [
+                      "temp_at_hi_bound",
+                      false
+                    ],
+                    [
+                      "jac_rank",
+                      5
+                    ],
+                    [
+                      "jac_condition",
+                      {
+                        "tag": "float",
+                        "bits": "403979546175e07e"
+                      }
+                    ],
+                    [
+                      "n_trial_error",
+                      0
+                    ],
+                    [
+                      "n_trial_accepted",
+                      6
+                    ],
+                    [
+                      "disk_amp",
+                      {
+                        "tag": "float",
+                        "bits": "4046d977d95ec10c"
+                      }
+                    ],
+                    [
+                      "dust_temp",
+                      {
+                        "tag": "float",
+                        "bits": "4097700000000000"
+                      }
+                    ],
+                    [
+                      "dust_lbol",
+                      {
+                        "tag": "float",
+                        "bits": "4046d977d95ec10c"
+                      }
+                    ],
+                    [
+                      "av_smc",
+                      {
+                        "tag": "float",
+                        "bits": "bfc999999999999a"
+                      }
+                    ],
+                    [
+                      "av_physical",
+                      {
+                        "tag": "float",
+                        "bits": "3fcbcb7b1526e50f"
+                      }
+                    ],
+                    [
+                      "cold_dust",
+                      {
+                        "tag": "float",
+                        "bits": "4047000000000000"
+                      }
+                    ],
+                    [
+                      "log_l5100",
+                      {
+                        "tag": "float",
+                        "bits": "4046d31c123716b0"
+                      }
+                    ],
+                    [
+                      "l_dust_1to3",
+                      {
+                        "tag": "float",
+                        "bits": "49642f45af6a98f2"
+                      }
+                    ],
+                    [
+                      "log_cf",
+                      {
+                        "tag": "float",
+                        "bits": "bfb7c5e5c11a5800"
+                      }
+                    ],
+                    [
+                      "n_censored",
+                      0
+                    ],
+                    [
+                      "cens_deviance",
+                      {
+                        "tag": "float",
+                        "bits": "0000000000000000"
+                      }
+                    ],
+                    [
+                      "n_limit_exceeded",
+                      0
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_166_11",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "fit_source_ukidss requires PilotPhotometry"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

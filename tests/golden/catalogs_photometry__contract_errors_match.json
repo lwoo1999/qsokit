@@ -1,0 +1,76 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_159_18",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "photometry long missing ['fnu_jy']"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_177_18",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "n_w12 does not match long W12 band presence"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_183_18",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "photometry sources missing n_w12"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

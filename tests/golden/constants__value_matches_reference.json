@@ -1,0 +1,1413 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "AB_FNU_JY",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "40ac5e0000000000"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "ALLWISE_DN_MAGZP",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "4034800000000000"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "4033800000000000"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "4032000000000000"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "402a000000000000"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "AOII_TO_AV",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3fe61fd55a88de6a"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "CALZETTI_RV",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "4010333333333333"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "CAL_VERSION_ALLWISE",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                "allwise_dn_flatfnu_v20260914"
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "CAL_VERSION_DESI",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                "legacy_decam_ab_nmgy_v20260914"
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "CAL_VERSION_DESI_BL_W12",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                "desi_bl_vega_mag_flatfnu_v20260914"
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "CAL_VERSION_LS_DR9_W12",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                "ls_dr9_tractor_w12_ab2vega_flatfnu_v20260914"
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "CAL_VERSION_LS_DR9_W34",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                "ls_dr9_tractor_ab_nmgy_v20260914"
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "CAL_VERSION_SDSS",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                "sdss_ab_nmgy_v20260914"
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "CAL_VERSION_UNWISE",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                "unwise_vega_magzp22.5_flatfnu_v20260914"
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "CM_PER_MPC",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "45046b5755b3180c"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "C_CM_S",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "421beb9bf3a00000"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "DESI_A_OVER_EBV",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "g",
+                      {
+                        "tag": "float",
+                        "bits": "4009b645a1cac083"
+                      }
+                    ],
+                    [
+                      "r",
+                      {
+                        "tag": "float",
+                        "bits": "400151eb851eb852"
+                      }
+                    ],
+                    [
+                      "z",
+                      {
+                        "tag": "float",
+                        "bits": "3ff3604189374bc7"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "DESI_CAL_FRAC",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3f826e978d4fdf3b"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "DISK_AMP_TO_L5100",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "bfa96f1c9ea96f6b"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "GAMA_DR1_SPIRE_TO_DR2",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "250um",
+                      {
+                        "tag": "float",
+                        "bits": "3ff0666666666666"
+                      }
+                    ],
+                    [
+                      "350um",
+                      {
+                        "tag": "float",
+                        "bits": "3ff049ba5e353f7d"
+                      }
+                    ],
+                    [
+                      "500um",
+                      {
+                        "tag": "float",
+                        "bits": "3ff0353f7ced9168"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "GREENE_EARLY_LOGMBH_PIVOT",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "401f8f5c28f5c28f"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "GREENE_EARLY_MSTAR_NORM",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "421bf08eb0000000"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "GREENE_EARLY_SLOPE",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3ff547ae147ae148"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "IMF_SALPETER_TO_KROUPA",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3fe51eb851eb851f"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "KAPPA_850",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3fb3b645a1cac083"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "KORMENDY_HO_NORM",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "41bd34ce80000000"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "KORMENDY_HO_SLOPE",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3ff28f5c28f5c28f"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "LSUN_TO_ERGS",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "46e79784e31b4bb2"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "LS_DR9_W12_VEGA_TO_AB",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "4005978d4fdf3b64"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "400ab645a1cac083"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "NMGY_TO_JY_AB",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3ece75835c37dbb1"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "PACS_BG",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "4041800000000000"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "4046800000000000"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "PACS_EEF",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "100um",
+                      {
+                        "tag": "float",
+                        "bits": "3fe691a5afdb0222"
+                      }
+                    ],
+                    [
+                      "160um",
+                      {
+                        "tag": "float",
+                        "bits": "3fe9787f50174495"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "PACS_R_AP",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "100um",
+                      {
+                        "tag": "float",
+                        "bits": "4028000000000000"
+                      }
+                    ],
+                    [
+                      "160um",
+                      {
+                        "tag": "float",
+                        "bits": "4036000000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "PHOTOMETRY_CAL_VERSION",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                "v20260914"
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "SDSSWISE_ATLAS_NAME",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                "sdss-dr13-atlas.fits"
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "SDSSWISE_FOOTPRINT_DEG",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3ff3333333333333"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "SDSSWISE_NEIGHBOR_MAX_DEG",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "4004000000000000"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "SDSSWISE_NERSC_BASE",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                "https://portal.nersc.gov/cfs/cosmo/data/unwise/allwise/unwise-phot"
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "SDSSWISE_NMGY_TO_JY",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3ece75835c37dbb1"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "SDSS_AB_OFFSET",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "bfa47ae147ae147b"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "0000000000000000"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "0000000000000000"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "0000000000000000"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3f947ae147ae147b"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "SDSS_AG_OVER_EBV",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "400a6c8b43958106"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "SDSS_CAL_FRAC",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "3f8ba5e353f7ced9"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3f826e978d4fdf3b"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3f826e978d4fdf3b"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3f826e978d4fdf3b"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3f8ba5e353f7ced9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "SFR_IR_CAL",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "36f00e792dcaf70a"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "SFR_OII_CAL",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3773835deec31a72"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "UNWISE_ATLAS_NAME",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                "allsky-atlas.fits"
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "UNWISE_NERSC_BASE",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                "https://portal.nersc.gov/project/cosmo/data/unwise/allwise/unwise-coadds/fulldepth"
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "UNWISE_PIXSCALE",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "4006000000000000"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "UNWISE_VEGA_MAGZP",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "4036800000000000"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "WISE_ANNULUS_ARCSEC",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "4049000000000000"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "4051800000000000"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "WISE_AP_ARCSEC",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "w3",
+                      {
+                        "tag": "float",
+                        "bits": "4020800000000000"
+                      }
+                    ],
+                    [
+                      "w4",
+                      {
+                        "tag": "float",
+                        "bits": "4030800000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "WISE_AP_CORR_MAG",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "w3",
+                      {
+                        "tag": "float",
+                        "bits": "3fe547ae147ae148"
+                      }
+                    ],
+                    [
+                      "w4",
+                      {
+                        "tag": "float",
+                        "bits": "3fe3b645a1cac083"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "WISE_A_OVER_EBV",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "3fc78d4fdf3b645a"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3fbced916872b021"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3f98adab9f559b3d"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3f82a305532617c2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "WISE_CAL_FRAC",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "3f8e5821bff27f82"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3f8e10f048fc3106"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3f8f12cfc55912a2"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3f95b15399659590"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "WISE_CATALOG_LAM_UM",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "400b333333333333"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "4012666666666666"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "4028000000000000"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "4036000000000000"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "WISE_CATALOG_ZP_FLAMBDA",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "3d026ab316070eae"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3ce5c09c61cbd18c"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3c92c74b984b7b58"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3c577954541f76d8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "WISE_CATALOG_ZP_UNC_FLAMBDA",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "3ca176c0bda44d1b"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3c8470164011a5d3"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3c323c1b430ef9b6"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3bffd36789be9c27"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "WISE_FLAT_FNU_JY",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "407358a3d70a3d71"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "4065792f1a9fbe77"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "403fac8b43958106"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "4020b9db22d0e560"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "WISE_PHOTON_PIVOT_UM",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "400af21d53cddd6e"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "401278bac710cb29"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "4028263b256ffc11"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "4036320ba1f4b1ee"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "WISE_VEGA_ZP_JY",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "w3",
+                      {
+                        "tag": "float",
+                        "bits": "403d0b780346dc5d"
+                      }
+                    ],
+                    [
+                      "w4",
+                      {
+                        "tag": "float",
+                        "bits": "4020915b573eab36"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

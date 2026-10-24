@@ -1,0 +1,115 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_39_41",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "flux_jy",
+                      {
+                        "tag": "scalar",
+                        "array": {
+                          "tag": "array",
+                          "key": "a0000"
+                        }
+                      }
+                    ],
+                    [
+                      "flux_mJy",
+                      {
+                        "tag": "scalar",
+                        "array": {
+                          "tag": "array",
+                          "key": "a0001"
+                        }
+                      }
+                    ],
+                    [
+                      "net_nmgy",
+                      {
+                        "tag": "float",
+                        "bits": "4054000000000000"
+                      }
+                    ],
+                    [
+                      "bkg",
+                      {
+                        "tag": "float",
+                        "bits": "0000000000000000"
+                      }
+                    ],
+                    [
+                      "ap_corr_mag",
+                      {
+                        "tag": "float",
+                        "bits": "3fe3b645a1cac083"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_41_35",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0002"
+                }
+              ]
+            }
+          ],
+          [
+            "line_46_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0003"
+                }
+              ]
+            }
+          ],
+          [
+            "line_50_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0004"
+                }
+              ]
+            }
+          ],
+          [
+            "line_73_47",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0005"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

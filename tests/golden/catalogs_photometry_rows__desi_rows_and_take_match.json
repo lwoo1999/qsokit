@@ -1,0 +1,1267 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "order0",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_62_18",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "DesiOpticalRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          2
+                        ],
+                        "items": [
+                          "desi:9007199254740994",
+                          "desi:9007199254740993"
+                        ]
+                      }
+                    ],
+                    [
+                      "flux_g",
+                      {
+                        "tag": "array",
+                        "key": "a0000"
+                      }
+                    ],
+                    [
+                      "flux_r",
+                      {
+                        "tag": "array",
+                        "key": "a0001"
+                      }
+                    ],
+                    [
+                      "flux_z",
+                      {
+                        "tag": "array",
+                        "key": "a0002"
+                      }
+                    ],
+                    [
+                      "ivar_g",
+                      {
+                        "tag": "array",
+                        "key": "a0003"
+                      }
+                    ],
+                    [
+                      "ivar_r",
+                      {
+                        "tag": "array",
+                        "key": "a0004"
+                      }
+                    ],
+                    [
+                      "ivar_z",
+                      {
+                        "tag": "array",
+                        "key": "a0005"
+                      }
+                    ],
+                    [
+                      "ebv",
+                      {
+                        "tag": "array",
+                        "key": "a0006"
+                      }
+                    ],
+                    [
+                      "ls_id",
+                      {
+                        "tag": "array",
+                        "key": "a0007"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0008"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "DesiW12Rows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          2
+                        ],
+                        "items": [
+                          "desi:9007199254740994",
+                          "desi:9007199254740993"
+                        ]
+                      }
+                    ],
+                    [
+                      "w1",
+                      {
+                        "tag": "array",
+                        "key": "a0027"
+                      }
+                    ],
+                    [
+                      "w1_err",
+                      {
+                        "tag": "array",
+                        "key": "a0028"
+                      }
+                    ],
+                    [
+                      "w2",
+                      {
+                        "tag": "array",
+                        "key": "a0029"
+                      }
+                    ],
+                    [
+                      "w2_err",
+                      {
+                        "tag": "array",
+                        "key": "a0030"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0031"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_64_47",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "DesiOpticalRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          2
+                        ],
+                        "items": [
+                          "desi:9007199254740993",
+                          "desi:9007199254740994"
+                        ]
+                      }
+                    ],
+                    [
+                      "flux_g",
+                      {
+                        "tag": "array",
+                        "key": "a0009"
+                      }
+                    ],
+                    [
+                      "flux_r",
+                      {
+                        "tag": "array",
+                        "key": "a0010"
+                      }
+                    ],
+                    [
+                      "flux_z",
+                      {
+                        "tag": "array",
+                        "key": "a0011"
+                      }
+                    ],
+                    [
+                      "ivar_g",
+                      {
+                        "tag": "array",
+                        "key": "a0012"
+                      }
+                    ],
+                    [
+                      "ivar_r",
+                      {
+                        "tag": "array",
+                        "key": "a0013"
+                      }
+                    ],
+                    [
+                      "ivar_z",
+                      {
+                        "tag": "array",
+                        "key": "a0014"
+                      }
+                    ],
+                    [
+                      "ebv",
+                      {
+                        "tag": "array",
+                        "key": "a0015"
+                      }
+                    ],
+                    [
+                      "ls_id",
+                      {
+                        "tag": "array",
+                        "key": "a0016"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0017"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "DesiOpticalRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "flux_g",
+                      {
+                        "tag": "array",
+                        "key": "a0018"
+                      }
+                    ],
+                    [
+                      "flux_r",
+                      {
+                        "tag": "array",
+                        "key": "a0019"
+                      }
+                    ],
+                    [
+                      "flux_z",
+                      {
+                        "tag": "array",
+                        "key": "a0020"
+                      }
+                    ],
+                    [
+                      "ivar_g",
+                      {
+                        "tag": "array",
+                        "key": "a0021"
+                      }
+                    ],
+                    [
+                      "ivar_r",
+                      {
+                        "tag": "array",
+                        "key": "a0022"
+                      }
+                    ],
+                    [
+                      "ivar_z",
+                      {
+                        "tag": "array",
+                        "key": "a0023"
+                      }
+                    ],
+                    [
+                      "ebv",
+                      {
+                        "tag": "array",
+                        "key": "a0024"
+                      }
+                    ],
+                    [
+                      "ls_id",
+                      {
+                        "tag": "array",
+                        "key": "a0025"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0026"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "DesiW12Rows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          2
+                        ],
+                        "items": [
+                          "desi:9007199254740993",
+                          "desi:9007199254740994"
+                        ]
+                      }
+                    ],
+                    [
+                      "w1",
+                      {
+                        "tag": "array",
+                        "key": "a0032"
+                      }
+                    ],
+                    [
+                      "w1_err",
+                      {
+                        "tag": "array",
+                        "key": "a0033"
+                      }
+                    ],
+                    [
+                      "w2",
+                      {
+                        "tag": "array",
+                        "key": "a0034"
+                      }
+                    ],
+                    [
+                      "w2_err",
+                      {
+                        "tag": "array",
+                        "key": "a0035"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0036"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "DesiW12Rows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "w1",
+                      {
+                        "tag": "array",
+                        "key": "a0037"
+                      }
+                    ],
+                    [
+                      "w1_err",
+                      {
+                        "tag": "array",
+                        "key": "a0038"
+                      }
+                    ],
+                    [
+                      "w2",
+                      {
+                        "tag": "array",
+                        "key": "a0039"
+                      }
+                    ],
+                    [
+                      "w2_err",
+                      {
+                        "tag": "array",
+                        "key": "a0040"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0041"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "order1",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_62_18",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "DesiOpticalRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          1
+                        ],
+                        "items": [
+                          "desi:9007199254740993"
+                        ]
+                      }
+                    ],
+                    [
+                      "flux_g",
+                      {
+                        "tag": "array",
+                        "key": "a0042"
+                      }
+                    ],
+                    [
+                      "flux_r",
+                      {
+                        "tag": "array",
+                        "key": "a0043"
+                      }
+                    ],
+                    [
+                      "flux_z",
+                      {
+                        "tag": "array",
+                        "key": "a0044"
+                      }
+                    ],
+                    [
+                      "ivar_g",
+                      {
+                        "tag": "array",
+                        "key": "a0045"
+                      }
+                    ],
+                    [
+                      "ivar_r",
+                      {
+                        "tag": "array",
+                        "key": "a0046"
+                      }
+                    ],
+                    [
+                      "ivar_z",
+                      {
+                        "tag": "array",
+                        "key": "a0047"
+                      }
+                    ],
+                    [
+                      "ebv",
+                      {
+                        "tag": "array",
+                        "key": "a0048"
+                      }
+                    ],
+                    [
+                      "ls_id",
+                      {
+                        "tag": "array",
+                        "key": "a0049"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0050"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "DesiW12Rows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          1
+                        ],
+                        "items": [
+                          "desi:9007199254740993"
+                        ]
+                      }
+                    ],
+                    [
+                      "w1",
+                      {
+                        "tag": "array",
+                        "key": "a0069"
+                      }
+                    ],
+                    [
+                      "w1_err",
+                      {
+                        "tag": "array",
+                        "key": "a0070"
+                      }
+                    ],
+                    [
+                      "w2",
+                      {
+                        "tag": "array",
+                        "key": "a0071"
+                      }
+                    ],
+                    [
+                      "w2_err",
+                      {
+                        "tag": "array",
+                        "key": "a0072"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0073"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_64_47",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "DesiOpticalRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          1
+                        ],
+                        "items": [
+                          "desi:9007199254740993"
+                        ]
+                      }
+                    ],
+                    [
+                      "flux_g",
+                      {
+                        "tag": "array",
+                        "key": "a0051"
+                      }
+                    ],
+                    [
+                      "flux_r",
+                      {
+                        "tag": "array",
+                        "key": "a0052"
+                      }
+                    ],
+                    [
+                      "flux_z",
+                      {
+                        "tag": "array",
+                        "key": "a0053"
+                      }
+                    ],
+                    [
+                      "ivar_g",
+                      {
+                        "tag": "array",
+                        "key": "a0054"
+                      }
+                    ],
+                    [
+                      "ivar_r",
+                      {
+                        "tag": "array",
+                        "key": "a0055"
+                      }
+                    ],
+                    [
+                      "ivar_z",
+                      {
+                        "tag": "array",
+                        "key": "a0056"
+                      }
+                    ],
+                    [
+                      "ebv",
+                      {
+                        "tag": "array",
+                        "key": "a0057"
+                      }
+                    ],
+                    [
+                      "ls_id",
+                      {
+                        "tag": "array",
+                        "key": "a0058"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0059"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "DesiOpticalRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "flux_g",
+                      {
+                        "tag": "array",
+                        "key": "a0060"
+                      }
+                    ],
+                    [
+                      "flux_r",
+                      {
+                        "tag": "array",
+                        "key": "a0061"
+                      }
+                    ],
+                    [
+                      "flux_z",
+                      {
+                        "tag": "array",
+                        "key": "a0062"
+                      }
+                    ],
+                    [
+                      "ivar_g",
+                      {
+                        "tag": "array",
+                        "key": "a0063"
+                      }
+                    ],
+                    [
+                      "ivar_r",
+                      {
+                        "tag": "array",
+                        "key": "a0064"
+                      }
+                    ],
+                    [
+                      "ivar_z",
+                      {
+                        "tag": "array",
+                        "key": "a0065"
+                      }
+                    ],
+                    [
+                      "ebv",
+                      {
+                        "tag": "array",
+                        "key": "a0066"
+                      }
+                    ],
+                    [
+                      "ls_id",
+                      {
+                        "tag": "array",
+                        "key": "a0067"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0068"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "DesiW12Rows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          1
+                        ],
+                        "items": [
+                          "desi:9007199254740993"
+                        ]
+                      }
+                    ],
+                    [
+                      "w1",
+                      {
+                        "tag": "array",
+                        "key": "a0074"
+                      }
+                    ],
+                    [
+                      "w1_err",
+                      {
+                        "tag": "array",
+                        "key": "a0075"
+                      }
+                    ],
+                    [
+                      "w2",
+                      {
+                        "tag": "array",
+                        "key": "a0076"
+                      }
+                    ],
+                    [
+                      "w2_err",
+                      {
+                        "tag": "array",
+                        "key": "a0077"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0078"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "DesiW12Rows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "w1",
+                      {
+                        "tag": "array",
+                        "key": "a0079"
+                      }
+                    ],
+                    [
+                      "w1_err",
+                      {
+                        "tag": "array",
+                        "key": "a0080"
+                      }
+                    ],
+                    [
+                      "w2",
+                      {
+                        "tag": "array",
+                        "key": "a0081"
+                      }
+                    ],
+                    [
+                      "w2_err",
+                      {
+                        "tag": "array",
+                        "key": "a0082"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0083"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "order2",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_62_18",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "DesiOpticalRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "flux_g",
+                      {
+                        "tag": "array",
+                        "key": "a0084"
+                      }
+                    ],
+                    [
+                      "flux_r",
+                      {
+                        "tag": "array",
+                        "key": "a0085"
+                      }
+                    ],
+                    [
+                      "flux_z",
+                      {
+                        "tag": "array",
+                        "key": "a0086"
+                      }
+                    ],
+                    [
+                      "ivar_g",
+                      {
+                        "tag": "array",
+                        "key": "a0087"
+                      }
+                    ],
+                    [
+                      "ivar_r",
+                      {
+                        "tag": "array",
+                        "key": "a0088"
+                      }
+                    ],
+                    [
+                      "ivar_z",
+                      {
+                        "tag": "array",
+                        "key": "a0089"
+                      }
+                    ],
+                    [
+                      "ebv",
+                      {
+                        "tag": "array",
+                        "key": "a0090"
+                      }
+                    ],
+                    [
+                      "ls_id",
+                      {
+                        "tag": "array",
+                        "key": "a0091"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0092"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "DesiW12Rows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "w1",
+                      {
+                        "tag": "array",
+                        "key": "a0111"
+                      }
+                    ],
+                    [
+                      "w1_err",
+                      {
+                        "tag": "array",
+                        "key": "a0112"
+                      }
+                    ],
+                    [
+                      "w2",
+                      {
+                        "tag": "array",
+                        "key": "a0113"
+                      }
+                    ],
+                    [
+                      "w2_err",
+                      {
+                        "tag": "array",
+                        "key": "a0114"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0115"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_64_47",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "DesiOpticalRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "flux_g",
+                      {
+                        "tag": "array",
+                        "key": "a0093"
+                      }
+                    ],
+                    [
+                      "flux_r",
+                      {
+                        "tag": "array",
+                        "key": "a0094"
+                      }
+                    ],
+                    [
+                      "flux_z",
+                      {
+                        "tag": "array",
+                        "key": "a0095"
+                      }
+                    ],
+                    [
+                      "ivar_g",
+                      {
+                        "tag": "array",
+                        "key": "a0096"
+                      }
+                    ],
+                    [
+                      "ivar_r",
+                      {
+                        "tag": "array",
+                        "key": "a0097"
+                      }
+                    ],
+                    [
+                      "ivar_z",
+                      {
+                        "tag": "array",
+                        "key": "a0098"
+                      }
+                    ],
+                    [
+                      "ebv",
+                      {
+                        "tag": "array",
+                        "key": "a0099"
+                      }
+                    ],
+                    [
+                      "ls_id",
+                      {
+                        "tag": "array",
+                        "key": "a0100"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0101"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "DesiOpticalRows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "flux_g",
+                      {
+                        "tag": "array",
+                        "key": "a0102"
+                      }
+                    ],
+                    [
+                      "flux_r",
+                      {
+                        "tag": "array",
+                        "key": "a0103"
+                      }
+                    ],
+                    [
+                      "flux_z",
+                      {
+                        "tag": "array",
+                        "key": "a0104"
+                      }
+                    ],
+                    [
+                      "ivar_g",
+                      {
+                        "tag": "array",
+                        "key": "a0105"
+                      }
+                    ],
+                    [
+                      "ivar_r",
+                      {
+                        "tag": "array",
+                        "key": "a0106"
+                      }
+                    ],
+                    [
+                      "ivar_z",
+                      {
+                        "tag": "array",
+                        "key": "a0107"
+                      }
+                    ],
+                    [
+                      "ebv",
+                      {
+                        "tag": "array",
+                        "key": "a0108"
+                      }
+                    ],
+                    [
+                      "ls_id",
+                      {
+                        "tag": "array",
+                        "key": "a0109"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0110"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "DesiW12Rows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "w1",
+                      {
+                        "tag": "array",
+                        "key": "a0116"
+                      }
+                    ],
+                    [
+                      "w1_err",
+                      {
+                        "tag": "array",
+                        "key": "a0117"
+                      }
+                    ],
+                    [
+                      "w2",
+                      {
+                        "tag": "array",
+                        "key": "a0118"
+                      }
+                    ],
+                    [
+                      "w2_err",
+                      {
+                        "tag": "array",
+                        "key": "a0119"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0120"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "DesiW12Rows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "w1",
+                      {
+                        "tag": "array",
+                        "key": "a0121"
+                      }
+                    ],
+                    [
+                      "w1_err",
+                      {
+                        "tag": "array",
+                        "key": "a0122"
+                      }
+                    ],
+                    [
+                      "w2",
+                      {
+                        "tag": "array",
+                        "key": "a0123"
+                      }
+                    ],
+                    [
+                      "w2_err",
+                      {
+                        "tag": "array",
+                        "key": "a0124"
+                      }
+                    ],
+                    [
+                      "raw_multiplicity",
+                      {
+                        "tag": "array",
+                        "key": "a0125"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

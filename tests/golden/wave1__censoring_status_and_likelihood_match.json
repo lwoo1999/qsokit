@@ -1,0 +1,1689 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_63_20",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "upper_limit"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "upper_limit"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "upper_limit"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "upper_limit"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "upper_limit"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "upper_limit"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "upper_limit"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "upper_limit"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "upper_limit"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "detection"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "detection"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "detection"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "detection"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "detection"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "blend_upper"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "invalid"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "no_coverage"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_71_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "detection threshold must be finite > 0"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_81_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "array",
+                      "key": "a0000"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "array",
+                      "key": "a0001"
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "'detection' is not a censored kind"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_92_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    true
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    true
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    true
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    false
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_105_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "dict",
+                      "items": [
+                        [
+                          "n_source",
+                          2
+                        ],
+                        [
+                          "n_failing",
+                          1
+                        ],
+                        [
+                          "failing",
+                          {
+                            "tag": "dict",
+                            "items": [
+                              [
+                                "sdss:1-2-3",
+                                {
+                                  "tag": "list",
+                                  "items": [
+                                    "wise_w4:no_coverage"
+                                  ]
+                                }
+                              ]
+                            ]
+                          }
+                        ],
+                        [
+                          "ready",
+                          false
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

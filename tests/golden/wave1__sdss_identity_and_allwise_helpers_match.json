@@ -1,0 +1,276 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_255_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    null
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_261_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "Lyke20/WS22 PLATE mismatch at row 1: 2 vs 9"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_267_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "sdss:1-2-3"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_268_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "list",
+                      "items": [
+                        "desi:11",
+                        "sdss:1-2-3"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_273_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "duplicate source_id"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_278_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "SELECT u.source_id AS source_id, w.designation AS designation, w.ra AS wise_ra, w.dec AS wise_dec, w.w1flux AS w1flux, w.w1sigflux AS w1sigflux, w.w1mpro AS w1mpro, w.w1sigmpro AS w1sigmpro, w.w1snr AS w1snr, w.w2flux AS w2flux, w.w2sigflux AS w2sigflux, w.w2mpro AS w2mpro, w.w2sigmpro AS w2sigmpro, w.w2snr AS w2snr, w.w3flux AS w3flux, w.w3sigflux AS w3sigflux, w.w3mpro AS w3mpro, w.w3sigmpro AS w3sigmpro, w.w3snr AS w3snr, w.w4flux AS w4flux, w.w4sigflux AS w4sigflux, w.w4mpro AS w4mpro, w.w4sigmpro AS w4sigmpro, w.w4snr AS w4snr, w.ph_qual AS ph_qual, w.cc_flags AS cc_flags FROM TAP_UPLOAD.parents AS u, allwise_p3as_psd AS w WHERE CONTAINS(POINT(w.ra, w.dec), CIRCLE(u.ra, u.dec, 0.000555555556))=1"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_279_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "list",
+                      "items": [
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            0,
+                            2
+                          ]
+                        },
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            2,
+                            4
+                          ]
+                        },
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            4,
+                            5
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_280_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "n must be >= 0"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_285_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    "7be39eb38f81eb0c35f0ea18f9554f6edf1cfb4da357e95947e293638df2028c"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_294_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "array",
+                      "key": "a0000"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_303_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "list",
+                      "items": [
+                        "OVERFLOW"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_306_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "TAP OVERFLOW: result truncated; refusing"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

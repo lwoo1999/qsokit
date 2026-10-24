@@ -1,0 +1,108 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_38_34",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_39_35",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0001"
+                }
+              ]
+            }
+          ],
+          [
+            "line_40_59",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "east"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_45_44",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0002"
+                }
+              ]
+            }
+          ],
+          [
+            "line_47_34",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0003"
+                }
+              ]
+            }
+          ],
+          [
+            "line_49_35",
+            {
+              "tag": "list",
+              "items": [
+                "https://portal.nersc.gov/cfs/cosmo/data/unwise/allwise/unwise-phot/sdss-dr13-phot/phot-abc.fits"
+              ]
+            }
+          ],
+          [
+            "line_68_39",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "wise_sdsswise__sdsswise__frame000.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_71_56",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "wise_sdsswise__sdsswise__frame001.parquet"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

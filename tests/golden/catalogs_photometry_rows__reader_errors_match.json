@@ -1,0 +1,145 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "wise_conflict",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_113_53",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "conflicting DESI BL W1 pairs for desi:9007199254740993: [(15.0, 0.1), (15.1, 0.1)]"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "optical_conflict",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_113_53",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "conflicting DESI optical flux_g for desi:9007199254740993"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "missing",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_113_53",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "AlignmentError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "BL optical missing 1 source_id, e.g. 9007199254740994"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "survey",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_113_53",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "DESI optical loader requires desi: SourceId"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "duplicate_request",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_113_53",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "duplicate source_id"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

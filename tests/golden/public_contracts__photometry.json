@@ -1,0 +1,125 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "desi_w3_snr_proxy",
+                            "(seq_index, w3mag, e_w3mag) -> 'np.ndarray'"
+                          ],
+                          [
+                            "match_w3_det_clean",
+                            "(src_ra, src_dec, wise_ra, wise_dec, det, clean, *, radius_arcsec: 'float' = 1.0) -> 'np.ndarray'"
+                          ],
+                          [
+                            "w12_available_from_photometry",
+                            "(source_ids, *, long: 'pd.DataFrame', sources: 'SourceTable | pd.DataFrame | None' = None) -> 'np.ndarray'"
+                          ],
+                          [
+                            "w12_snr_from_photometry",
+                            "(source_ids, *, long: 'pd.DataFrame') -> 'tuple[np.ndarray, np.ndarray]'"
+                          ],
+                          [
+                            "w3_det_clean",
+                            "(det, clean) -> 'np.ndarray'"
+                          ],
+                          [
+                            "w3_snr_proxy",
+                            "(e_w3mag) -> 'np.ndarray'"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "ContractError",
+                            "(self, /, *args, **kwargs)"
+                          ],
+                          [
+                            "SkyCoord",
+                            "(self, *args, copy=True, **kwargs)"
+                          ],
+                          [
+                            "SourceId",
+                            "(self, survey: 'Survey', key: 'str') -> None"
+                          ],
+                          [
+                            "SourceTable",
+                            "(self, frame: 'pd.DataFrame', *, copy: 'bool' = True)"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "SOURCE_ID_COL",
+                            "source_id"
+                          ],
+                          [
+                            "W12_BANDS",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                "wise_w1",
+                                "wise_w2"
+                              ]
+                            }
+                          ],
+                          [
+                            "W3_SNR_FACTOR",
+                            {
+                              "tag": "float",
+                              "bits": "3ff1604189374bc7"
+                            }
+                          ],
+                          [
+                            "W3_SNR_PROXY_MIN",
+                            {
+                              "tag": "float",
+                              "bits": "4008000000000000"
+                            }
+                          ],
+                          [
+                            "WISE_MATCH_ARCSEC",
+                            {
+                              "tag": "float",
+                              "bits": "3ff0000000000000"
+                            }
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

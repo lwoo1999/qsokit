@@ -1,0 +1,93 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "as_array",
+                            "(rec, *names, dtype=<class 'float'>) -> 'np.ndarray'"
+                          ],
+                          [
+                            "assert_lyke_ws22_identity",
+                            "(lyke, ws22) -> 'None'"
+                          ],
+                          [
+                            "load_sdss_parent",
+                            "(lyke20_path: 'Path', ws22_path: 'Path') -> 'SourceTable'"
+                          ],
+                          [
+                            "open_table",
+                            "(path: 'Path')"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "ContractError",
+                            "(self, /, *args, **kwargs)"
+                          ],
+                          [
+                            "Path",
+                            "(self, *args, **kwargs)"
+                          ],
+                          [
+                            "SourceId",
+                            "(self, survey: 'Survey', key: 'str') -> None"
+                          ],
+                          [
+                            "SourceTable",
+                            "(self, frame: 'pd.DataFrame', *, copy: 'bool' = True)"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "IDENTITY_COLS",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                "PLATE",
+                                "MJD",
+                                "FIBERID"
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "qsokit.parallel:capture_cpu_affinity",
+                      "() -> 'frozenset[int] | None'"
+                    ],
+                    [
+                      "qsokit.parallel:format_affinity",
+                      "(mask: 'frozenset[int] | None') -> 'str'"
+                    ],
+                    [
+                      "qsokit.parallel:restore_cpu_affinity",
+                      "(allowed: 'frozenset[int] | None') -> 'None'"
+                    ],
+                    [
+                      "qsokit.parallel:affinity_snapshot",
+                      "() -> 'dict[str, object]'"
+                    ],
+                    [
+                      "qsokit.parallel:limit_blas_threads",
+                      "(n: 'int' = 1, *, allowed_cpus: 'frozenset[int] | None' = None) -> 'dict[str, object]'"
+                    ],
+                    [
+                      "qsokit.parallel:init_worker",
+                      "(blas_threads: 'int', allowed_cpus: 'tuple[int, ...] | None') -> 'None'"
+                    ],
+                    [
+                      "qsokit.parallel:pin_blas_threads",
+                      "() -> 'None'"
+                    ],
+                    [
+                      "qsokit.parallel:pdeathsig",
+                      "() -> 'None'"
+                    ],
+                    [
+                      "qsokit.parallel:stop_pool",
+                      "(signum=None, _frame=None) -> 'None'"
+                    ],
+                    [
+                      "qsokit.parallel:install_exit_handlers",
+                      "() -> 'None'"
+                    ],
+                    [
+                      "qsokit.parallel:open_pool",
+                      "(n_proc: 'int')"
+                    ],
+                    [
+                      "qsokit.parallel:close_pool",
+                      "(pool) -> 'None'"
+                    ],
+                    [
+                      "qsokit.rundir:RunDir.log",
+                      "(self, msg: 'str') -> 'None'"
+                    ],
+                    [
+                      "qsokit.rundir:RunDir.record_assertion",
+                      "(self, name: 'str', expected, got, tol) -> 'None'"
+                    ],
+                    [
+                      "qsokit.rundir:RunDir.require_counts",
+                      "(self, *, strict: 'bool | None' = None) -> 'None'"
+                    ],
+                    [
+                      "qsokit.rundir:RunDir.sources",
+                      "(self) -> 'Path'"
+                    ],
+                    [
+                      "qsokit.spectra.lines:run_mcmc",
+                      "(line_args, p0, *, n_walkers: 'int', n_steps: 'int', discard: 'int', thin: 'int')"
+                    ],
+                    [
+                      "qsokit.sed.ukidss:fit_source_ukidss",
+                      "(phot: 'PilotPhotometry', *, include_cal: 'bool' = True, cosmo) -> 'lf.LinearFitResult'"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

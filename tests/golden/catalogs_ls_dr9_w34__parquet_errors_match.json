@@ -1,0 +1,201 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "missing_id",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_140_66",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "AlignmentError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "DESI parent map missing desi:1"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "duplicate_map_target",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_140_66",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "DESI parent map has duplicate targetid"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "duplicate_map_ls",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_140_66",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "DESI parent map has duplicate ls_id"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "duplicate_tractor",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_140_66",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "LS DR9 tractor table has duplicate ls_id"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "missing_column",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_140_66",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "<tmp>/tractor.parquet missing column 'flux_w3'"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "wrong_survey",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_140_66",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "DESI LS DR9 loader requires desi: SourceId"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "duplicate_request",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_140_66",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ContractError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "duplicate source_id"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

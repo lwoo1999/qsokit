@@ -1,0 +1,102 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_63_35",
+            {
+              "tag": "list",
+              "items": [
+                3
+              ]
+            }
+          ],
+          [
+            "line_65_15",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0004"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0008"
+                }
+              ]
+            }
+          ],
+          [
+            "line_66_25",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0001"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0005"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0009"
+                }
+              ]
+            }
+          ],
+          [
+            "line_67_15",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0002"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0006"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0010"
+                }
+              ]
+            }
+          ],
+          [
+            "line_68_25",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0003"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0007"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0011"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

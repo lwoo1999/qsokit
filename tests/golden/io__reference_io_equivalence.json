@@ -1,0 +1,264 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_142_44",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": []
+                },
+                {
+                  "tag": "list",
+                  "items": []
+                },
+                {
+                  "tag": "list",
+                  "items": []
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        0,
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        0,
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        0,
+                        1
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        0,
+                        1999
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "int_pairs",
+                  "delta": {
+                    "tag": "array",
+                    "key": "a0000"
+                  }
+                },
+                {
+                  "tag": "int_pairs",
+                  "delta": {
+                    "tag": "array",
+                    "key": "a0001"
+                  }
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        0,
+                        2000
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "int_pairs",
+                  "delta": {
+                    "tag": "array",
+                    "key": "a0002"
+                  }
+                },
+                {
+                  "tag": "int_pairs",
+                  "delta": {
+                    "tag": "array",
+                    "key": "a0003"
+                  }
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        0,
+                        2000
+                      ]
+                    },
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        2000,
+                        2001
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "int_pairs",
+                  "delta": {
+                    "tag": "array",
+                    "key": "a0004"
+                  }
+                },
+                {
+                  "tag": "int_pairs",
+                  "delta": {
+                    "tag": "array",
+                    "key": "a0005"
+                  }
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        0,
+                        2000
+                      ]
+                    },
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        2000,
+                        4000
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "int_pairs",
+                  "delta": {
+                    "tag": "array",
+                    "key": "a0006"
+                  }
+                },
+                {
+                  "tag": "int_pairs",
+                  "delta": {
+                    "tag": "array",
+                    "key": "a0007"
+                  }
+                },
+                {
+                  "tag": "int_pairs",
+                  "delta": {
+                    "tag": "array",
+                    "key": "a0008"
+                  }
+                },
+                {
+                  "tag": "int_pairs",
+                  "delta": {
+                    "tag": "array",
+                    "key": "a0009"
+                  }
+                },
+                {
+                  "tag": "int_pairs",
+                  "delta": {
+                    "tag": "array",
+                    "key": "a0010"
+                  }
+                },
+                {
+                  "tag": "list",
+                  "items": []
+                },
+                {
+                  "tag": "list",
+                  "items": []
+                },
+                {
+                  "tag": "list",
+                  "items": []
+                }
+              ]
+            }
+          ],
+          [
+            "line_148_44",
+            {
+              "tag": "list",
+              "items": [
+                "ContractError",
+                "ContractError"
+              ]
+            }
+          ],
+          [
+            "line_149_34",
+            {
+              "tag": "list",
+              "items": [
+                "chunk_size must be > 0",
+                "chunk_size must be > 0"
+              ]
+            }
+          ],
+          [
+            "line_156_37",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "bytes",
+                  "hex": "7b0a2020227768656e223a2022323032302d30312d30322030333a30343a30352b30303a3030222c0a2020226e223a20322c0a2020226f6b223a20747275650a7d0a"
+                }
+              ]
+            }
+          ],
+          [
+            "line_166_60",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "io__reference_io_equivalence__frame000.parquet"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

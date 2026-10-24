@@ -1,0 +1,138 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "align_frame_by_source_id",
+                            "(frame: 'pd.DataFrame', source_ids) -> 'pd.DataFrame'"
+                          ],
+                          [
+                            "as_array",
+                            "(rec, *names, dtype=<class 'float'>) -> 'np.ndarray'"
+                          ],
+                          [
+                            "col",
+                            "(rec, *names)"
+                          ],
+                          [
+                            "dataclass",
+                            "(cls=None, /, *, init=True, repr=True, eq=True, order=False, unsafe_hash=False, frozen=False, match_args=True, kw_only=False, slots=False, weakref_slot=False)"
+                          ],
+                          [
+                            "load_desi_bl_w12_by_id",
+                            "(path: 'Path', source_ids) -> 'DesiW12Rows'"
+                          ],
+                          [
+                            "load_desi_optical_by_id",
+                            "(path: 'Path', source_ids) -> 'DesiOpticalRows'"
+                          ],
+                          [
+                            "load_sdss_photometry_by_id",
+                            "(path: 'Path', source_ids) -> 'SdssRows'"
+                          ],
+                          [
+                            "open_table",
+                            "(path: 'Path')"
+                          ],
+                          [
+                            "take_desi_optical_rows",
+                            "(rows: 'DesiOpticalRows', source_ids) -> 'DesiOpticalRows'"
+                          ],
+                          [
+                            "take_desi_w12_rows",
+                            "(rows: 'DesiW12Rows', source_ids) -> 'DesiW12Rows'"
+                          ],
+                          [
+                            "take_sdss_rows",
+                            "(rows: 'SdssRows', source_ids) -> 'SdssRows'"
+                          ],
+                          [
+                            "wanted_source_ids",
+                            "(source_ids) -> 'list[str]'"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "AlignmentError",
+                            "(self, /, *args, **kwargs)"
+                          ],
+                          [
+                            "ContractError",
+                            "(self, /, *args, **kwargs)"
+                          ],
+                          [
+                            "DesiOpticalRows",
+                            "(self, source_id: 'np.ndarray', flux_g: 'np.ndarray', flux_r: 'np.ndarray', flux_z: 'np.ndarray', ivar_g: 'np.ndarray', ivar_r: 'np.ndarray', ivar_z: 'np.ndarray', ebv: 'np.ndarray', ls_id: 'np.ndarray', raw_multiplicity: 'np.ndarray') -> None"
+                          ],
+                          [
+                            "DesiW12Rows",
+                            "(self, source_id: 'np.ndarray', w1: 'np.ndarray', w1_err: 'np.ndarray', w2: 'np.ndarray', w2_err: 'np.ndarray', raw_multiplicity: 'np.ndarray') -> None"
+                          ],
+                          [
+                            "Path",
+                            "(self, *args, **kwargs)"
+                          ],
+                          [
+                            "SdssRows",
+                            "(self, source_id: 'np.ndarray', psfflux: 'np.ndarray', psfflux_ivar: 'np.ndarray', extinction: 'np.ndarray', w1_flux: 'np.ndarray', w1_ivar: 'np.ndarray', w2_flux: 'np.ndarray', w2_ivar: 'np.ndarray', raw_multiplicity: 'np.ndarray') -> None"
+                          ],
+                          [
+                            "SourceId",
+                            "(self, survey: 'Survey', key: 'str') -> None"
+                          ],
+                          [
+                            "defaultdict",
+                            "(self, /, *args, **kwargs)"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "FOLD_RULE",
+                            "DESI BL duplicates fold by TARGETID when LS_ID and optical FLUX/IVAR/EBV match including NaN state; WISE uses the unique valid (mag, err>0) pair per band. Do not average, take-first, or stitch mag/err across rows. Conflicting distinct valid pairs raise. Requested SourceId duplicates are refused. Position and z come from parents."
+                          ],
+                          [
+                            "SOURCE_ID_COL",
+                            "source_id"
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

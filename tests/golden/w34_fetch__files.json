@@ -1,0 +1,82 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "state",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "files",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "unwise-syn0000a-w4-img-m.fits",
+                            {
+                              "tag": "dict",
+                              "items": [
+                                [
+                                  "bytes",
+                                  16781760
+                                ],
+                                [
+                                  "sha256",
+                                  "a4f2bf8c0127860c61a7376c6605de0a9f5259a0a33082faffb60dbc4ee59dea"
+                                ]
+                              ]
+                            }
+                          ],
+                          [
+                            "unwise-syn0000a-w4-invvar-m.fits.gz",
+                            {
+                              "tag": "dict",
+                              "items": [
+                                [
+                                  "bytes",
+                                  16854
+                                ],
+                                [
+                                  "sha256",
+                                  "6338afc8cbfc28685c4c9da261fc853f4ecf897e8c62c96e2bdae03bd796732d"
+                                ]
+                              ]
+                            }
+                          ],
+                          [
+                            "unwise-syn0000a-w4-n-m.fits.gz",
+                            {
+                              "tag": "dict",
+                              "items": [
+                                [
+                                  "bytes",
+                                  8690
+                                ],
+                                [
+                                  "sha256",
+                                  "3f09bf319035c3bad5380c686b6eecd3df2459fd8c3d4ecee188d0a4a6282d4b"
+                                ]
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

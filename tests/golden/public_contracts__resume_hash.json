@@ -1,0 +1,101 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "reuse_or_refuse_model_contract",
+                            "(path: 'Path', model_contract: 'dict') -> 'dict'"
+                          ],
+                          [
+                            "num_token",
+                            "(value) -> 'str'"
+                          ],
+                          [
+                            "build_sed_model_contract",
+                            "(*, include_cal: 'bool') -> 'dict'"
+                          ],
+                          [
+                            "source_photometry_payload",
+                            "(phot: 'SourcePhotometry') -> 'dict'"
+                          ],
+                          [
+                            "sed_chunk_input_hash",
+                            "(records: 'list[SourcePhotometry]', *, model_contract: 'dict') -> 'str'"
+                          ],
+                          [
+                            "verify_result_hash",
+                            "(path: 'Path', stored) -> 'None'"
+                          ],
+                          [
+                            "build_photometry_input_contract",
+                            "(*, parents_path: 'Path', lyke_path: 'Path', bl_optical_path: 'Path', bl_wise_path: 'Path', allwise_nearest_path: 'Path', fold_rule: 'str') -> 'dict'"
+                          ],
+                          [
+                            "build_photometry_ls_input_contract",
+                            "(*, parents_path: 'Path', lyke_path: 'Path', bl_optical_path: 'Path', bl_wise_path: 'Path', ls_desi_parquet: 'Path', ls_desi_map: 'Path', ls_sdss_north: 'Path', ls_sdss_south: 'Path', dr16q_path: 'Path', fold_rule: 'str', region_rule: 'str') -> 'dict'"
+                          ],
+                          [
+                            "photometry_chunk_input_hash",
+                            "(*, source_ids: 'list[str]', z, survey, input_contract: 'dict') -> 'str'"
+                          ],
+                          [
+                            "admit_prior_contract",
+                            "(prior: 'dict', current: 'dict', equivalence: 'dict') -> 'None'"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": []
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "EQUIVALENCE_KIND",
+                            "sed_code_equivalence_v1"
+                          ],
+                          [
+                            "EQUIVALENT_CODE_FILE",
+                            "sed/linear_fit.py"
+                          ],
+                          [
+                            "PRIOR_RESUME_KIND",
+                            "sed_prior_chunks_v1"
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

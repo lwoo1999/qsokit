@@ -1,0 +1,38 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_23_38",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "type",
+                  "module": "builtins",
+                  "name": "float"
+                }
+              ]
+            }
+          ],
+          [
+            "line_24_32",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3fbd2c7d7281d2c8"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

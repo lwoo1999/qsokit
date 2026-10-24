@@ -1,0 +1,420 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_72_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        {
+                          "tag": "float",
+                          "bits": "3ef53e80994286b8"
+                        },
+                        {
+                          "tag": "scalar",
+                          "array": {
+                            "tag": "array",
+                            "key": "a0000"
+                          }
+                        },
+                        {
+                          "tag": "scalar",
+                          "array": {
+                            "tag": "array",
+                            "key": "a0001"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        {
+                          "tag": "float",
+                          "bits": "0000000000000000"
+                        },
+                        {
+                          "tag": "float",
+                          "bits": "0000000000000000"
+                        },
+                        false
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        {
+                          "tag": "float",
+                          "bits": "0000000000000000"
+                        },
+                        {
+                          "tag": "float",
+                          "bits": "0000000000000000"
+                        },
+                        false
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        {
+                          "tag": "float",
+                          "bits": "0000000000000000"
+                        },
+                        {
+                          "tag": "float",
+                          "bits": "0000000000000000"
+                        },
+                        false
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "unknown UKIDSS band 'not-a-band'"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_90_42",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "record",
+                      "name": "BandMeasurement",
+                      "fields": [
+                        [
+                          "band",
+                          "ukidss_y"
+                        ],
+                        [
+                          "fnu_jy",
+                          {
+                            "tag": "float",
+                            "bits": "3ef5eafcdc658734"
+                          }
+                        ],
+                        [
+                          "sigma_stat_jy",
+                          {
+                            "tag": "float",
+                            "bits": "3eb026541bee37ed"
+                          }
+                        ],
+                        [
+                          "cal_version",
+                          "ukidss_las_v20260917"
+                        ],
+                        [
+                          "source",
+                          "ukidss_las"
+                        ],
+                        [
+                          "kind",
+                          "gaussian"
+                        ],
+                        [
+                          "cal_frac",
+                          null
+                        ],
+                        [
+                          "ph_qual",
+                          null
+                        ],
+                        [
+                          "cc_flag",
+                          null
+                        ],
+                        [
+                          "limit_nsigma",
+                          null
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "BandMeasurement",
+                      "fields": [
+                        [
+                          "band",
+                          "ukidss_k"
+                        ],
+                        [
+                          "fnu_jy",
+                          {
+                            "tag": "float",
+                            "bits": "3efa98c76c56beac"
+                          }
+                        ],
+                        [
+                          "sigma_stat_jy",
+                          {
+                            "tag": "float",
+                            "bits": "3ebf5b07afc9fd91"
+                          }
+                        ],
+                        [
+                          "cal_version",
+                          "ukidss_las_v20260917"
+                        ],
+                        [
+                          "source",
+                          "ukidss_las"
+                        ],
+                        [
+                          "kind",
+                          "gaussian"
+                        ],
+                        [
+                          "cal_frac",
+                          null
+                        ],
+                        [
+                          "ph_qual",
+                          null
+                        ],
+                        [
+                          "cc_flag",
+                          null
+                        ],
+                        [
+                          "limit_nsigma",
+                          null
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_91_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "ContractError",
+                        {
+                          "tag": "tuple",
+                          "items": [
+                            "ebv must be finite >= 0, got -0.1"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_106_24",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "ukidss_y",
+                    "ukidss_j",
+                    "ukidss_h",
+                    "ukidss_k"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_108_24",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "ukidss_y"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0002"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0003"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "409fa80000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "ukidss_j"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0004"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0005"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "4097e80000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "ukidss_h"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0006"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0007"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "408fd80000000000"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "PhotonKernel",
+                  "fields": [
+                    [
+                      "name",
+                      "ukidss_k"
+                    ],
+                    [
+                      "wavelength_um",
+                      {
+                        "tag": "array",
+                        "key": "a0008"
+                      }
+                    ],
+                    [
+                      "response",
+                      {
+                        "tag": "array",
+                        "key": "a0009"
+                      }
+                    ],
+                    [
+                      "zeropoint_jy",
+                      {
+                        "tag": "float",
+                        "bits": "4083b80000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

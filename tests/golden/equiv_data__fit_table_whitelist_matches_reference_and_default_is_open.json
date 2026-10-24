@@ -1,0 +1,212 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_271_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "fit_0",
+                    "fit_1",
+                    "fit_2",
+                    "fit_3",
+                    "fit_4",
+                    "fit_5",
+                    "fit_6",
+                    "fit_7",
+                    "fit_8",
+                    "fit_9",
+                    "fit_10"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_281_40",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame000.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_282_18",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "fit_0",
+                    "fit_1",
+                    "fit_2",
+                    "fit_3",
+                    "fit_4",
+                    "fit_5",
+                    "fit_6",
+                    "fit_7",
+                    "fit_8",
+                    "fit_9",
+                    "fit_10"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_285_12",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame001.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame002.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame003.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame004.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame005.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame006.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame007.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame008.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame009.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame010.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame011.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_294_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_297_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_299_16",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__fit_table_whitelist_matches_reference_and_default_is_open__frame012.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_302_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_303_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_320_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

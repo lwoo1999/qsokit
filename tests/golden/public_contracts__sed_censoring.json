@@ -1,0 +1,131 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "blend_identifiable",
+                            "(max_abs_rho, sigma_split, sigma_blend) -> 'bool'"
+                          ],
+                          [
+                            "classify",
+                            "(flux, sigma, *, coverage: 'bool', identifiable: 'bool' = True, nsigma: 'float' = 3.0) -> 'str'"
+                          ],
+                          [
+                            "neg2loglike_censored",
+                            "(model, *, kind: 'str', fnu, sigma_stat, cal_frac=None, nsigma=None)"
+                          ],
+                          [
+                            "w34_constraint_audit",
+                            "(records) -> 'dict'"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "ContractError",
+                            "(self, /, *args, **kwargs)"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "BLEND_UPPER",
+                            "blend_upper"
+                          ],
+                          [
+                            "DETECTION",
+                            "detection"
+                          ],
+                          [
+                            "INVALID",
+                            "invalid"
+                          ],
+                          [
+                            "NO_COVERAGE",
+                            "no_coverage"
+                          ],
+                          [
+                            "RHO_MAX",
+                            {
+                              "tag": "float",
+                              "bits": "3feccccccccccccd"
+                            }
+                          ],
+                          [
+                            "SIG_RATIO_MAX",
+                            {
+                              "tag": "float",
+                              "bits": "4008000000000000"
+                            }
+                          ],
+                          [
+                            "STATUSES",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                "detection",
+                                "upper_limit",
+                                "blend_upper",
+                                "no_coverage",
+                                "invalid"
+                              ]
+                            }
+                          ],
+                          [
+                            "UPPER_LIMIT",
+                            "upper_limit"
+                          ],
+                          [
+                            "W34_DETECT_NSIGMA",
+                            {
+                              "tag": "float",
+                              "bits": "4008000000000000"
+                            }
+                          ],
+                          [
+                            "W34_DETECT_NSIGMA_PROVISIONAL",
+                            {
+                              "tag": "float",
+                              "bits": "4008000000000000"
+                            }
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

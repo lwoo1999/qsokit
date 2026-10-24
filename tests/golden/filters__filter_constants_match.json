@@ -1,0 +1,93 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_60_33",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0001"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0002"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0003"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0004"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0005"
+                }
+              ]
+            }
+          ],
+          [
+            "line_61_32",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0006"
+                }
+              ]
+            }
+          ],
+          [
+            "line_62_35",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0007"
+                }
+              ]
+            }
+          ],
+          [
+            "line_63_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0008"
+                }
+              ]
+            }
+          ],
+          [
+            "line_64_30",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0009"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

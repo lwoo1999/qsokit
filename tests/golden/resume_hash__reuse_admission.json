@@ -1,0 +1,103 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "state",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "created",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "kind",
+                            "sed_model_v1"
+                          ],
+                          [
+                            "include_cal",
+                            true
+                          ],
+                          [
+                            "n",
+                            1
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "reused",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "kind",
+                            "sed_model_v1"
+                          ],
+                          [
+                            "include_cal",
+                            true
+                          ],
+                          [
+                            "n",
+                            1
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "manifest",
+                      {
+                        "tag": "bytes",
+                        "hex": "7b0a2020226b696e64223a20227365645f6d6f64656c5f7631222c0a202022696e636c7564655f63616c223a20747275652c0a2020226e223a20310a7d0a"
+                      }
+                    ],
+                    [
+                      "refusal",
+                      {
+                        "tag": "tuple",
+                        "items": [
+                          "err",
+                          "ContractError"
+                        ]
+                      }
+                    ],
+                    [
+                      "admitted",
+                      {
+                        "tag": "tuple",
+                        "items": [
+                          "ok",
+                          null
+                        ]
+                      }
+                    ],
+                    [
+                      "denied",
+                      {
+                        "tag": "tuple",
+                        "items": [
+                          "err",
+                          "ContractError"
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

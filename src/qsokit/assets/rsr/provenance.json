@@ -1,0 +1,23 @@
+{
+  "bass-g.txt": {
+    "url": "https://www.legacysurvey.org/files/bass-g.txt",
+    "sha256": "6e42218fac15b94b9797d0fdb299f86cf3207362b341b782a1aa15a4cd75b8e0",
+    "response_column": 4,
+    "wavelength_unit": "Angstrom",
+    "notes": "CCD QE + airmass 1.0 atmosphere; not the naked filter column"
+  },
+  "bass-r.txt": {
+    "url": "https://www.legacysurvey.org/files/bass-r.txt",
+    "sha256": "6794fcb4d14b69a493f54e5717f5fc1a82c16e755ce2b1706b98e5b8d1e4d2f0",
+    "response_column": 4,
+    "wavelength_unit": "Angstrom",
+    "notes": "CCD QE + airmass 1.0 atmosphere; not the naked filter column"
+  },
+  "kpzdccdcorr3.txt": {
+    "url": "https://www.legacysurvey.org/files/kpzdccdcorr3.txt",
+    "sha256": "28bc8dcbd37ebe03a1dfd761679efe89e6556dc715852bfdb177b3db56c27c3e",
+    "response_column": 2,
+    "wavelength_unit": "Angstrom",
+    "notes": "MzLS full-system curve. Naked kpzd.txt is not the total response."
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "merge",
+                            "(ls_nb: 'pd.DataFrame', supp: 'list[pd.DataFrame]') -> 'pd.DataFrame'"
+                          ],
+                          [
+                            "ps1_rows",
+                            "(ps1: 'pd.DataFrame', ls_all: 'pd.DataFrame') -> 'pd.DataFrame'"
+                          ],
+                          [
+                            "supp_id",
+                            "(catalog: 'str', objid) -> 'np.int64'"
+                          ],
+                          [
+                            "unwise_rows",
+                            "(uw: 'pd.DataFrame', ls_outer: 'pd.DataFrame', ps1_kept: 'pd.DataFrame', lsless: 'pd.DataFrame') -> 'pd.DataFrame'"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": []
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "COLS",
+                            {
+                              "tag": "list",
+                              "items": [
+                                "ls_id",
+                                "ra",
+                                "dec",
+                                "type",
+                                "flux_w1",
+                                "flux_ivar_w1",
+                                "set",
+                                "source_catalog"
+                              ]
+                            }
+                          ],
+                          [
+                            "PS1_LS_ARCSEC",
+                            {
+                              "tag": "float",
+                              "bits": "3ff0000000000000"
+                            }
+                          ],
+                          [
+                            "PS1_SELF_ARCSEC",
+                            {
+                              "tag": "float",
+                              "bits": "3ff0000000000000"
+                            }
+                          ],
+                          [
+                            "W1_MATCH_ARCSEC",
+                            {
+                              "tag": "float",
+                              "bits": "4008000000000000"
+                            }
+                          ],
+                          [
+                            "W1_VEGA_TO_AB_MAG",
+                            {
+                              "tag": "float",
+                              "bits": "4005978d4fdf3b64"
+                            }
+                          ],
+                          [
+                            "ZONE_INNER_ARCSEC",
+                            {
+                              "tag": "float",
+                              "bits": "4018000000000000"
+                            }
+                          ],
+                          [
+                            "ZONE_OUTER_ARCSEC",
+                            {
+                              "tag": "float",
+                              "bits": "4050800000000000"
+                            }
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

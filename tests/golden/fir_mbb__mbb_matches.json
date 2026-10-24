@@ -1,0 +1,944 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_94_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "scalar",
+                  "array": {
+                    "tag": "array",
+                    "key": "a0000"
+                  }
+                }
+              ]
+            }
+          ],
+          [
+            "line_98_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0001"
+                }
+              ]
+            }
+          ],
+          [
+            "line_102_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0002"
+                }
+              ]
+            }
+          ],
+          [
+            "line_105_49",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0003"
+                }
+              ]
+            }
+          ],
+          [
+            "line_121_17",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0004"
+                }
+              ]
+            }
+          ],
+          [
+            "line_122_18",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0005"
+                }
+              ]
+            }
+          ],
+          [
+            "line_123_17",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0006"
+                }
+              ]
+            }
+          ],
+          [
+            "line_136_19",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0007"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0008"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0009"
+                }
+              ]
+            }
+          ],
+          [
+            "line_141_30",
+            {
+              "tag": "list",
+              "items": [
+                null
+              ]
+            }
+          ],
+          [
+            "line_142_18",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0010"
+                }
+              ]
+            }
+          ],
+          [
+            "line_166_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0011"
+                }
+              ]
+            }
+          ],
+          [
+            "line_180_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0012"
+                }
+              ]
+            }
+          ],
+          [
+            "line_196_15",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "Td",
+                      {
+                        "tag": "float",
+                        "bits": "4038ffffff80b125"
+                      }
+                    ],
+                    [
+                      "logMd",
+                      {
+                        "tag": "float",
+                        "bits": "402100000011da6a"
+                      }
+                    ],
+                    [
+                      "log10_A_agn",
+                      {
+                        "tag": "float",
+                        "bits": "4043000008372a8a"
+                      }
+                    ],
+                    [
+                      "LIR",
+                      {
+                        "tag": "float",
+                        "bits": "425abf33bf0da2fb"
+                      }
+                    ],
+                    [
+                      "LFIR",
+                      {
+                        "tag": "float",
+                        "bits": "425aa26b2a0edafe"
+                      }
+                    ],
+                    [
+                      "LIR_err",
+                      {
+                        "tag": "tuple",
+                        "items": [
+                          {
+                            "tag": "scalar",
+                            "array": {
+                              "tag": "array",
+                              "key": "a0013"
+                            }
+                          },
+                          {
+                            "tag": "scalar",
+                            "array": {
+                              "tag": "array",
+                              "key": "a0014"
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      "chi2",
+                      {
+                        "tag": "float",
+                        "bits": "3cfc5cca0432aabb"
+                      }
+                    ],
+                    [
+                      "dof",
+                      2
+                    ],
+                    [
+                      "n_ok",
+                      5
+                    ],
+                    [
+                      "template_idx",
+                      0
+                    ],
+                    [
+                      "perturb_bands",
+                      {
+                        "tag": "list",
+                        "items": [
+                          "100um",
+                          "160um",
+                          "250um",
+                          "350um",
+                          "500um"
+                        ]
+                      }
+                    ],
+                    [
+                      "estimator",
+                      "legacy"
+                    ],
+                    [
+                      "popt",
+                      {
+                        "tag": "array",
+                        "key": "a0015"
+                      }
+                    ],
+                    [
+                      "mc",
+                      {
+                        "tag": "array",
+                        "key": "a0016"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_213_17",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "chi2_rec",
+                      {
+                        "tag": "float",
+                        "bits": "3cfc5cca0432aabb"
+                      }
+                    ],
+                    [
+                      "n_ok",
+                      5
+                    ],
+                    [
+                      "dof",
+                      2
+                    ],
+                    [
+                      "LIR_rec",
+                      {
+                        "tag": "float",
+                        "bits": "425abf33bf0da2fb"
+                      }
+                    ],
+                    [
+                      "LFIR_rec",
+                      {
+                        "tag": "float",
+                        "bits": "425aa26b2a0edafe"
+                      }
+                    ],
+                    [
+                      "chi2_w1w2",
+                      {
+                        "tag": "float",
+                        "bits": "0000000000000000"
+                      }
+                    ],
+                    [
+                      "chi2_w3w4",
+                      {
+                        "tag": "float",
+                        "bits": "0000000000000000"
+                      }
+                    ],
+                    [
+                      "chi2_fir",
+                      {
+                        "tag": "float",
+                        "bits": "3cfc5cca0432aabb"
+                      }
+                    ],
+                    [
+                      "bands",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "dict",
+                            "items": [
+                              [
+                                "name",
+                                "W1"
+                              ],
+                              [
+                                "lam_um",
+                                {
+                                  "tag": "float",
+                                  "bits": "400b333333333333"
+                                }
+                              ],
+                              [
+                                "ok",
+                                false
+                              ],
+                              [
+                                "flux_mJy",
+                                null
+                              ],
+                              [
+                                "err_bootstrap_mJy",
+                                null
+                              ],
+                              [
+                                "fit_err_mJy",
+                                null
+                              ],
+                              [
+                                "model_mJy",
+                                null
+                              ],
+                              [
+                                "cold_mJy",
+                                null
+                              ],
+                              [
+                                "nuclear_mJy",
+                                null
+                              ],
+                              [
+                                "resid_mJy",
+                                null
+                              ],
+                              [
+                                "pull_fit",
+                                null
+                              ]
+                            ]
+                          },
+                          {
+                            "tag": "dict",
+                            "items": [
+                              [
+                                "name",
+                                "W2"
+                              ],
+                              [
+                                "lam_um",
+                                {
+                                  "tag": "float",
+                                  "bits": "4012666666666666"
+                                }
+                              ],
+                              [
+                                "ok",
+                                false
+                              ],
+                              [
+                                "flux_mJy",
+                                null
+                              ],
+                              [
+                                "err_bootstrap_mJy",
+                                null
+                              ],
+                              [
+                                "fit_err_mJy",
+                                null
+                              ],
+                              [
+                                "model_mJy",
+                                null
+                              ],
+                              [
+                                "cold_mJy",
+                                null
+                              ],
+                              [
+                                "nuclear_mJy",
+                                null
+                              ],
+                              [
+                                "resid_mJy",
+                                null
+                              ],
+                              [
+                                "pull_fit",
+                                null
+                              ]
+                            ]
+                          },
+                          {
+                            "tag": "dict",
+                            "items": [
+                              [
+                                "name",
+                                "W3"
+                              ],
+                              [
+                                "lam_um",
+                                {
+                                  "tag": "float",
+                                  "bits": "4028000000000000"
+                                }
+                              ],
+                              [
+                                "ok",
+                                false
+                              ],
+                              [
+                                "flux_mJy",
+                                null
+                              ],
+                              [
+                                "err_bootstrap_mJy",
+                                null
+                              ],
+                              [
+                                "fit_err_mJy",
+                                null
+                              ],
+                              [
+                                "model_mJy",
+                                null
+                              ],
+                              [
+                                "cold_mJy",
+                                null
+                              ],
+                              [
+                                "nuclear_mJy",
+                                null
+                              ],
+                              [
+                                "resid_mJy",
+                                null
+                              ],
+                              [
+                                "pull_fit",
+                                null
+                              ]
+                            ]
+                          },
+                          {
+                            "tag": "dict",
+                            "items": [
+                              [
+                                "name",
+                                "W4"
+                              ],
+                              [
+                                "lam_um",
+                                {
+                                  "tag": "float",
+                                  "bits": "4036000000000000"
+                                }
+                              ],
+                              [
+                                "ok",
+                                false
+                              ],
+                              [
+                                "flux_mJy",
+                                null
+                              ],
+                              [
+                                "err_bootstrap_mJy",
+                                null
+                              ],
+                              [
+                                "fit_err_mJy",
+                                null
+                              ],
+                              [
+                                "model_mJy",
+                                null
+                              ],
+                              [
+                                "cold_mJy",
+                                null
+                              ],
+                              [
+                                "nuclear_mJy",
+                                null
+                              ],
+                              [
+                                "resid_mJy",
+                                null
+                              ],
+                              [
+                                "pull_fit",
+                                null
+                              ]
+                            ]
+                          },
+                          {
+                            "tag": "dict",
+                            "items": [
+                              [
+                                "name",
+                                "100um"
+                              ],
+                              [
+                                "lam_um",
+                                {
+                                  "tag": "float",
+                                  "bits": "4059000000000000"
+                                }
+                              ],
+                              [
+                                "ok",
+                                true
+                              ],
+                              [
+                                "flux_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "40009adfb0a45848"
+                                }
+                              ],
+                              [
+                                "err_bootstrap_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3fba9165e76d5a0d"
+                                }
+                              ],
+                              [
+                                "fit_err_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3fba9165e76d5a0d"
+                                }
+                              ],
+                              [
+                                "model_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "40009adfb12492ef"
+                                }
+                              ],
+                              [
+                                "cold_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "40009adfae7c1c19"
+                                }
+                              ],
+                              [
+                                "nuclear_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3e5543b6b09a3c46"
+                                }
+                              ],
+                              [
+                                "resid_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "be300754e0000000"
+                                }
+                              ],
+                              [
+                                "pull_fit",
+                                {
+                                  "tag": "float",
+                                  "bits": "be634e4aa15b469f"
+                                }
+                              ]
+                            ]
+                          },
+                          {
+                            "tag": "dict",
+                            "items": [
+                              [
+                                "name",
+                                "160um"
+                              ],
+                              [
+                                "lam_um",
+                                {
+                                  "tag": "float",
+                                  "bits": "4064000000000000"
+                                }
+                              ],
+                              [
+                                "ok",
+                                true
+                              ],
+                              [
+                                "flux_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "4026cb4e5f79df53"
+                                }
+                              ],
+                              [
+                                "err_bootstrap_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3fe23c3eb2c7e5dc"
+                                }
+                              ],
+                              [
+                                "fit_err_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3fe23c3eb2c7e5dc"
+                                }
+                              ],
+                              [
+                                "model_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "4026cb4e5e512948"
+                                }
+                              ],
+                              [
+                                "cold_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "4026cb4e5e243a13"
+                                }
+                              ],
+                              [
+                                "nuclear_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3e36779a78de7cff"
+                                }
+                              ],
+                              [
+                                "resid_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3e628b60b0000000"
+                                }
+                              ],
+                              [
+                                "pull_fit",
+                                {
+                                  "tag": "float",
+                                  "bits": "3e70456eb7126e9f"
+                                }
+                              ]
+                            ]
+                          },
+                          {
+                            "tag": "dict",
+                            "items": [
+                              [
+                                "name",
+                                "250um"
+                              ],
+                              [
+                                "lam_um",
+                                {
+                                  "tag": "float",
+                                  "bits": "406f400000000000"
+                                }
+                              ],
+                              [
+                                "ok",
+                                true
+                              ],
+                              [
+                                "flux_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "40306b48b3510ad7"
+                                }
+                              ],
+                              [
+                                "err_bootstrap_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3fea45411ee81158"
+                                }
+                              ],
+                              [
+                                "fit_err_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3fea45411ee81158"
+                                }
+                              ],
+                              [
+                                "model_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "40306b48b316e844"
+                                }
+                              ],
+                              [
+                                "cold_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "40306b48b3116383"
+                                }
+                              ],
+                              [
+                                "nuclear_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3e161303395d7a75"
+                                }
+                              ],
+                              [
+                                "resid_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3e4d114980000000"
+                                }
+                              ],
+                              [
+                                "pull_fit",
+                                {
+                                  "tag": "float",
+                                  "bits": "3e51b419175a65ed"
+                                }
+                              ]
+                            ]
+                          },
+                          {
+                            "tag": "dict",
+                            "items": [
+                              [
+                                "name",
+                                "350um"
+                              ],
+                              [
+                                "lam_um",
+                                {
+                                  "tag": "float",
+                                  "bits": "4075e00000000000"
+                                }
+                              ],
+                              [
+                                "ok",
+                                true
+                              ],
+                              [
+                                "flux_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "4028f655902a083a"
+                                }
+                              ],
+                              [
+                                "err_bootstrap_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3fe3f8447354d362"
+                                }
+                              ],
+                              [
+                                "fit_err_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3fe3f8447354d362"
+                                }
+                              ],
+                              [
+                                "model_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "4028f65590611e3d"
+                                }
+                              ],
+                              [
+                                "cold_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "4028f655905d7bac"
+                                }
+                              ],
+                              [
+                                "nuclear_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3dfd1486b2a8860c"
+                                }
+                              ],
+                              [
+                                "resid_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "be3b8b0180000000"
+                                }
+                              ],
+                              [
+                                "pull_fit",
+                                {
+                                  "tag": "float",
+                                  "bits": "be46115635153f13"
+                                }
+                              ]
+                            ]
+                          },
+                          {
+                            "tag": "dict",
+                            "items": [
+                              [
+                                "name",
+                                "500um"
+                              ],
+                              [
+                                "lam_um",
+                                {
+                                  "tag": "float",
+                                  "bits": "407f400000000000"
+                                }
+                              ],
+                              [
+                                "ok",
+                                true
+                              ],
+                              [
+                                "flux_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "4019ed68c7ff560a"
+                                }
+                              ],
+                              [
+                                "err_bootstrap_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3fd4bded6ccc44d5"
+                                }
+                              ],
+                              [
+                                "fit_err_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3fd4bded6ccc44d5"
+                                }
+                              ],
+                              [
+                                "model_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "4019ed68c8ab3827"
+                                }
+                              ],
+                              [
+                                "cold_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "4019ed68c8a943e7"
+                                }
+                              ],
+                              [
+                                "nuclear_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "3ddf43fbb8ed687c"
+                                }
+                              ],
+                              [
+                                "resid_mJy",
+                                {
+                                  "tag": "float",
+                                  "bits": "be457c43a0000000"
+                                }
+                              ],
+                              [
+                                "pull_fit",
+                                {
+                                  "tag": "float",
+                                  "bits": "be6092d2acb6d6d4"
+                                }
+                              ]
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

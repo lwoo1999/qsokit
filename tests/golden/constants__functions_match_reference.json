@@ -1,0 +1,149 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_45_34",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "4024aaf5c6995566"
+                },
+                {
+                  "tag": "float",
+                  "bits": "40176e62f7ab6632"
+                },
+                {
+                  "tag": "float",
+                  "bits": "4011e167a95c853b"
+                },
+                {
+                  "tag": "float",
+                  "bits": "400c0379e217dd2c"
+                },
+                {
+                  "tag": "float",
+                  "bits": "400a6adb750cbe47"
+                },
+                {
+                  "tag": "float",
+                  "bits": "3ff6aad176c74e50"
+                },
+                {
+                  "tag": "float",
+                  "bits": "3fdb75f76364d858"
+                }
+              ]
+            }
+          ],
+          [
+            "line_46_42",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "4022c48f6032ef00"
+                },
+                {
+                  "tag": "float",
+                  "bits": "4013a1962ade9965"
+                },
+                {
+                  "tag": "float",
+                  "bits": "400c2935b91f70dc"
+                },
+                {
+                  "tag": "float",
+                  "bits": "400469e0487e4393"
+                },
+                {
+                  "tag": "float",
+                  "bits": "4002d141db7324ae"
+                },
+                {
+                  "tag": "float",
+                  "bits": "3fddde790e506c78"
+                },
+                {
+                  "tag": "float",
+                  "bits": "bfe0ab6ab4b3fa38"
+                }
+              ]
+            }
+          ],
+          [
+            "line_48_52",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_51_64",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "4023f2ac0d1bcf82"
+                },
+                {
+                  "tag": "float",
+                  "bits": "40248ccca7a0cb52"
+                },
+                {
+                  "tag": "float",
+                  "bits": "40265c9a65626e68"
+                },
+                {
+                  "tag": "float",
+                  "bits": "4026f6baffe76a38"
+                },
+                {
+                  "tag": "float",
+                  "bits": "40270d27a32d773c"
+                },
+                {
+                  "tag": "float",
+                  "bits": "4027a7483db2730c"
+                }
+              ]
+            }
+          ],
+          [
+            "line_54_54",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "40245e269729d54e"
+                },
+                {
+                  "tag": "float",
+                  "bits": "402679191de676fd"
+                },
+                {
+                  "tag": "float",
+                  "bits": "402713154465809d"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

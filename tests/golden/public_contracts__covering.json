@@ -1,0 +1,73 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "apply_cf_k",
+                            "(logcf, log_l5100, z, log_mbh, coef)"
+                          ],
+                          [
+                            "cf_k_coefficients",
+                            "(logcf, log_l5100, z, log_mbh)"
+                          ],
+                          [
+                            "log_cf",
+                            "(l_dust_1to3, log_l5100) -> 'np.ndarray'"
+                          ],
+                          [
+                            "lsq_linear",
+                            "(A, b, bounds=(-inf, inf), method='trf', tol=1e-10, lsq_solver=None, lsmr_tol=None, max_iter=None, verbose=0, *, lsmr_maxiter=None)"
+                          ],
+                          [
+                            "residual_cf_k",
+                            "(logcf, log_l5100, z, log_mbh)"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "ContractError",
+                            "(self, /, *args, **kwargs)"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": []
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

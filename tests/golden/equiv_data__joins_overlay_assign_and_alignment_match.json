@@ -1,0 +1,166 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_213_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__joins_overlay_assign_and_alignment_match__frame000.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_216_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_229_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__joins_overlay_assign_and_alignment_match__frame001.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_231_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_237_32",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__joins_overlay_assign_and_alignment_match__frame002.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_238_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_243_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "AlignmentError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_247_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "AlignmentError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_251_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "AlignmentError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_255_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "AlignmentError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_265_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__joins_overlay_assign_and_alignment_match__frame003.parquet"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_32_24",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dtype",
+                  "value": "<f8"
+                }
+              ]
+            }
+          ],
+          [
+            "line_33_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_34_45",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3fe6b2654e5a0dc1"
+                }
+              ]
+            }
+          ],
+          [
+            "line_37_58",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "3ff39c35435ff72f"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3fa0125e0236c2a0"
+                    },
+                    24
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_40_48",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "pixscale",
+                      {
+                        "tag": "float",
+                        "bits": "4006000000000000"
+                      }
+                    ],
+                    [
+                      "stamp_px",
+                      60
+                    ],
+                    [
+                      "aperture_arcsec",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "w3",
+                            {
+                              "tag": "float",
+                              "bits": "4020800000000000"
+                            }
+                          ],
+                          [
+                            "w4",
+                            {
+                              "tag": "float",
+                              "bits": "4030800000000000"
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "annulus_arcsec",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "4049000000000000"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4051800000000000"
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      "csv_ap_corr_mag",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "w3",
+                            {
+                              "tag": "float",
+                              "bits": "3fe547ae147ae148"
+                            }
+                          ],
+                          [
+                            "w4",
+                            {
+                              "tag": "float",
+                              "bits": "3fe3b645a1cac083"
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "csv_zero_point_jy",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "w3",
+                            {
+                              "tag": "float",
+                              "bits": "403d0b780346dc5d"
+                            }
+                          ],
+                          [
+                            "w4",
+                            {
+                              "tag": "float",
+                              "bits": "4020915b573eab36"
+                            }
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "catalogue_zero_point_jy",
+                      {
+                        "tag": "list",
+                        "items": [
+                          {
+                            "tag": "float",
+                            "bits": "407358a3d70a3d71"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4065792f1a9fbe77"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "403fac8b43958106"
+                          },
+                          {
+                            "tag": "float",
+                            "bits": "4020b9db22d0e560"
+                          }
+                        ]
+                      }
+                    ],
+                    [
+                      "unwise_magzp",
+                      {
+                        "tag": "float",
+                        "bits": "4036800000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

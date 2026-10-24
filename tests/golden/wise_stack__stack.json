@@ -1,0 +1,134 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_77_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "array",
+                      "key": "a0000"
+                    },
+                    {
+                      "tag": "array",
+                      "key": "a0001"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_83_15",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "flux_jy",
+                      {
+                        "tag": "scalar",
+                        "array": {
+                          "tag": "array",
+                          "key": "a0002"
+                        }
+                      }
+                    ],
+                    [
+                      "flux_mJy",
+                      {
+                        "tag": "scalar",
+                        "array": {
+                          "tag": "array",
+                          "key": "a0003"
+                        }
+                      }
+                    ],
+                    [
+                      "net_nmgy",
+                      {
+                        "tag": "float",
+                        "bits": "4037e98ed9e6b766"
+                      }
+                    ],
+                    [
+                      "bkg",
+                      {
+                        "tag": "float",
+                        "bits": "3ff0000000000000"
+                      }
+                    ],
+                    [
+                      "ap_corr_mag",
+                      {
+                        "tag": "float",
+                        "bits": "3fe547ae147ae148"
+                      }
+                    ],
+                    [
+                      "n_used",
+                      2
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_84_27",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0004"
+                }
+              ]
+            }
+          ],
+          [
+            "line_88_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "float",
+                      "bits": "38c34db77612364d"
+                    },
+                    {
+                      "tag": "float",
+                      "bits": "3f511ee9df8a33f4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_110_31",
+            {
+              "tag": "list",
+              "items": [
+                "bin,band,n_input,n_valid,n_src,n_missing,flux_mJy,err16_mJy,err84_mJy\n0,w3,2,2,2,0,0.0010449680250161882,0.0010449680250161882,0.002089936050032377\n0,w4,2,2,2,0,0.0005697698372826551,0.0005697698372826551,0.0005697698372826551\n"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

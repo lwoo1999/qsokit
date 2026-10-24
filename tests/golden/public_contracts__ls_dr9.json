@@ -1,0 +1,93 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "build_query",
+                            "(lsids: 'list[int]') -> 'str'"
+                          ],
+                          [
+                            "fetch_chunk",
+                            "(lsids: 'list[int]', *, timeout_s: 'float' = 600.0) -> 'bytes'"
+                          ],
+                          [
+                            "main",
+                            "() -> 'None'"
+                          ],
+                          [
+                            "merge_chunks",
+                            "(chunk_dir: 'Path', out_parquet: 'Path') -> 'pd.DataFrame'"
+                          ],
+                          [
+                            "pull_chunks",
+                            "(lsids: 'list[int]', chunk_dir: 'Path', *, chunk_size: 'int' = 1000, log_fn=<built-in function print>) -> 'None'"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "Path",
+                            "(self, *args, **kwargs)"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "COLUMNS",
+                            "t.ls_id, t.release, t.brickid, t.objid, t.ra, t.dec, t.type, t.brick_primary, t.flux_w1, t.flux_w2, t.flux_w3, t.flux_w4, t.flux_ivar_w1, t.flux_ivar_w2, t.flux_ivar_w3, t.flux_ivar_w4, t.mw_transmission_w1, t.mw_transmission_w2, t.mw_transmission_w3, t.mw_transmission_w4, t.nobs_w1, t.nobs_w2, t.nobs_w3, t.nobs_w4, t.rchisq_w1, t.rchisq_w2, t.rchisq_w3, t.rchisq_w4, t.wisemask_w1, t.wisemask_w2, t.maskbits, t.ebv"
+                          ],
+                          [
+                            "MAX_RETRIES",
+                            4
+                          ],
+                          [
+                            "RETRY_BACKOFF_S",
+                            {
+                              "tag": "float",
+                              "bits": "4034000000000000"
+                            }
+                          ],
+                          [
+                            "TAP_SYNC",
+                            "https://datalab.noirlab.edu/tap/sync"
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_52_42",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "success",
+                      true
+                    ],
+                    [
+                      "shape_usable",
+                      true
+                    ],
+                    [
+                      "centroid_dx_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "3f7e05b02beb6000"
+                      }
+                    ],
+                    [
+                      "centroid_dy_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "3f8b7e1aed78d000"
+                      }
+                    ],
+                    [
+                      "centroid_offset_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "3f8f52e04daa9d63"
+                      }
+                    ],
+                    [
+                      "centroid_offset_fwhm",
+                      {
+                        "tag": "float",
+                        "bits": "3f4bb08263c57e65"
+                      }
+                    ],
+                    [
+                      "fwhm_fit_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "40321e55c85b22de"
+                      }
+                    ],
+                    [
+                      "fwhm_nominal_arcsec",
+                      {
+                        "tag": "float",
+                        "bits": "403219999999999a"
+                      }
+                    ],
+                    [
+                      "fwhm_ratio",
+                      {
+                        "tag": "float",
+                        "bits": "3ff0042f8aec247a"
+                      }
+                    ],
+                    [
+                      "peak_snr",
+                      {
+                        "tag": "float",
+                        "bits": "407f446c51511502"
+                      }
+                    ],
+                    [
+                      "fit_rms_over_bg_rms",
+                      {
+                        "tag": "float",
+                        "bits": "3fec2743bc56d679"
+                      }
+                    ],
+                    [
+                      "edge_bias_over_bg_rms",
+                      {
+                        "tag": "float",
+                        "bits": "3fc5d761cad12bfb"
+                      }
+                    ],
+                    [
+                      "finite_fraction",
+                      {
+                        "tag": "float",
+                        "bits": "3ff0000000000000"
+                      }
+                    ],
+                    [
+                      "zero_fraction",
+                      {
+                        "tag": "float",
+                        "bits": "0000000000000000"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_59_16",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "dict",
+                      "items": [
+                        [
+                          "bin",
+                          0
+                        ],
+                        [
+                          "band",
+                          "100um"
+                        ],
+                        [
+                          "success",
+                          true
+                        ],
+                        [
+                          "shape_usable",
+                          true
+                        ],
+                        [
+                          "centroid_dx_arcsec",
+                          {
+                            "tag": "float",
+                            "bits": "3f6a62be6fa84000"
+                          }
+                        ],
+                        [
+                          "centroid_dy_arcsec",
+                          {
+                            "tag": "float",
+                            "bits": "3f84a57ee4c0b800"
+                          }
+                        ],
+                        [
+                          "centroid_offset_arcsec",
+                          {
+                            "tag": "float",
+                            "bits": "3f85acb46d4bd303"
+                          }
+                        ],
+                        [
+                          "centroid_offset_fwhm",
+                          {
+                            "tag": "float",
+                            "bits": "3f4e6ba7e5bfc0dc"
+                          }
+                        ],
+                        [
+                          "fwhm_fit_arcsec",
+                          {
+                            "tag": "float",
+                            "bits": "4026d83ab8a2dd08"
+                          }
+                        ],
+                        [
+                          "fwhm_nominal_arcsec",
+                          {
+                            "tag": "float",
+                            "bits": "4026cccccccccccd"
+                          }
+                        ],
+                        [
+                          "fwhm_ratio",
+                          {
+                            "tag": "float",
+                            "bits": "3ff00805472eebf4"
+                          }
+                        ],
+                        [
+                          "peak_snr",
+                          {
+                            "tag": "float",
+                            "bits": "407e994714e5d155"
+                          }
+                        ],
+                        [
+                          "fit_rms_over_bg_rms",
+                          {
+                            "tag": "float",
+                            "bits": "3fee3e66c8d525c4"
+                          }
+                        ],
+                        [
+                          "edge_bias_over_bg_rms",
+                          {
+                            "tag": "float",
+                            "bits": "3fc4651db84a6176"
+                          }
+                        ],
+                        [
+                          "finite_fraction",
+                          {
+                            "tag": "float",
+                            "bits": "3ff0000000000000"
+                          }
+                        ],
+                        [
+                          "zero_fraction",
+                          {
+                            "tag": "float",
+                            "bits": "0000000000000000"
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

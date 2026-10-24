@@ -1,0 +1,45 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_71_22",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "4000000000000000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_72_9",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "FileNotFoundError",
+                    {
+                      "tag": "tuple",
+                      "items": [
+                        "radio catalog not found: <tmp>/absent.fits"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

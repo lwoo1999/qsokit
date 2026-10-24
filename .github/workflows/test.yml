@@ -1,0 +1,28 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: latest-3.11
+            python-version: "3.11"
+            pins: ""
+          - name: latest-3.13
+            python-version: "3.13"
+            pins: ""
+          # Same versions as the cluster's anaconda python (checked 2026-10-22).
+          - name: server-pins
+            python-version: "3.11"
+            pins: "numpy==1.24.3 pandas==2.0.3 astropy==7.1.0 scipy==1.15.3 pyarrow==11.0.0 pyyaml==6.0 threadpoolctl==2.2.0"
+    name: ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv venv --python ${{ matrix.python-version }}
+      - run: uv pip install -e ".[dev]" ${{ matrix.pins }}
+      - run: uv run --no-sync python -c "import numpy, pandas, pyarrow; print(numpy.__version__, pandas.__version__, pyarrow.__version__)"
+      - run: uv run --no-sync ruff check src tests && uv run --no-sync ruff format --check src tests
+      - run: uv run --no-sync pytest -q

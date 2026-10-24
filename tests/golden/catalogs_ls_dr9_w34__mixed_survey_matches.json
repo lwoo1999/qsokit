@@ -1,0 +1,330 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_92_48",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "record",
+                  "name": "LsW34Rows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          4
+                        ],
+                        "items": [
+                          "desi:9007199254740994",
+                          "sdss:2-6-3",
+                          "desi:9007199254740993",
+                          "sdss:1-5-2"
+                        ]
+                      }
+                    ],
+                    [
+                      "flux_w3",
+                      {
+                        "tag": "array",
+                        "key": "a0000"
+                      }
+                    ],
+                    [
+                      "ivar_w3",
+                      {
+                        "tag": "array",
+                        "key": "a0001"
+                      }
+                    ],
+                    [
+                      "flux_w4",
+                      {
+                        "tag": "array",
+                        "key": "a0002"
+                      }
+                    ],
+                    [
+                      "ivar_w4",
+                      {
+                        "tag": "array",
+                        "key": "a0003"
+                      }
+                    ],
+                    [
+                      "provenance",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "mw_transmission_w3",
+                            {
+                              "tag": "array",
+                              "key": "a0004"
+                            }
+                          ],
+                          [
+                            "mw_transmission_w4",
+                            {
+                              "tag": "array",
+                              "key": "a0005"
+                            }
+                          ],
+                          [
+                            "nobs_w3",
+                            {
+                              "tag": "array",
+                              "key": "a0006"
+                            }
+                          ],
+                          [
+                            "nobs_w4",
+                            {
+                              "tag": "array",
+                              "key": "a0007"
+                            }
+                          ],
+                          [
+                            "rchisq_w3",
+                            {
+                              "tag": "array",
+                              "key": "a0008"
+                            }
+                          ],
+                          [
+                            "rchisq_w4",
+                            {
+                              "tag": "array",
+                              "key": "a0009"
+                            }
+                          ],
+                          [
+                            "wisemask_w1",
+                            {
+                              "tag": "array",
+                              "key": "a0010"
+                            }
+                          ],
+                          [
+                            "wisemask_w2",
+                            {
+                              "tag": "array",
+                              "key": "a0011"
+                            }
+                          ],
+                          [
+                            "maskbits",
+                            {
+                              "tag": "array",
+                              "key": "a0012"
+                            }
+                          ],
+                          [
+                            "ebv",
+                            {
+                              "tag": "array",
+                              "key": "a0013"
+                            }
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "LsW34Rows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          0
+                        ],
+                        "items": []
+                      }
+                    ],
+                    [
+                      "flux_w3",
+                      {
+                        "tag": "array",
+                        "key": "a0014"
+                      }
+                    ],
+                    [
+                      "ivar_w3",
+                      {
+                        "tag": "array",
+                        "key": "a0015"
+                      }
+                    ],
+                    [
+                      "flux_w4",
+                      {
+                        "tag": "array",
+                        "key": "a0016"
+                      }
+                    ],
+                    [
+                      "ivar_w4",
+                      {
+                        "tag": "array",
+                        "key": "a0017"
+                      }
+                    ],
+                    [
+                      "provenance",
+                      {
+                        "tag": "dict",
+                        "items": []
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "record",
+                  "name": "LsW34Rows",
+                  "fields": [
+                    [
+                      "source_id",
+                      {
+                        "tag": "object_array",
+                        "shape": [
+                          1
+                        ],
+                        "items": [
+                          "sdss:1-5-1"
+                        ]
+                      }
+                    ],
+                    [
+                      "flux_w3",
+                      {
+                        "tag": "array",
+                        "key": "a0018"
+                      }
+                    ],
+                    [
+                      "ivar_w3",
+                      {
+                        "tag": "array",
+                        "key": "a0019"
+                      }
+                    ],
+                    [
+                      "flux_w4",
+                      {
+                        "tag": "array",
+                        "key": "a0020"
+                      }
+                    ],
+                    [
+                      "ivar_w4",
+                      {
+                        "tag": "array",
+                        "key": "a0021"
+                      }
+                    ],
+                    [
+                      "provenance",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "mw_transmission_w3",
+                            {
+                              "tag": "array",
+                              "key": "a0022"
+                            }
+                          ],
+                          [
+                            "mw_transmission_w4",
+                            {
+                              "tag": "array",
+                              "key": "a0023"
+                            }
+                          ],
+                          [
+                            "nobs_w3",
+                            {
+                              "tag": "array",
+                              "key": "a0024"
+                            }
+                          ],
+                          [
+                            "nobs_w4",
+                            {
+                              "tag": "array",
+                              "key": "a0025"
+                            }
+                          ],
+                          [
+                            "rchisq_w3",
+                            {
+                              "tag": "array",
+                              "key": "a0026"
+                            }
+                          ],
+                          [
+                            "rchisq_w4",
+                            {
+                              "tag": "array",
+                              "key": "a0027"
+                            }
+                          ],
+                          [
+                            "wisemask_w1",
+                            {
+                              "tag": "array",
+                              "key": "a0028"
+                            }
+                          ],
+                          [
+                            "wisemask_w2",
+                            {
+                              "tag": "array",
+                              "key": "a0029"
+                            }
+                          ],
+                          [
+                            "maskbits",
+                            {
+                              "tag": "array",
+                              "key": "a0030"
+                            }
+                          ],
+                          [
+                            "ebv",
+                            {
+                              "tag": "array",
+                              "key": "a0031"
+                            }
+                          ],
+                          [
+                            "use_north",
+                            {
+                              "tag": "array",
+                              "key": "a0032"
+                            }
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

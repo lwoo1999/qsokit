@@ -1,0 +1,54 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "state",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "scaled",
+                      {
+                        "tag": "frame",
+                        "file": "w34_rows__convert__frame000.parquet"
+                      }
+                    ],
+                    [
+                      "unscaled",
+                      {
+                        "tag": "frame",
+                        "file": "w34_rows__convert__frame001.parquet"
+                      }
+                    ],
+                    [
+                      "flags",
+                      {
+                        "tag": "frame",
+                        "file": "w34_rows__convert__frame002.parquet"
+                      }
+                    ],
+                    [
+                      "censored",
+                      {
+                        "tag": "frame",
+                        "file": "w34_rows__convert__frame003.parquet"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

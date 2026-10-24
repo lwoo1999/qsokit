@@ -1,0 +1,6 @@
+{
+ "n_stamps_half_A": 737,
+ "ee_model_49p5_internal_unit": 0.8286294940539394,
+ "source": "w4_core_failed_percell_20260923/stamps.npz",
+ "rule": "median of all half-A stamps (w34_core._core); fixed; no cell selection"
+}

@@ -1,0 +1,550 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_97_14",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "record",
+                      "name": "SourcePhotometry",
+                      "fields": [
+                        [
+                          "source_id",
+                          "sdss:7167-56604-12"
+                        ],
+                        [
+                          "z",
+                          {
+                            "tag": "float",
+                            "bits": "3ff0cccccccccccd"
+                          }
+                        ],
+                        [
+                          "bands",
+                          {
+                            "tag": "tuple",
+                            "items": [
+                              {
+                                "tag": "record",
+                                "name": "BandMeasurement",
+                                "fields": [
+                                  [
+                                    "band",
+                                    "sdss_u"
+                                  ],
+                                  [
+                                    "fnu_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f15a82a30e38ea2"
+                                    }
+                                  ],
+                                  [
+                                    "sigma_stat_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3e9bb887eca864a7"
+                                    }
+                                  ],
+                                  [
+                                    "cal_version",
+                                    "sdss_ab_nmgy_v20260914"
+                                  ],
+                                  [
+                                    "source",
+                                    "dr16q_psfflux"
+                                  ],
+                                  [
+                                    "kind",
+                                    "gaussian"
+                                  ],
+                                  [
+                                    "cal_frac",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f8ba5e353f7ced9"
+                                    }
+                                  ],
+                                  [
+                                    "ph_qual",
+                                    null
+                                  ],
+                                  [
+                                    "cc_flag",
+                                    null
+                                  ],
+                                  [
+                                    "limit_nsigma",
+                                    null
+                                  ]
+                                ]
+                              },
+                              {
+                                "tag": "record",
+                                "name": "BandMeasurement",
+                                "fields": [
+                                  [
+                                    "band",
+                                    "sdss_g"
+                                  ],
+                                  [
+                                    "fnu_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f1ebd2464525c22"
+                                    }
+                                  ],
+                                  [
+                                    "sigma_stat_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3e9a3b00559b9d21"
+                                    }
+                                  ],
+                                  [
+                                    "cal_version",
+                                    "sdss_ab_nmgy_v20260914"
+                                  ],
+                                  [
+                                    "source",
+                                    "dr16q_psfflux"
+                                  ],
+                                  [
+                                    "kind",
+                                    "gaussian"
+                                  ],
+                                  [
+                                    "cal_frac",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f826e978d4fdf3b"
+                                    }
+                                  ],
+                                  [
+                                    "ph_qual",
+                                    null
+                                  ],
+                                  [
+                                    "cc_flag",
+                                    null
+                                  ],
+                                  [
+                                    "limit_nsigma",
+                                    null
+                                  ]
+                                ]
+                              },
+                              {
+                                "tag": "record",
+                                "name": "BandMeasurement",
+                                "fields": [
+                                  [
+                                    "band",
+                                    "sdss_r"
+                                  ],
+                                  [
+                                    "fnu_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f241e57be744932"
+                                    }
+                                  ],
+                                  [
+                                    "sigma_stat_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3e99c0704ff10188"
+                                    }
+                                  ],
+                                  [
+                                    "cal_version",
+                                    "sdss_ab_nmgy_v20260914"
+                                  ],
+                                  [
+                                    "source",
+                                    "dr16q_psfflux"
+                                  ],
+                                  [
+                                    "kind",
+                                    "gaussian"
+                                  ],
+                                  [
+                                    "cal_frac",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f826e978d4fdf3b"
+                                    }
+                                  ],
+                                  [
+                                    "ph_qual",
+                                    null
+                                  ],
+                                  [
+                                    "cc_flag",
+                                    null
+                                  ],
+                                  [
+                                    "limit_nsigma",
+                                    null
+                                  ]
+                                ]
+                              },
+                              {
+                                "tag": "record",
+                                "name": "BandMeasurement",
+                                "fields": [
+                                  [
+                                    "band",
+                                    "sdss_i"
+                                  ],
+                                  [
+                                    "fnu_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f21713bcdbfd9a2"
+                                    }
+                                  ],
+                                  [
+                                    "sigma_stat_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3e9983ffb67d9623"
+                                    }
+                                  ],
+                                  [
+                                    "cal_version",
+                                    "sdss_ab_nmgy_v20260914"
+                                  ],
+                                  [
+                                    "source",
+                                    "dr16q_psfflux"
+                                  ],
+                                  [
+                                    "kind",
+                                    "gaussian"
+                                  ],
+                                  [
+                                    "cal_frac",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f826e978d4fdf3b"
+                                    }
+                                  ],
+                                  [
+                                    "ph_qual",
+                                    null
+                                  ],
+                                  [
+                                    "cc_flag",
+                                    null
+                                  ],
+                                  [
+                                    "limit_nsigma",
+                                    null
+                                  ]
+                                ]
+                              },
+                              {
+                                "tag": "record",
+                                "name": "BandMeasurement",
+                                "fields": [
+                                  [
+                                    "band",
+                                    "sdss_z"
+                                  ],
+                                  [
+                                    "fnu_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f183d0ff19349cc"
+                                    }
+                                  ],
+                                  [
+                                    "sigma_stat_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3e98d1fbd8a7350b"
+                                    }
+                                  ],
+                                  [
+                                    "cal_version",
+                                    "sdss_ab_nmgy_v20260914"
+                                  ],
+                                  [
+                                    "source",
+                                    "dr16q_psfflux"
+                                  ],
+                                  [
+                                    "kind",
+                                    "gaussian"
+                                  ],
+                                  [
+                                    "cal_frac",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f8ba5e353f7ced9"
+                                    }
+                                  ],
+                                  [
+                                    "ph_qual",
+                                    null
+                                  ],
+                                  [
+                                    "cc_flag",
+                                    null
+                                  ],
+                                  [
+                                    "limit_nsigma",
+                                    null
+                                  ]
+                                ]
+                              },
+                              {
+                                "tag": "record",
+                                "name": "BandMeasurement",
+                                "fields": [
+                                  [
+                                    "band",
+                                    "wise_w1"
+                                  ],
+                                  [
+                                    "fnu_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3ecf28c8f9bf0056"
+                                    }
+                                  ],
+                                  [
+                                    "sigma_stat_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3e62946f85e44443"
+                                    }
+                                  ],
+                                  [
+                                    "cal_version",
+                                    "unwise_vega_magzp22.5_flatfnu_v20260914"
+                                  ],
+                                  [
+                                    "source",
+                                    "unwise_catalog"
+                                  ],
+                                  [
+                                    "kind",
+                                    "gaussian"
+                                  ],
+                                  [
+                                    "cal_frac",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f8e5821bff27f82"
+                                    }
+                                  ],
+                                  [
+                                    "ph_qual",
+                                    null
+                                  ],
+                                  [
+                                    "cc_flag",
+                                    null
+                                  ],
+                                  [
+                                    "limit_nsigma",
+                                    null
+                                  ]
+                                ]
+                              },
+                              {
+                                "tag": "record",
+                                "name": "BandMeasurement",
+                                "fields": [
+                                  [
+                                    "band",
+                                    "wise_w2"
+                                  ],
+                                  [
+                                    "fnu_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3eb9f0603c6af117"
+                                    }
+                                  ],
+                                  [
+                                    "sigma_stat_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3e560bec63d18b14"
+                                    }
+                                  ],
+                                  [
+                                    "cal_version",
+                                    "unwise_vega_magzp22.5_flatfnu_v20260914"
+                                  ],
+                                  [
+                                    "source",
+                                    "unwise_catalog"
+                                  ],
+                                  [
+                                    "kind",
+                                    "gaussian"
+                                  ],
+                                  [
+                                    "cal_frac",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f8e10f048fc3106"
+                                    }
+                                  ],
+                                  [
+                                    "ph_qual",
+                                    null
+                                  ],
+                                  [
+                                    "cc_flag",
+                                    null
+                                  ],
+                                  [
+                                    "limit_nsigma",
+                                    null
+                                  ]
+                                ]
+                              },
+                              {
+                                "tag": "record",
+                                "name": "BandMeasurement",
+                                "fields": [
+                                  [
+                                    "band",
+                                    "wise_w3"
+                                  ],
+                                  [
+                                    "fnu_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3ee0c3bbdb46b041"
+                                    }
+                                  ],
+                                  [
+                                    "sigma_stat_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3e9ad2c62ba44d35"
+                                    }
+                                  ],
+                                  [
+                                    "cal_version",
+                                    "allwise_dn_flatfnu_v20260914"
+                                  ],
+                                  [
+                                    "source",
+                                    "allwise_dn"
+                                  ],
+                                  [
+                                    "kind",
+                                    "gaussian"
+                                  ],
+                                  [
+                                    "cal_frac",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f8f12cfc55912a2"
+                                    }
+                                  ],
+                                  [
+                                    "ph_qual",
+                                    "B"
+                                  ],
+                                  [
+                                    "cc_flag",
+                                    "0"
+                                  ],
+                                  [
+                                    "limit_nsigma",
+                                    null
+                                  ]
+                                ]
+                              },
+                              {
+                                "tag": "record",
+                                "name": "BandMeasurement",
+                                "fields": [
+                                  [
+                                    "band",
+                                    "wise_w4"
+                                  ],
+                                  [
+                                    "fnu_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f214a69e55bf124"
+                                    }
+                                  ],
+                                  [
+                                    "sigma_stat_jy",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3efbaa4308931b6c"
+                                    }
+                                  ],
+                                  [
+                                    "cal_version",
+                                    "allwise_dn_flatfnu_v20260914"
+                                  ],
+                                  [
+                                    "source",
+                                    "allwise_dn"
+                                  ],
+                                  [
+                                    "kind",
+                                    "gaussian"
+                                  ],
+                                  [
+                                    "cal_frac",
+                                    {
+                                      "tag": "float",
+                                      "bits": "3f95b15399659590"
+                                    }
+                                  ],
+                                  [
+                                    "ph_qual",
+                                    "B"
+                                  ],
+                                  [
+                                    "cc_flag",
+                                    "0"
+                                  ],
+                                  [
+                                    "limit_nsigma",
+                                    null
+                                  ]
+                                ]
+                              }
+                            ]
+                          }
+                        ],
+                        [
+                          "chi2_error_policy",
+                          "prepare stores sigma_stat and optional cal_frac separately; the fitter must declare whether chi2 uses sigma_stat or hypot(sigma_stat, cal_frac*|fnu_jy|). Do not mix here."
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

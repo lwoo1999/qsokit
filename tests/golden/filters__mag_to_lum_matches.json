@@ -1,0 +1,109 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_39_41",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "array",
+                      "key": "a0000"
+                    },
+                    {
+                      "tag": "array",
+                      "key": "a0001"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_40_41",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "array",
+                      "key": "a0002"
+                    },
+                    {
+                      "tag": "array",
+                      "key": "a0003"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_43_41",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "array",
+                      "key": "a0004"
+                    },
+                    {
+                      "tag": "array",
+                      "key": "a0005"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_46_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    {
+                      "tag": "array",
+                      "key": "a0006"
+                    },
+                    {
+                      "tag": "array",
+                      "key": "a0007"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_48_49",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "45dbe93ce729e36d"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

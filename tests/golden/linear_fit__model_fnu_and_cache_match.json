@@ -1,0 +1,277 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_47_13",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_56_12",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0001"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0003"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0005"
+                }
+              ]
+            }
+          ],
+          [
+            "line_62_12",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0002"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0004"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0006"
+                }
+              ]
+            }
+          ],
+          [
+            "line_66_12",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "disk_amp",
+                      {
+                        "tag": "float",
+                        "bits": "4046d977d95ec10c"
+                      }
+                    ],
+                    [
+                      "dust_temp",
+                      {
+                        "tag": "float",
+                        "bits": "4097700000000000"
+                      }
+                    ],
+                    [
+                      "dust_lbol",
+                      {
+                        "tag": "float",
+                        "bits": "4046d977d95ec10c"
+                      }
+                    ],
+                    [
+                      "av_smc",
+                      {
+                        "tag": "float",
+                        "bits": "bfc999999999999a"
+                      }
+                    ],
+                    [
+                      "av_physical",
+                      {
+                        "tag": "float",
+                        "bits": "3fcbcb7b1526e50f"
+                      }
+                    ],
+                    [
+                      "cold_dust",
+                      {
+                        "tag": "float",
+                        "bits": "4047000000000000"
+                      }
+                    ],
+                    [
+                      "log_l5100",
+                      {
+                        "tag": "float",
+                        "bits": "4046d31c123716b0"
+                      }
+                    ],
+                    [
+                      "l_dust_1to3",
+                      {
+                        "tag": "float",
+                        "bits": "49642f45af6a98f2"
+                      }
+                    ],
+                    [
+                      "log_cf",
+                      {
+                        "tag": "float",
+                        "bits": "bfb7c5e5c11a5800"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "disk_amp",
+                      {
+                        "tag": "float",
+                        "bits": "4046d977d95ec10c"
+                      }
+                    ],
+                    [
+                      "dust_temp",
+                      {
+                        "tag": "float",
+                        "bits": "4097700000000000"
+                      }
+                    ],
+                    [
+                      "dust_lbol",
+                      {
+                        "tag": "float",
+                        "bits": "4046d977d95ec10c"
+                      }
+                    ],
+                    [
+                      "av_smc",
+                      {
+                        "tag": "float",
+                        "bits": "bfc999999999999a"
+                      }
+                    ],
+                    [
+                      "av_physical",
+                      {
+                        "tag": "float",
+                        "bits": "3fcbcb7b1526e50f"
+                      }
+                    ],
+                    [
+                      "cold_dust",
+                      {
+                        "tag": "float",
+                        "bits": "4047000000000000"
+                      }
+                    ],
+                    [
+                      "log_l5100",
+                      {
+                        "tag": "float",
+                        "bits": "4046d31c123716b0"
+                      }
+                    ],
+                    [
+                      "l_dust_1to3",
+                      {
+                        "tag": "float",
+                        "bits": "496666789b50aeca"
+                      }
+                    ],
+                    [
+                      "log_cf",
+                      {
+                        "tag": "float",
+                        "bits": "bfa8632473ed4400"
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "disk_amp",
+                      {
+                        "tag": "float",
+                        "bits": "4046d977d95ec10c"
+                      }
+                    ],
+                    [
+                      "dust_temp",
+                      {
+                        "tag": "float",
+                        "bits": "4097700000000000"
+                      }
+                    ],
+                    [
+                      "dust_lbol",
+                      {
+                        "tag": "float",
+                        "bits": "4046d977d95ec10c"
+                      }
+                    ],
+                    [
+                      "av_smc",
+                      {
+                        "tag": "float",
+                        "bits": "bfc999999999999a"
+                      }
+                    ],
+                    [
+                      "av_physical",
+                      {
+                        "tag": "float",
+                        "bits": "3fcbcb7b1526e50f"
+                      }
+                    ],
+                    [
+                      "cold_dust",
+                      {
+                        "tag": "float",
+                        "bits": "4047000000000000"
+                      }
+                    ],
+                    [
+                      "log_l5100",
+                      {
+                        "tag": "float",
+                        "bits": "4046d31c123716b0"
+                      }
+                    ],
+                    [
+                      "l_dust_1to3",
+                      {
+                        "tag": "float",
+                        "bits": "4960ab16b06f475f"
+                      }
+                    ],
+                    [
+                      "log_cf",
+                      {
+                        "tag": "float",
+                        "bits": "bfc686f126801e00"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

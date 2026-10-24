@@ -1,0 +1,539 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "allwise_band_usable",
+                            "(*, flux, sigma, ph_qual: 'str', cc_flags: 'str', band_idx: 'int')"
+                          ],
+                          [
+                            "allwise_dn_scale_jy",
+                            "(band_idx: 'int') -> 'float'"
+                          ],
+                          [
+                            "allwise_dn_to_jy",
+                            "(dn, band_idx: 'int')"
+                          ],
+                          [
+                            "allwise_w34_bands",
+                            "(*, w3flux, w3sigflux, w4flux, w4sigflux, ph_qual: 'str', cc_flags: 'str') -> 'tuple[BandMeasurement, ...]'"
+                          ],
+                          [
+                            "as_source_id",
+                            "(value: 'SourceId | str') -> 'SourceId'"
+                          ],
+                          [
+                            "assemble_source_photometry",
+                            "(source_id: 'SourceId | str', *, z: 'float', optical: 'tuple[BandMeasurement, ...]' = (), w12: 'tuple[BandMeasurement, ...]' = (), w34: 'tuple[BandMeasurement, ...]' = (), w34_source: 'str' = 'allwise_dn') -> 'SourcePhotometry'"
+                          ],
+                          [
+                            "dataclass",
+                            "(cls=None, /, *, init=True, repr=True, eq=True, order=False, unsafe_hash=False, frozen=False, match_args=True, kw_only=False, slots=False, weakref_slot=False)"
+                          ],
+                          [
+                            "desi_bl_vega_to_jy",
+                            "(mag, mag_err, *, band_idx: 'int')"
+                          ],
+                          [
+                            "desi_bl_w12_bands",
+                            "(*, w1, w1_err, w2, w2_err) -> 'tuple[BandMeasurement, ...]'"
+                          ],
+                          [
+                            "desi_flux_to_jy",
+                            "(flux_nmgy, ivar, ebv, *, band: 'str')"
+                          ],
+                          [
+                            "desi_optical_bands",
+                            "(*, flux_g, flux_r, flux_z, ivar_g, ivar_r, ivar_z, ebv, ls_id) -> 'tuple[BandMeasurement, ...]'"
+                          ],
+                          [
+                            "ls_dr9_w12_bands",
+                            "(*, w1_flux, w1_ivar, w2_flux, w2_ivar) -> 'tuple[BandMeasurement, ...]'"
+                          ],
+                          [
+                            "ls_dr9_w34_bands",
+                            "(*, w3_flux, w3_ivar, w4_flux, w4_ivar) -> 'tuple[BandMeasurement, ...]'"
+                          ],
+                          [
+                            "ls_release",
+                            "(ls_id) -> 'int'"
+                          ],
+                          [
+                            "optical_system",
+                            "(ls_id) -> 'str'"
+                          ],
+                          [
+                            "sdss_optical_bands",
+                            "(*, psfflux, psfflux_ivar, extinction) -> 'tuple[BandMeasurement, ...]'"
+                          ],
+                          [
+                            "sdss_psfflux_to_jy",
+                            "(flux_nmgy, ivar, extinction, *, band_idx: 'int')"
+                          ],
+                          [
+                            "sigma_for_chi2",
+                            "(meas: 'BandMeasurement', *, include_cal: 'bool') -> 'float'"
+                          ],
+                          [
+                            "unwise_raw_scale_jy",
+                            "(band_idx: 'int') -> 'float'"
+                          ],
+                          [
+                            "unwise_raw_to_jy",
+                            "(flux, band_idx: 'int')"
+                          ],
+                          [
+                            "unwise_vega_mag_to_jy",
+                            "(mag, band_idx: 'int')"
+                          ],
+                          [
+                            "unwise_w12_bands",
+                            "(*, w1_flux, w1_ivar, w2_flux, w2_ivar) -> 'tuple[BandMeasurement, ...]'"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "BandMeasurement",
+                            "(self, band: 'str', fnu_jy: 'float', sigma_stat_jy: 'float', cal_version: 'str', source: 'str', kind: 'Kind' = 'gaussian', cal_frac: 'float | None' = None, ph_qual: 'str | None' = None, cc_flag: 'str | None' = None, limit_nsigma: 'float | None' = None) -> None"
+                          ],
+                          [
+                            "ContractError",
+                            "(self, /, *args, **kwargs)"
+                          ],
+                          [
+                            "SourceId",
+                            "(self, survey: 'Survey', key: 'str') -> None"
+                          ],
+                          [
+                            "SourcePhotometry",
+                            "(self, source_id: 'str', z: 'float', bands: 'tuple[BandMeasurement, ...]', chi2_error_policy: 'str' = 'prepare stores sigma_stat and optional cal_frac separately; the fitter must declare whether chi2 uses sigma_stat or hypot(sigma_stat, cal_frac*|fnu_jy|). Do not mix here.') -> None"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "ALLOWED_NONIR_BANDS",
+                            {
+                              "tag": "frozenset",
+                              "items": [
+                                "bass_g",
+                                "bass_r",
+                                "decam_g",
+                                "decam_r",
+                                "decam_z",
+                                "mzls_z",
+                                "sdss_g",
+                                "sdss_i",
+                                "sdss_r",
+                                "sdss_u",
+                                "sdss_z",
+                                "wise_w1",
+                                "wise_w2",
+                                "wise_w3",
+                                "wise_w4"
+                              ]
+                            }
+                          ],
+                          [
+                            "ALLOWED_OPTICAL_BANDS",
+                            {
+                              "tag": "frozenset",
+                              "items": [
+                                "bass_g",
+                                "bass_r",
+                                "decam_g",
+                                "decam_r",
+                                "decam_z",
+                                "mzls_z",
+                                "sdss_g",
+                                "sdss_i",
+                                "sdss_r",
+                                "sdss_u",
+                                "sdss_z"
+                              ]
+                            }
+                          ],
+                          [
+                            "ALLOWED_W12_BANDS",
+                            {
+                              "tag": "frozenset",
+                              "items": [
+                                "wise_w1",
+                                "wise_w2"
+                              ]
+                            }
+                          ],
+                          [
+                            "ALLOWED_W34_BANDS",
+                            {
+                              "tag": "frozenset",
+                              "items": [
+                                "wise_w3",
+                                "wise_w4"
+                              ]
+                            }
+                          ],
+                          [
+                            "ALLWISE_DN_MAGZP",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                {
+                                  "tag": "float",
+                                  "bits": "4034800000000000"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "4033800000000000"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "4032000000000000"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "402a000000000000"
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "ALLWISE_QPH_OK",
+                            {
+                              "tag": "frozenset",
+                              "items": [
+                                "A",
+                                "B",
+                                "C",
+                                "U"
+                              ]
+                            }
+                          ],
+                          [
+                            "BASS_MZLS_BANDS",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                "bass_g",
+                                "bass_r",
+                                "mzls_z"
+                              ]
+                            }
+                          ],
+                          [
+                            "CAL_VERSION_ALLWISE",
+                            "allwise_dn_flatfnu_v20260914"
+                          ],
+                          [
+                            "CAL_VERSION_DESI",
+                            "legacy_decam_ab_nmgy_v20260914"
+                          ],
+                          [
+                            "CAL_VERSION_DESI_BL_W12",
+                            "desi_bl_vega_mag_flatfnu_v20260914"
+                          ],
+                          [
+                            "CAL_VERSION_LS_DR9_W12",
+                            "ls_dr9_tractor_w12_ab2vega_flatfnu_v20260914"
+                          ],
+                          [
+                            "CAL_VERSION_LS_DR9_W34",
+                            "ls_dr9_tractor_ab_nmgy_v20260914"
+                          ],
+                          [
+                            "CAL_VERSION_SDSS",
+                            "sdss_ab_nmgy_v20260914"
+                          ],
+                          [
+                            "CAL_VERSION_UNWISE",
+                            "unwise_vega_magzp22.5_flatfnu_v20260914"
+                          ],
+                          [
+                            "CENSORED_KINDS",
+                            {
+                              "tag": "frozenset",
+                              "items": [
+                                "blend_upper",
+                                "upper_limit"
+                              ]
+                            }
+                          ],
+                          [
+                            "CHI2_ERROR_POLICY",
+                            "prepare stores sigma_stat and optional cal_frac separately; the fitter must declare whether chi2 uses sigma_stat or hypot(sigma_stat, cal_frac*|fnu_jy|). Do not mix here."
+                          ],
+                          [
+                            "DECAM_BANDS",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                "decam_g",
+                                "decam_r",
+                                "decam_z"
+                              ]
+                            }
+                          ],
+                          [
+                            "DESI_A_OVER_EBV",
+                            {
+                              "tag": "dict",
+                              "items": [
+                                [
+                                  "g",
+                                  {
+                                    "tag": "float",
+                                    "bits": "4009b645a1cac083"
+                                  }
+                                ],
+                                [
+                                  "r",
+                                  {
+                                    "tag": "float",
+                                    "bits": "400151eb851eb852"
+                                  }
+                                ],
+                                [
+                                  "z",
+                                  {
+                                    "tag": "float",
+                                    "bits": "3ff3604189374bc7"
+                                  }
+                                ]
+                              ]
+                            }
+                          ],
+                          [
+                            "DESI_CAL_FRAC",
+                            {
+                              "tag": "float",
+                              "bits": "3f826e978d4fdf3b"
+                            }
+                          ],
+                          [
+                            "LS_DR9_W12_VEGA_TO_AB",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                {
+                                  "tag": "float",
+                                  "bits": "4005978d4fdf3b64"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "400ab645a1cac083"
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "LS_RELEASE_BASS_MZLS",
+                            {
+                              "tag": "frozenset",
+                              "items": [
+                                9011
+                              ]
+                            }
+                          ],
+                          [
+                            "LS_RELEASE_DECAM",
+                            {
+                              "tag": "frozenset",
+                              "items": [
+                                9010,
+                                9012
+                              ]
+                            }
+                          ],
+                          [
+                            "NMGY_TO_JY_AB",
+                            {
+                              "tag": "float",
+                              "bits": "3ece75835c37dbb1"
+                            }
+                          ],
+                          [
+                            "SDSS_AB_OFFSET",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                {
+                                  "tag": "float",
+                                  "bits": "bfa47ae147ae147b"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "0000000000000000"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "0000000000000000"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "0000000000000000"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "3f947ae147ae147b"
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "SDSS_BANDS",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                "sdss_u",
+                                "sdss_g",
+                                "sdss_r",
+                                "sdss_i",
+                                "sdss_z"
+                              ]
+                            }
+                          ],
+                          [
+                            "SDSS_CAL_FRAC",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                {
+                                  "tag": "float",
+                                  "bits": "3f8ba5e353f7ced9"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "3f826e978d4fdf3b"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "3f826e978d4fdf3b"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "3f826e978d4fdf3b"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "3f8ba5e353f7ced9"
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "UNWISE_VEGA_MAGZP",
+                            {
+                              "tag": "float",
+                              "bits": "4036800000000000"
+                            }
+                          ],
+                          [
+                            "W12_SOURCES",
+                            {
+                              "tag": "frozenset",
+                              "items": [
+                                "desi_bl_vega",
+                                "ls_dr9_tractor",
+                                "unwise_catalog"
+                              ]
+                            }
+                          ],
+                          [
+                            "W34_SOURCES",
+                            {
+                              "tag": "frozenset",
+                              "items": [
+                                "allwise_dn",
+                                "ls_dr9_tractor"
+                              ]
+                            }
+                          ],
+                          [
+                            "WISE_CAL_FRAC",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                {
+                                  "tag": "float",
+                                  "bits": "3f8e5821bff27f82"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "3f8e10f048fc3106"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "3f8f12cfc55912a2"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "3f95b15399659590"
+                                }
+                              ]
+                            }
+                          ],
+                          [
+                            "WISE_FLAT_FNU_JY",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                {
+                                  "tag": "float",
+                                  "bits": "407358a3d70a3d71"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "4065792f1a9fbe77"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "403fac8b43958106"
+                                },
+                                {
+                                  "tag": "float",
+                                  "bits": "4020b9db22d0e560"
+                                }
+                              ]
+                            }
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

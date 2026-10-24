@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "qsokit"
+version = "0.4.0"
+description = "Shared methods for quasar survey analyses: source identity, tables, SED fitting, catalog readers, spectra, FIR, and WISE photometry."
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "astropy>=5.3", "pyyaml>=6.0", "pyarrow>=11", "scipy>=1.10", "threadpoolctl>=2.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+mcmc = ["emcee"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/qsokit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# Moved verbatim from production code that already failed these rules
+# (docstrings past 88 columns, zip() without strict). Do not reflow them.
+"src/qsokit/sed/censoring.py" = ["B905", "E501"]
+"src/qsokit/sed/linear.py" = ["E501"]
+"src/qsokit/catalogs/ls_dr9.py" = ["E501"]
+"src/qsokit/wise/w34_assign.py" = ["E501", "B905"]
+"src/qsokit/wise/w34_forced.py" = ["E501", "B905"]
+"src/qsokit/wise/w34_nbsupp.py" = ["E501"]

@@ -1,0 +1,88 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "assign_covering_tiles",
+                            "(parents: 'pd.DataFrame', tile_geom: 'Callable', centre_valid: 'Callable', candidates: 'Callable[[float, float], Iterable[str]]') -> 'pd.DataFrame'"
+                          ],
+                          [
+                            "edge_distance",
+                            "(wcs, shape, ra, dec)"
+                          ],
+                          [
+                            "neighbours_with_moved",
+                            "(nb: 'pd.DataFrame', parents: 'pd.DataFrame', load_nb: 'Callable[[str], pd.DataFrame]') -> 'pd.DataFrame'"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": []
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "EDGE_MIN_PX",
+                            30
+                          ],
+                          [
+                            "INNER_CARRY_ARCSEC",
+                            {
+                              "tag": "float",
+                              "bits": "4018000000000000"
+                            }
+                          ],
+                          [
+                            "KEEP",
+                            "nearest_interior"
+                          ],
+                          [
+                            "MOVED",
+                            "reassigned_covering_interior"
+                          ],
+                          [
+                            "NONE",
+                            "no_interior_covering_tile"
+                          ],
+                          [
+                            "STAMP_HALF",
+                            30
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

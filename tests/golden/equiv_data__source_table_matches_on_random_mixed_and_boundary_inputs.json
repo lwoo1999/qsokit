@@ -1,0 +1,861 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_169_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_table_matches_on_random_mixed_and_boundary_inputs__frame000.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_table_matches_on_random_mixed_and_boundary_inputs__frame003.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_table_matches_on_random_mixed_and_boundary_inputs__frame004.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_table_matches_on_random_mixed_and_boundary_inputs__frame005.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_170_29",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1032-55032-42"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1002-55002-12"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000021"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000001"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000017"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1020-55020-30"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1018-55018-28"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1008-55008-18"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000009"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000037"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000031"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1036-55036-46"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1022-55022-32"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1000-55000-10"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1010-55010-20"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000035"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000015"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1030-55030-40"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000003"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1012-55012-22"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000023"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000011"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000019"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000033"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1004-55004-14"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1014-55014-24"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000013"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1006-55006-16"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000005"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000027"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1024-55024-34"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000025"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1016-55016-26"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1038-55038-48"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1034-55034-44"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000007"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000039"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "1000029"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1028-55028-38"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1026-55026-36"
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1000-55000-10"
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "list",
+                  "items": []
+                },
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "desi"
+                        ],
+                        [
+                          "key",
+                          "7"
+                        ]
+                      ]
+                    },
+                    {
+                      "tag": "record",
+                      "name": "SourceId",
+                      "fields": [
+                        [
+                          "survey",
+                          "sdss"
+                        ],
+                        [
+                          "key",
+                          "1-2-3"
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_171_38",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "object_array",
+                  "shape": [
+                    40
+                  ],
+                  "items": [
+                    "sdss:1032-55032-42",
+                    "sdss:1002-55002-12",
+                    "desi:1000021",
+                    "desi:1000001",
+                    "desi:1000017",
+                    "sdss:1020-55020-30",
+                    "sdss:1018-55018-28",
+                    "sdss:1008-55008-18",
+                    "desi:1000009",
+                    "desi:1000037",
+                    "desi:1000031",
+                    "sdss:1036-55036-46",
+                    "sdss:1022-55022-32",
+                    "sdss:1000-55000-10",
+                    "sdss:1010-55010-20",
+                    "desi:1000035",
+                    "desi:1000015",
+                    "sdss:1030-55030-40",
+                    "desi:1000003",
+                    "sdss:1012-55012-22",
+                    "desi:1000023",
+                    "desi:1000011",
+                    "desi:1000019",
+                    "desi:1000033",
+                    "sdss:1004-55004-14",
+                    "sdss:1014-55014-24",
+                    "desi:1000013",
+                    "sdss:1006-55006-16",
+                    "desi:1000005",
+                    "desi:1000027",
+                    "sdss:1024-55024-34",
+                    "desi:1000025",
+                    "sdss:1016-55016-26",
+                    "sdss:1038-55038-48",
+                    "sdss:1034-55034-44",
+                    "desi:1000007",
+                    "desi:1000039",
+                    "desi:1000029",
+                    "sdss:1028-55028-38",
+                    "sdss:1026-55026-36"
+                  ]
+                },
+                {
+                  "tag": "object_array",
+                  "shape": [
+                    1
+                  ],
+                  "items": [
+                    "sdss:1000-55000-10"
+                  ]
+                },
+                {
+                  "tag": "array",
+                  "key": "a0002"
+                },
+                {
+                  "tag": "object_array",
+                  "shape": [
+                    2
+                  ],
+                  "items": [
+                    "desi:7",
+                    "sdss:1-2-3"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_176_12",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0001"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0003"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0004"
+                }
+              ]
+            }
+          ],
+          [
+            "line_183_38",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_table_matches_on_random_mixed_and_boundary_inputs__frame001.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_table_matches_on_random_mixed_and_boundary_inputs__frame006.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_186_42",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_table_matches_on_random_mixed_and_boundary_inputs__frame002.parquet"
+                },
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_table_matches_on_random_mixed_and_boundary_inputs__frame007.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_191_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_table_matches_on_random_mixed_and_boundary_inputs__frame008.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_192_21",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "frame",
+                  "file": "equiv_data__source_table_matches_on_random_mixed_and_boundary_inputs__frame009.parquet"
+                }
+              ]
+            }
+          ],
+          [
+            "line_199_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

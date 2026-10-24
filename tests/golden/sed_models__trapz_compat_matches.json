@@ -1,0 +1,43 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_58_40",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "scalar",
+                  "array": {
+                    "tag": "array",
+                    "key": "a0000"
+                  }
+                }
+              ]
+            }
+          ],
+          [
+            "line_59_38",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "scalar",
+                  "array": {
+                    "tag": "array",
+                    "key": "a0001"
+                  }
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

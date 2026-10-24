@@ -1,0 +1,300 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_444_34",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_447_8",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0001"
+                }
+              ]
+            }
+          ],
+          [
+            "line_449_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_459_43",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "RA",
+                    "DEC",
+                    "ID"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_461_50",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0002"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0003"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0004"
+                }
+              ]
+            }
+          ],
+          [
+            "line_462_44",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0005"
+                }
+              ]
+            }
+          ],
+          [
+            "line_470_32",
+            {
+              "tag": "list",
+              "items": [
+                null
+              ]
+            }
+          ],
+          [
+            "line_471_35",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "RA",
+                    "DEC",
+                    "ID"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_473_45",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0006"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0007"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0008"
+                }
+              ]
+            }
+          ],
+          [
+            "line_474_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "FileNotFoundError"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_509_18",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    null
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    null
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ContractError"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    null
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "ValueError"
+                  ]
+                },
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "ok",
+                    null
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_512_31",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "object_array",
+                  "shape": [
+                    1
+                  ],
+                  "items": [
+                    "sdss:1-1-1"
+                  ]
+                },
+                {
+                  "tag": "object_array",
+                  "shape": [
+                    2
+                  ],
+                  "items": [
+                    "desi:2",
+                    "desi:1"
+                  ]
+                },
+                {
+                  "tag": "object_array",
+                  "shape": [
+                    0
+                  ],
+                  "items": []
+                },
+                {
+                  "tag": "object_array",
+                  "shape": [
+                    2
+                  ],
+                  "items": [
+                    "desi:2",
+                    "desi:9"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_513_30",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0009"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0010"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0011"
+                },
+                {
+                  "tag": "array",
+                  "key": "a0012"
+                }
+              ]
+            }
+          ],
+          [
+            "line_514_4",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "tuple",
+                  "items": [
+                    "err",
+                    "TypeError"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

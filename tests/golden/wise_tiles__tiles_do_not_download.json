@@ -1,0 +1,72 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_40_36",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    "1800p000"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            "line_41_49",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "array",
+                  "key": "a0000"
+                }
+              ]
+            }
+          ],
+          [
+            "line_42_45",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "path",
+                  "value": "<tmp>/1800p000/unwise-1800p000-w3-img-m.fits"
+                }
+              ]
+            }
+          ],
+          [
+            "line_49_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "list",
+                  "items": [
+                    {
+                      "tag": "path",
+                      "value": "<tmp>"
+                    },
+                    {
+                      "tag": "path",
+                      "value": "<tmp>/dest"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}

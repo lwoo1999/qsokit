@@ -1,0 +1,157 @@
+{
+  "tag": "dict",
+  "items": [
+    [
+      "",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "contract",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "dict",
+                  "items": [
+                    [
+                      "functions",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "ukidss_vega_mag_to_jy",
+                            "(mag, err, *, band: 'str')"
+                          ],
+                          [
+                            "ukidss_yjhk_bands",
+                            "(*, ymag: 'float', e_ymag: 'float', jmag: 'float', e_jmag: 'float', hmag: 'float', e_hmag: 'float', kmag: 'float', e_kmag: 'float', ebv: 'float') -> 'tuple[BandMeasurement, ...]'"
+                          ],
+                          [
+                            "ukidss_kernel_map",
+                            "() -> 'dict[str, PhotonKernel]'"
+                          ],
+                          [
+                            "build_ukidss_model_contract",
+                            "(*, include_cal: 'bool') -> 'dict'"
+                          ]
+                        ]
+                      }
+                    ],
+                    [
+                      "classes",
+                      {
+                        "tag": "dict",
+                        "items": []
+                      }
+                    ],
+                    [
+                      "values",
+                      {
+                        "tag": "dict",
+                        "items": [
+                          [
+                            "UKIDSS_BANDS",
+                            {
+                              "tag": "tuple",
+                              "items": [
+                                "ukidss_y",
+                                "ukidss_j",
+                                "ukidss_h",
+                                "ukidss_k"
+                              ]
+                            }
+                          ],
+                          [
+                            "UKIDSS_ZP_JY",
+                            {
+                              "tag": "dict",
+                              "items": [
+                                [
+                                  "ukidss_y",
+                                  {
+                                    "tag": "float",
+                                    "bits": "409fa80000000000"
+                                  }
+                                ],
+                                [
+                                  "ukidss_j",
+                                  {
+                                    "tag": "float",
+                                    "bits": "4097e80000000000"
+                                  }
+                                ],
+                                [
+                                  "ukidss_h",
+                                  {
+                                    "tag": "float",
+                                    "bits": "408fd80000000000"
+                                  }
+                                ],
+                                [
+                                  "ukidss_k",
+                                  {
+                                    "tag": "float",
+                                    "bits": "4083b80000000000"
+                                  }
+                                ]
+                              ]
+                            }
+                          ],
+                          [
+                            "UKIDSS_A_OVER_EBV",
+                            {
+                              "tag": "dict",
+                              "items": [
+                                [
+                                  "ukidss_y",
+                                  {
+                                    "tag": "float",
+                                    "bits": "3ff2147ae147ae14"
+                                  }
+                                ],
+                                [
+                                  "ukidss_j",
+                                  {
+                                    "tag": "float",
+                                    "bits": "3febd70a3d70a3d7"
+                                  }
+                                ],
+                                [
+                                  "ukidss_h",
+                                  {
+                                    "tag": "float",
+                                    "bits": "3fe147ae147ae148"
+                                  }
+                                ],
+                                [
+                                  "ukidss_k",
+                                  {
+                                    "tag": "float",
+                                    "bits": "3fd6666666666666"
+                                  }
+                                ]
+                              ]
+                            }
+                          ],
+                          [
+                            "CAL_VERSION_UKIDSS",
+                            "ukidss_las_v20260917"
+                          ],
+                          [
+                            "UKIDSS_SOURCE",
+                            "ukidss_las"
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  ]
+}
