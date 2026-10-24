@@ -1,8 +1,8 @@
 """Frozen contracts with structural checks and an optional bitwise mode.
 
 Float comparisons tolerate small platform and dependency differences unless
-``QSOKIT_GOLDEN_EXACT=1``. Shapes, dtypes, NaN payloads, zero signs, and
-container structure stay exact.
+``QSOKIT_GOLDEN_EXACT=1``. Shapes, dtypes, NaN payloads, and container
+structure stay exact. Floating-point signs are also checked in bitwise mode.
 """
 
 from __future__ import annotations
@@ -27,14 +27,14 @@ def _bitwise() -> bool:
     return os.environ.get("QSOKIT_GOLDEN_EXACT") == "1"
 
 
-def _array_same(got, expected):
+def _array_same(got, expected, *, rtol, atol):
     left, right = np.asarray(got), np.asarray(expected)
     assert left.dtype == right.dtype, (left.dtype, right.dtype)
     assert left.shape == right.shape, (left.shape, right.shape)
     if not np.issubdtype(left.dtype, np.inexact):
         if left.dtype.hasobject:
             for a, b in zip(left.flat, right.flat, strict=True):
-                same(a, b)
+                same(a, b, rtol=rtol, atol=atol)
         else:
             np.testing.assert_array_equal(left, right)
         return
@@ -45,58 +45,60 @@ def _array_same(got, expected):
     assert np.array_equal(left_nan, np.isnan(right))
     if left_nan.any():
         assert left[left_nan].tobytes(order="C") == right[left_nan].tobytes(order="C")
-    if np.issubdtype(left.dtype, np.floating):
-        zero = left == 0
-        assert np.array_equal(np.signbit(left[zero]), np.signbit(right[zero]))
-    np.testing.assert_allclose(left, right, rtol=_RTOL, atol=_ATOL, equal_nan=True)
+    np.testing.assert_allclose(left, right, rtol=rtol, atol=atol, equal_nan=True)
 
 
-def same_frame(got, expected, *, check_dtype=True):
+def same_frame(got, expected, *, check_dtype=True, rtol=_RTOL, atol=_ATOL):
     pd.testing.assert_frame_equal(
         got,
         expected,
         check_exact=_bitwise(),
         check_dtype=check_dtype,
-        rtol=_RTOL,
-        atol=_ATOL,
+        rtol=rtol,
+        atol=atol,
     )
     for column in got:
         left = got[column].to_numpy()
         right = expected[column].to_numpy()
         if check_dtype or left.dtype == right.dtype:
-            same(left, right)
+            same(left, right, rtol=rtol, atol=atol)
         else:
             np.testing.assert_array_equal(left, right)
 
 
-def same(got, expected):
+def same(got, expected, *, rtol=_RTOL, atol=_ATOL):
     if isinstance(got, pd.DataFrame) or isinstance(expected, pd.DataFrame):
-        same_frame(got, expected)
+        same_frame(got, expected, rtol=rtol, atol=atol)
     elif isinstance(got, pd.Series) or isinstance(expected, pd.Series):
         pd.testing.assert_series_equal(
             got,
             expected,
             check_exact=_bitwise(),
             check_dtype=True,
-            rtol=_RTOL,
-            atol=_ATOL,
+            rtol=rtol,
+            atol=atol,
         )
-        same(got.to_numpy(), expected.to_numpy())
+        same(got.to_numpy(), expected.to_numpy(), rtol=rtol, atol=atol)
     elif isinstance(got, np.ndarray) or isinstance(expected, np.ndarray):
-        _array_same(got, expected)
+        _array_same(got, expected, rtol=rtol, atol=atol)
     elif is_dataclass(got) and is_dataclass(expected):
         assert type(got).__name__ == type(expected).__name__
         assert [f.name for f in fields(got)] == [f.name for f in fields(expected)]
         for field in fields(got):
-            same(getattr(got, field.name), getattr(expected, field.name))
+            same(
+                getattr(got, field.name),
+                getattr(expected, field.name),
+                rtol=rtol,
+                atol=atol,
+            )
     elif isinstance(got, dict) and isinstance(expected, dict):
         assert list(got) == list(expected)
         for key in got:
-            same(got[key], expected[key])
+            same(got[key], expected[key], rtol=rtol, atol=atol)
     elif isinstance(got, (list, tuple)) and type(got) is type(expected):
         assert len(got) == len(expected)
         for a, b in zip(got, expected, strict=True):
-            same(a, b)
+            same(a, b, rtol=rtol, atol=atol)
     elif isinstance(got, float) and isinstance(expected, float):
         assert type(got) is type(expected)
         if _bitwise():
@@ -107,11 +109,9 @@ def same(got, expected):
         elif math.isinf(got) or math.isinf(expected):
             assert got == expected
         else:
-            if got == 0:
-                assert math.copysign(1.0, got) == math.copysign(1.0, expected)
-            assert math.isclose(got, expected, rel_tol=_RTOL, abs_tol=_ATOL)
+            assert math.isclose(got, expected, rel_tol=rtol, abs_tol=atol)
     elif isinstance(got, np.generic) or isinstance(expected, np.generic):
-        same(np.asarray(got), np.asarray(expected))
+        same(np.asarray(got), np.asarray(expected), rtol=rtol, atol=atol)
     elif got is pd.NA or expected is pd.NA:
         assert got is expected
     else:

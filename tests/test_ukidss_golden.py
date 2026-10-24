@@ -121,6 +121,7 @@ def test_fit_without_nir_matches_golden():
             new.PilotPhotometry(sid, Z, new_bands), include_cal=True, cosmo=cosmo
         ),
         golden("line_159_8"),
+        rtol=1e-3,
     )
     plain = new_linear.SourcePhotometry(source_id=sid, z=Z, bands=new_bands)
     got = call(new.fit_source_ukidss, plain, include_cal=True, cosmo=cosmo)

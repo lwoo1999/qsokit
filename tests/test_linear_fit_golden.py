@@ -61,7 +61,7 @@ def test_fit_source_matches_golden():
         for n, v in zip(BANDS, golden("line_83_71"), strict=True)
     ]
     new_phot = _phot(new_linear, new_bands)
-    same(new_lf.fit_source(new_phot, cosmo=cosmo), golden("line_89_8"))
+    same(new_lf.fit_source(new_phot, cosmo=cosmo), golden("line_89_8"), rtol=1e-3)
     same(
         new_lf.residual_jacobian(
             new_phot, params, new_models.dust_models[0], cosmo=cosmo

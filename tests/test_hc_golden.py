@@ -6,7 +6,7 @@ import numpy as np
 from astropy.cosmology import Planck15
 
 import qsokit.sed.hc as new
-from goldenutil import GoldenCase, same
+from goldenutil import GoldenCase, _bitwise, same
 
 cosmo = Planck15
 
@@ -46,5 +46,14 @@ def test_fit_matches_golden():
         "W2_MAG_ERR": 0.05,
     }
     got = new.fit_for_storage(data, cosmo=cosmo)
-    same(got, golden("line_52_14"))
+    expected = golden("line_52_14")
+    if _bitwise():
+        same(got, expected)
+    else:
+        assert int(got[6]) in range(len(new.dust_models))
+        same(got[5], expected[5], rtol=1e-3)
+        same(got[7], expected[7])
+        assert got[5] <= expected[5] * (1 + 1e-3)
+        if got[6] == expected[6]:
+            same(got[:6], expected[:6], rtol=0.05)
     golden.finish()

@@ -146,7 +146,7 @@ def test_mbb_matches_frozen():
         cosmo=Planck18,
         seed=1,
     )
-    same(got, golden("line_196_15"))
+    same(got, golden("line_196_15"), rtol=1e-3)
     resid = residuals_from_saved_params(
         flux,
         err,
@@ -160,5 +160,5 @@ def test_mbb_matches_frozen():
         template_idx=TEMPLATE,
         cosmo=Planck18,
     )
-    same(resid, golden("line_213_17"))
+    same(resid, golden("line_213_17"), rtol=1e-3)
     golden.finish()

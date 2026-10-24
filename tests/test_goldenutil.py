@@ -50,7 +50,9 @@ def test_nan_payloads_and_numpy_scalar_types_are_exact():
         same(np.int32(7), np.int64(7))
 
 
-def test_nested_records_preserve_field_values_and_missing_values():
+def test_nested_records_preserve_field_values_and_missing_values(monkeypatch):
+    monkeypatch.setenv("QSOKIT_GOLDEN_EXACT", "1")
+
     @dataclass
     class Measurement:
         flux: np.ndarray
