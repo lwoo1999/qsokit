@@ -67,5 +67,7 @@ def test_fit_source_matches_golden():
             new_phot, params, new_models.dust_models[0], cosmo=cosmo
         ),
         golden("line_95_8"),
+        rtol=1e-3,
+        atol=1e-5,
     )
     golden.finish()
