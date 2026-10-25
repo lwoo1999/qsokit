@@ -113,6 +113,10 @@ class SourceModelCache:
     normalisation are computed once instead of per residual call. The
     identity ``np.interp`` onto the kernel grid is skipped (exact on grid).
     A template that raises keeps raising on every call, as before.
+
+    The element-wise part runs once on all kernel grids laid end to end; the
+    trapezoid sum stays per kernel (``scipy.integrate.trapezoid``'s formula on
+    a contiguous slice), so the summation order is unchanged.
     """
 
     def __init__(self, z: float, kernels: tuple[PhotonKernel, ...], *, cosmo):
@@ -129,6 +133,19 @@ class SourceModelCache:
         self.disk = [np.asarray(disk_powlaw(x, 1.0), dtype=float) for x in self.x]
         self.ec = [ec(x) for x in self.x]
         self._dust: dict[int, list | BaseException] = {}
+        self._dust_flat: dict[int, np.ndarray] = {}
+        ends = np.cumsum([k.wavelength_um.size for k in kernels])
+        self._slices = [
+            slice(int(e - k.wavelength_um.size), int(e))
+            for e, k in zip(ends, kernels, strict=True)
+        ]
+        self._x_flat = _concat(self.x)
+        self._disk_flat = _concat(self.disk)
+        self._ec_flat = _concat(self.ec)
+        self._lam_cm_flat = _concat(self.lam_cm)
+        self._resp_flat = _concat([k.response for k in kernels])
+        self._lam_flat = _concat([k.wavelength_um for k in kernels])
+        self._dlam = [k.wavelength_um[1:] - k.wavelength_um[:-1] for k in kernels]
 
     def dust(self, dust_model) -> list:
         key = id(dust_model)
@@ -142,26 +159,40 @@ class SourceModelCache:
             raise got
         return got
 
+    def _dust_concat(self, dust_model) -> np.ndarray:
+        key = id(dust_model)
+        flat = self._dust_flat.get(key)
+        if flat is None:
+            flat = self._dust_flat[key] = _concat(self.dust(dust_model))
+        return flat
+
     def model_fnu_jy(self, params, dust_model) -> np.ndarray:
         disk_amp, dust_temp, dust_lbol, av, cold_dust = _unpack(params)
         disk_amp = 10**disk_amp
         dust_lbol = 10**dust_lbol
         cold_dust = 10**cold_dust
-        dust = self.dust(dust_model)
+        dust = self._dust_concat(dust_model)
+        bb = blackbody(self._x_flat, dust_temp, dust_lbol)
+        pl = disk_amp * self._disk_flat
+        cd = cold_dust * dust
+        ext = np.exp(self._ec_flat * av)
+        s = np.asarray((bb + pl + cd) * ext, dtype=float)
+        fnu = s * self._lam_cm_flat / self.fnu_den / 1e-23
+        if not np.isfinite(fnu).all():
+            raise ContractError("mean_fnu inputs must be finite")
+        y = fnu * self._resp_flat / self._lam_flat
         out = np.empty(len(self.kernels), dtype=float)
-        for i, kernel in enumerate(self.kernels):
-            x = self.x[i]
-            bb = blackbody(x, dust_temp, dust_lbol)
-            pl = disk_amp * self.disk[i]
-            cd = cold_dust * dust[i]
-            ext = np.exp(self.ec[i] * av)
-            s = np.asarray((bb + pl + cd) * ext, dtype=float)
-            fnu = s * self.lam_cm[i] / self.fnu_den / 1e-23
-            if not np.isfinite(fnu).all():
-                raise ContractError("mean_fnu inputs must be finite")
-            lam = kernel.wavelength_um
-            out[i] = _trapz(fnu * kernel.response / lam, lam) / self.kern_den[i]
+        for i, sl in enumerate(self._slices):
+            yi = y[sl]
+            integral = float(
+                np.sum(self._dlam[i] * (yi[1:] + yi[:-1]) / 2.0, dtype=np.float64)
+            )
+            out[i] = integral / self.kern_den[i]
         return out
+
+
+def _concat(arrays) -> np.ndarray:
+    return np.concatenate([np.asarray(a, dtype=float) for a in arrays])
 
 
 def derived_from_params(params, dust_model) -> dict:
