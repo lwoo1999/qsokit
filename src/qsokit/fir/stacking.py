@@ -15,6 +15,7 @@ from qsokit.constants import (
     PACS_EEF,
     PACS_R_AP,
 )
+from qsokit.fir._median import median_axis0_finite
 
 SPIRE_PSF_REL = {
     "250um": "hatlas/PSF250_fromNeptune_wcs.fits",
@@ -175,8 +176,8 @@ def combine_stamps_median(stamps):
     stamps = np.asarray(stamps, dtype=float)
     if stamps.ndim != 3:
         raise ValueError(f"stamps must be (n, ny, nx), got {stamps.shape}")
-    med = np.ma.median(np.ma.masked_invalid(stamps), axis=0)
-    return np.asarray(med.filled(np.nan), dtype=float)
+    med, _ = median_axis0_finite(stamps)
+    return med
 
 
 def _radial_grid(shape, pixscale):

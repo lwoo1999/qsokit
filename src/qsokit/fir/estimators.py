@@ -27,6 +27,7 @@ from __future__ import annotations
 import numpy as np
 from astropy import units as u
 
+from qsokit.fir._median import median_axis0_finite
 from qsokit.fir.stacking import combine_stamps, combine_stamps_median
 
 ESTIMATORS = ("legacy", "A", "B", "median")
@@ -112,6 +113,12 @@ def estimate_B(per_source_values, w):
     ratios = np.full(values.shape, np.nan)
     np.divide(values, w, out=ratios, where=keep)
     w_kept = np.where(keep, w, np.nan)
+    if values.ndim >= 2:
+        med_r, empty_r = median_axis0_finite(ratios)
+        med_w, empty_w = median_axis0_finite(w_kept)
+        out = med_r * med_w
+        out[empty_r | empty_w] = np.nan
+        return out
     med_r = np.ma.median(np.ma.masked_invalid(ratios), axis=0)
     med_w = np.ma.median(np.ma.masked_invalid(w_kept), axis=0)
     return np.asarray(np.ma.filled(med_r * med_w, np.nan), dtype=float)
