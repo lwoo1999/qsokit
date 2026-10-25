@@ -30,7 +30,7 @@ import numpy as np
 import pandas as pd
 from astropy.io import fits
 from astropy.wcs import WCS
-from scipy.ndimage import map_coordinates
+from scipy.ndimage import map_coordinates, spline_filter
 
 from qsokit.sed import censoring as C
 
@@ -151,12 +151,47 @@ def lanczos3_upsample2(psf: np.ndarray) -> np.ndarray:
 
 
 # ---------------------------------------------------------------- fitting
-def render(psf: np.ndarray, x: float, y: float, shape) -> np.ndarray:
-    c = (psf.shape[0] - 1) / 2.0
+class _FilteredPSF:
+    """A PSF with its cubic B-spline coefficients computed once.
+
+    ``map_coordinates(order=3, mode="constant")`` runs this same
+    ``spline_filter`` (constant mode has no pre-padding) on every call, so
+    rendering from the stored coefficients with ``prefilter=False`` gives
+    bitwise identical stamps.
+    """
+
+    def __init__(self, psf) -> None:
+        self.psf = np.asarray(psf)
+        self.coef = spline_filter(self.psf, 3, output=np.float64, mode="constant")
+
+    def matches(self, psf) -> bool:
+        return psf is self.psf or (
+            isinstance(psf, np.ndarray)
+            and psf.dtype == self.psf.dtype
+            and np.array_equal(psf, self.psf)
+        )
+
+
+def _filtered(psf) -> _FilteredPSF:
+    return psf if isinstance(psf, _FilteredPSF) else _FilteredPSF(psf)
+
+
+def _render(fp: _FilteredPSF, x: float, y: float, shape) -> np.ndarray:
+    c = (fp.psf.shape[0] - 1) / 2.0
     yy, xx = np.indices(shape, dtype=float)
     return map_coordinates(
-        psf, [c + (yy - y), c + (xx - x)], order=3, mode="constant", cval=0.0
+        fp.coef,
+        [c + (yy - y), c + (xx - x)],
+        output=fp.psf.dtype,
+        order=3,
+        mode="constant",
+        cval=0.0,
+        prefilter=False,
     )
+
+
+def render(psf: np.ndarray, x: float, y: float, shape) -> np.ndarray:
+    return _render(_FilteredPSF(psf), x, y, shape)
 
 
 def solve(img, iv, cols, mask):
@@ -210,10 +245,11 @@ def measure_stamp(st: Stamp, band: int, psf: np.ndarray, partners, far) -> dict:
         or mask.sum() <= MIN_FIT_PIXELS
     ):
         return {"coverage": False}
-    tcol = [render(psf, st.x, st.y, st.img.shape), np.ones(st.img.shape)]
-    fcols = [render(psf, px, py, st.img.shape) for px, py in far]
+    fp = _filtered(psf)
+    tcol = [_render(fp, st.x, st.y, st.img.shape), np.ones(st.img.shape)]
+    fcols = [_render(fp, px, py, st.img.shape) for px, py in far]
     pb, cb = solve(st.img, st.iv, tcol + fcols, mask)
-    ccols = [render(psf, px, py, st.img.shape) for px, py in partners]
+    ccols = [_render(fp, px, py, st.img.shape) for px, py in partners]
     ps, cs = solve(st.img, st.iv, tcol + ccols + fcols, mask)
     sd = np.sqrt(np.clip(np.diag(cs), 0, None))
     rho = [
@@ -234,9 +270,16 @@ def measure_stamp(st: Stamp, band: int, psf: np.ndarray, partners, far) -> dict:
     }
 
 
-def _xy(wcs, st: Stamp, ra, dec):
+def _world2pix(wcs, ra, dec) -> tuple[np.ndarray, np.ndarray]:
+    """Tile pixel coordinates. The same input array gives the same output, so
+    callers convert a fixed source list once and subtract each stamp origin."""
     x, y = wcs.all_world2pix(np.asarray(ra, float), np.asarray(dec, float), 0)
-    return np.asarray(x) - st.x0, np.asarray(y) - st.y0
+    return np.asarray(x), np.asarray(y)
+
+
+def _xy(wcs, st: Stamp, ra, dec):
+    x, y = _world2pix(wcs, ra, dec)
+    return x - st.x0, y - st.y0
 
 
 def load_tile_band(tile_dir: Path, tile: str, band: int, return_n: bool = False):
@@ -266,6 +309,8 @@ def blank_sigma_scale(
     )
     px, py = wcs.all_world2pix(parents.ra.values, parents.dec.values, 0)
     fw = FWHM_ARCSEC[band] / PIX_ARCSEC
+    fp = None
+    outer_xy = None
     pulls = []
     for _ in range(20 * N_BLANK):
         x, y = (
@@ -280,7 +325,9 @@ def blank_sigma_scale(
         st = cut_stamp(img, iv, wcs, ra, dec)
         if st is None:
             continue
-        oxs, oys = _xy(wcs, st, outer.ra.values, outer.dec.values)
+        if outer_xy is None:
+            outer_xy = _world2pix(wcs, outer.ra.values, outer.dec.values)
+        oxs, oys = outer_xy[0] - st.x0, outer_xy[1] - st.y0
         r = np.hypot(oxs - st.x, oys - st.y) * PIX_ARCSEC
         far = list(
             zip(
@@ -288,7 +335,9 @@ def blank_sigma_scale(
                 oys[(r >= 0.5 * FWHM_ARCSEC[band]) & (r <= NEIGHBOUR_RADIUS_ARCSEC)],
             )
         )
-        m = measure_stamp(st, band, psf, [], far)
+        if fp is None:
+            fp = _FilteredPSF(psf)
+        m = measure_stamp(st, band, fp, [], far)
         if m.get("coverage") and m["blend_sigma"] > 0:
             pulls.append(m["blend_flux"] / m["blend_sigma"])
         if len(pulls) >= N_BLANK:
@@ -318,6 +367,7 @@ def measure_tile(
     """
     outer = neighbours[neighbours["set"] == "outer"]
     allsrc = neighbours.drop_duplicates("ls_id")
+    filtered: dict[str, _FilteredPSF] = {}
     rows = []
     for band in bands:
         base_ok = all(
@@ -352,6 +402,8 @@ def measure_tile(
         )
         f_jy = 10 ** (-VEGA_TO_AB[band] / 2.5) * JY_PER_AB_NMGY
         half = 0.5 * FWHM_ARCSEC[band]
+        is_outer = np.isin(allsrc.ls_id.values, outer.ls_id.values)
+        all_xy = None
         for r in parents.itertuples():
             base = {
                 "source_id": r.source_id,
@@ -388,9 +440,10 @@ def measure_tile(
                 * 3600
             )
             others = (d > DUPLICATE_ARCSEC) & ~((np.arange(len(d)) == tgt) & has_tgt)
-            ax, ay = _xy(wcs, st, allsrc.ra.values, allsrc.dec.values)
+            if all_xy is None:
+                all_xy = _world2pix(wcs, allsrc.ra.values, allsrc.dec.values)
+            ax, ay = all_xy[0] - st.x0, all_xy[1] - st.y0
             close = others & (d < half)
-            is_outer = np.isin(allsrc.ls_id.values, outer.ls_id.values)
             far = others & is_outer & (d >= half) & (d <= NEIGHBOUR_RADIUS_ARCSEC)
             ic = (int(round(st.y0 + st.y)), int(round(st.x0 + st.x)))
             nobs = (
@@ -401,10 +454,13 @@ def measure_tile(
             psf, psf_id = psf_for(band, float(abs(_radec_to_ecl(tra, tdec)[1])), nobs)
             base["psf"] = psf_id
             base["nobs"] = nobs
+            fp = filtered.get(psf_id)
+            if fp is None or not fp.matches(psf):
+                fp = filtered[psf_id] = _FilteredPSF(psf)
             m = measure_stamp(
                 st,
                 band,
-                psf,
+                fp,
                 list(zip(ax[close], ay[close])),
                 list(zip(ax[far], ay[far])),
             )
