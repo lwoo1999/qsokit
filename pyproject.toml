@@ -7,6 +7,8 @@ name = "qsokit"
 version = "0.4.1"
 description = "Shared methods for quasar survey analyses: source identity, tables, SED fitting, catalog readers, spectra, FIR, and WISE photometry."
 requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = ["numpy>=1.24", "pandas>=2.0", "astropy>=5.3", "pyyaml>=6.0", "pyarrow>=11", "scipy>=1.10", "threadpoolctl>=2.2"]
 
 [project.optional-dependencies]

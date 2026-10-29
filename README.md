@@ -120,3 +120,10 @@ after the system BLAS loads is unsafe. On Linux it is `fork_pool`, which:
 It never sets `KMP_AFFINITY` and never widens the mask to `os.cpu_count()`.
 After starting a pool on a cluster node, call `worker_affinity_report(pool)` to
 confirm that the workers are spread over CPUs.
+
+## License
+
+The code is released under the MIT License (see [LICENSE](LICENSE)). The
+bundled data files in `src/qsokit/assets/` (filter response curves, the I Zw 1
+and Tsuzuki et al. (2006) Fe II templates, and the unWISE atlas table) come
+from their original public sources and keep the terms set by those sources.
