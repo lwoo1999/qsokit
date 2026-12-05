@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "qsokit"
-version = "0.5.0"
+version = "0.5.1"
 description = "Shared methods for quasar survey analyses: source identity, tables, SED fitting, catalog readers, spectra, FIR, and WISE photometry."
 requires-python = ">=3.11"
 license = "MIT"

@@ -88,9 +88,9 @@ Dust models, filter response curves and Fe II templates ship under
 As a dependency (private repository; needs collaborator access and an SSH key):
 
 ```bash
-uv add "qsokit @ git+ssh://git@github.com/lwoo1999/qsokit@v0.5.0"
+uv add "qsokit @ git+ssh://git@github.com/lwoo1999/qsokit@v0.5.1"
 # or over HTTPS after `gh auth login`:
-uv add "qsokit @ git+https://github.com/lwoo1999/qsokit@v0.5.0"
+uv add "qsokit @ git+https://github.com/lwoo1999/qsokit@v0.5.1"
 ```
 
 For development:
