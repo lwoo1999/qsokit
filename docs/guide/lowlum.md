@@ -1,9 +1,5 @@
 # Low-luminosity AGN W2 excess ratio
 
-The calibration, host estimator, noise kernels, population model,
-held-out checks, stratified binning, balance/PPC diagnostics, and
-in-memory `run` orchestrator are available.
-
 The quantity used for ranking is
 `c = log10[ν Lν(W2 excess) / L5100(Hα)]`, with W2 evaluated in the observed
 band. It is a hot-dust covering-factor proxy for ranking within a sample.
@@ -27,7 +23,8 @@ survey-specific photometry conversions belong in the caller or an example.
 | `flux_w1`, `flux_w2`, `ivar_w1`, `ivar_w2` | Both for the full workflow | Already corrected signed linear flux and statistical inverse variance in AB-equivalent nanomaggies and nanomaggies⁻². Convert Vega-scaled flux and errors before entry. Preserve negative flux. |
 | `dn4000` | Optional on either table | Dimensionless narrow D4000 index. A missing value masks this coordinate. Concentration is derived from total and aperture r flux. |
 | `ha_flux`, `ha_fwhm` | AGN line calibration | Broad Hα flux in erg s⁻¹ cm⁻² and FWHM in km s⁻¹. Supply finite positive measurements, or provide precomputed luminosity/mass columns. |
-| `log_l5100_ha`, `log_mbh` | AGN model and bins | The calibration can produce these columns. They are base-10 logs of erg s⁻¹ and solar masses, respectively. |
+| `log_l5100_ha`, `log_mbh` | AGN model and optional mass covariate | The calibration can produce these columns. They are base-10 logs of erg s⁻¹ and solar masses, respectively. |
+| `kernel_layer`, `fit_group` | AGN model and `run` | Caller-assigned, nonempty string labels for the noise kernel layer and population fit group. |
 | `hb_flux`, `hb_snr` | AGN decrement cells | Broad Hβ in the same flux units as Hα and its signed signal-to-noise ratio. Missing, invalid, or low-significance Hβ is assigned to the nondetection cell. |
 | `role` | Controls for `run` | Exactly `reference`, `kernel`, or `heldout`. Assign disjoint roles by physical source before pairing or injection. |
 | `ra`, `dec` | Optional metadata | ICRS degrees. The core estimator does not match on sky position. |
@@ -41,10 +38,10 @@ been independently validated. [DESI example](../../examples/lowlum_desi/README.m
 
 ## Configuration
 
-Configuration records use required keyword fields. Pass a named calibration,
-an Astropy cosmology and the analysis settings explicitly. Stage-specific
-configuration fields listed here are draft contracts for the corresponding
-implementation stage.
+Configuration records use required keyword fields. Pass an Astropy cosmology
+and the analysis settings explicitly. In `RunConfig`, set both calibration
+fields to their named values or both to `None` for precomputed inputs. Supply
+`None` or empty tuples for optional components as shown in the quickstart.
 
 | Record | Required fields and purpose |
 |---|---|
@@ -53,7 +50,7 @@ implementation stage.
 | `PairConfig` | `features`, `feature_scales`, `dz`, `z_slice`, `candidates`, `per_target`, `repeats`. Sampling is without replacement within each repeat. |
 | `NullConfig` | Matching settings, support quantile, fractional-residual and rank-correlation limits, pressure subset thresholds, false-positive thresholds, and bootstrap count. |
 | `InjectionConfig`, `KernelConfig` | Optical-scatter model, injected luminosities and amplitudes, candidate mixture sizes, exact-mask sample minima and fallback policy, mixture optimizer settings, and seed schedule. |
-| `FitConfig` | `ModelGrid`, optimizer bounds and tolerances, initial guesses, coarse start grid, bootstrap count and workers. The first version uses an intercept-only population mean. |
+| `FitConfig` | `ModelGrid`, optimizer bounds and tolerances, initial guesses, coarse start grid, bootstrap count and workers. The population mean is intercept-only. |
 | `ProfileConfig`, `RecoveryConfig` | Profile search, A=0 starts, input layer, injection grid, random streams and validation gates. |
 | `LinearConfig` | Trimming fraction, inverse-variance weight cap, optional additive zero-point convention and bootstrap count. |
 | `CellConfig`, `OLSConfig`, `BalanceConfig` | Fit-group key, host/decrement columns, Hβ detection threshold, host/decrement cell counts, optional host stratification of undetected rows and missing-host cells, regression design and pairs-bootstrap settings, balance metrics and bin-shift pairs. |
@@ -70,7 +67,7 @@ controls after the same optical nuclear injection and masking used in
 recovery. Withhold per-source results in layers where the configured gates
 fail. Numerical convergence alone does not establish that a gate has passed.
 
-## Public API and planned pipeline stages
+## Public API
 
 All routines operate in memory. A caller can serialize the returned tables
 and reports with the standard table and I/O utilities.
@@ -81,7 +78,8 @@ and reports with the standard table and I/O utilities.
 | `calibration` | `broad_line_properties(agn, *, cosmology, luminosity_calibration, mass_calibration)` | Source table with line luminosity, Hα-based optical luminosity, and broad-line mass. Pass `gh05_ha` and `gh05_ha_virial` for the named Greene–Ho calibrations. The luminosity proxy assumes the broad component dominates the Hα line. |
 | `twins` | `host_features(sources, *, cosmology, config, nuclear_log_l5100_key)` | Source table with outer flux/colours, host concentration, D4000, mask flags, and estimated nuclear r flux. Pass explicit `None` for pure galaxies. |
 | `twins` | `predict_host(targets, reference, *, config, bands, return_neighbors)` | `HostPrediction` with aligned per-source values and, when requested, ordered neighbour IDs. Targets and reference are prepared by `host_features`. Use `bands=()` for distances only. |
-| `validate` | `pair_controls(targets, controls, *, config, rng)`, `assess_host_null(controls, reference, *, cosmology, config, rng)` | Optical pairing keyed by IDs, or a null/support/pressure report. |
+| `validate` | `pair_controls(targets, controls, *, config, rng)`, `mask_matched_pairs(pairs, targets, controls, reference, *, match_config)` | Optical pairing keyed by IDs and optional filtering to controls with finite WISE scores under each target's exact mask. |
+| `validate` | `assess_host_null(controls, reference, *, cosmology, config, rng)` | Null, support and pressure report on prepared optical features. |
 | `validate` | `inject_nuclei(controls, reference, *, log_l5100, c_true, recovery_log_l5100, cosmology, optical_config, match_config, config, rng)` | Injected truth and recovered residuals, uncertainties and masks. |
 | `kernels` | `fit_noise_kernels(controls, reference, pairs, luminosity_by_layer, *, cosmology, optical_config, match_config, injection_config, kernel_config, seed, return_draws)` | Serializable mixture parameters and availability keyed by kernel layer and mask. |
 | `model` | `fit_population(inputs, kernels, *, config, rng)`, `posterior(inputs, kernels, fit, *, grid)` | Fit and uncertainty by group, then aligned `c_hat`, `c_sd`, `lambda_info` and per-source status. |
@@ -171,15 +169,13 @@ ineligible rows. When `group_key` is provided, `bin_fine` and `bin_coarse`
 carry the cross-group union of like-numbered bins, while `bin_fine_<group>`
 and `bin_coarse_<group>` isolate each individual group.
 
-Use `validate.assess_balance` and `validate.posterior_predictive` to audit
-covariate balance, bin-shift confusion matrices, and real-noise bin recovery
-(including optional OLS residual projection of both simulated truth and
-posterior). For end-to-end in-memory execution, pass an AGN table, a
-role-labelled control table, and a complete `RunConfig` to `lowlum.run`.
+Use `validate.assess_balance` for covariate balance and bin-shift matrices.
+Use `validate.posterior_predictive` for real-noise bin recovery, with optional
+OLS residual projection of both simulated truth and posterior.
 
 ## Quickstart
 
-With qsokit installed, run the complete synthetic stage 1–2 example from
+With qsokit installed, run the complete synthetic example from
 the repository root.
 
 ```bash
@@ -202,11 +198,11 @@ FITS tables and traces one optical-luminosity layer through these calls:
    `heldout` galaxies. Check the ordinary and pressure null, zero thermal
    amplitude, and recovery over the registered injection grid. A layer
    that fails its applicable gates is withheld from per-source reporting.
-4. For a passing layer, pass the signed `excess_w2` as `delta_w2`,
-   together with `sigma_tot_w2`, `conv_w2`, the optical luminosity,
-   `kernel_layer`, `fit_group`, and `match_mask` to `fit_population`.
-   Use `posterior` for `c_hat`, `c_sd`, and `lambda_info`. W2 excess
-   ratio `c` is a ranking proxy within the analyzed sample.
+4. For a passing layer, `run` uses the checked kernels with the signed
+   W2 residual, its total uncertainty, and the W2 luminosity-to-flux
+   conversion. It fits the population, computes per-source posteriors,
+   bins the OLS residuals within host cells, and evaluates balance and
+   posterior-predictive bin recovery.
 
 The example uses small synthetic samples and toy gates. The input adapter
 and reference configuration cover the local DESI DR1 files. [DESI input adapter](../../examples/lowlum_desi/README.md)
@@ -215,5 +211,75 @@ stage 1 on in-memory data.
 
 ### End-to-end pipeline and bins
 
-The `run` and `bins` quickstart examples will be added with the
-integrated pipeline and binning API.
+The script constructs a complete `RunConfig` in `pipeline_config`. Once
+the caller has selected a validated layer, run it with the calibrated,
+labelled AGN table and role-labelled controls.
+
+```python
+from qsokit import lowlum
+
+result = lowlum.run(agn, controls, config=config)
+print(result.binned_sources.frame[["source_id", "c_hat", "bin_fine", "bin_coarse"]])
+print(result.balance.by_bin_key["bin_coarse"]["top_minus_bottom"])
+```
+
+The example passes validated, prebuilt kernels via `config.kernels`.
+To build kernels within `run`, supply injection and kernel settings and
+either a pairing configuration or a prepared `pairs` table. For exact-mask
+filtering, pass the pairs returned by `mask_matched_pairs`. Check that the
+kernel and input photometry conventions agree. Optional null and recovery
+checks return reports. `run` fits and bins the selected inputs regardless
+of report pass flags, so apply layer-level gates before publishing outputs.
+Use preselected AGN rows or `fit_selection_key` to restrict the fit to
+approved inputs. Within that selection, `eligible_bin` is set from the
+per-source fit status.
+
+To run the binning stages directly, the following example supplies eight
+synthetic posterior means. Add `examples/lowlum_desi` to the Python import
+path from the repository root to reuse its toy configuration records.
+
+```python
+import numpy as np
+import pandas as pd
+from quickstart import BALANCE, CELLS, OLS
+
+from qsokit.lowlum import bins, validate
+from qsokit.table import SourceTable
+
+sources = SourceTable(
+    pd.DataFrame(
+        {
+            "source_id": [f"ext:toy{i}" for i in range(8)],
+            "fit_group": "toy",
+            "eligible_bin": True,
+            "log_outer_r_lum": np.linspace(42.7, 43.4, 8),
+            "c_hat": [-0.30, -0.16, -0.32, -0.04, 0.08, -0.10, 0.31, 0.20],
+        }
+    )
+)
+cells = bins.make_cells(sources, config=CELLS)
+residuals = bins.residualize(
+    cells,
+    value_key="c_hat",
+    covariate_keys=("log_outer_r_lum",),
+    group_key="fit_group",
+    config=OLS,
+    rng=None,
+)
+binned = bins.assign_bins(
+    residuals.sources,
+    value_key="c_resid",
+    cell_key="cell",
+    group_key="fit_group",
+    n_fine=4,
+    merge_factor=2,
+    eligible_key="eligible_bin",
+)
+balance = validate.assess_balance(
+    binned,
+    bin_keys=("bin_coarse",),
+    config=BALANCE,
+    rng=np.random.default_rng(42),
+)
+print(balance.by_bin_key["bin_coarse"]["top_minus_bottom"])
+```

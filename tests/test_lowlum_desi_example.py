@@ -116,7 +116,7 @@ def test_spatial_dedup_and_role_stability(example):
     pd.testing.assert_series_equal(roles, shuffled, check_exact=True)
 
 
-def test_quickstart_rebuilds_kernels_and_withholds_failed_layer(example, tmp_path):
+def test_quickstart_runs_through_binning_and_withholds_failed_layer(example, tmp_path):
     agn, controls = example.build_tables(
         *example.synthetic_catalogs(tmp_path),
         selection=example.SELECTION,
@@ -127,10 +127,20 @@ def test_quickstart_rebuilds_kernels_and_withholds_failed_layer(example, tmp_pat
     assert passing["recovery"]["passes"]
     assert len(passing["recovery"]["cells"]) == 1
     assert passing["kernels"].kernels[example.LAYERS[0], 0].available
-    posterior = passing["posterior"]
-    assert posterior.id_strings().tolist() == agn.id_strings().tolist()
-    assert np.isfinite(posterior.frame[["c_hat", "c_sd", "lambda_info"]]).all().all()
+    run = passing["run"]
+    sources = run.binned_sources
+    assert sources.id_strings().tolist() == agn.id_strings().tolist()
+    frame = sources.frame
+    assert np.isfinite(frame[["c_hat", "c_sd", "lambda_info", "c_resid"]]).all().all()
+    assert frame["eligible_bin"].all()
+    assert frame["cell"].nunique() == 2
+    assert frame["bin_fine"].dtype == pd.Int64Dtype()
+    assert frame["bin_coarse"].equals((frame["bin_fine"] - 1) // 2 + 1)
+    assert frame.groupby(["cell", "bin_coarse"]).size().tolist() == [3, 3, 3, 3]
+    assert example.LAYERS[0] in run.residuals.groups
+    assert "top_minus_bottom" in run.balance.by_bin_key["bin_coarse"]
+    assert "ha_truth" in run.ppc.groups[example.LAYERS[0]]
     failing = example.run_example(agn, controls, max_lr=0.0)
     assert failing["host_null"].passes
     assert not failing["recovery"]["passes"]
-    assert failing["posterior"] is None
+    assert failing["run"] is None

@@ -7,8 +7,10 @@ python examples/lowlum_desi/quickstart.py
 ```
 
 It creates small local FITS tables, runs the same adapter described below,
-builds its own kernels, evaluates its independent held-out controls, and
-prints toy posteriors for a passing layer. The reduced sample, fit grid and
+builds its own kernels, and evaluates its independent held-out controls.
+For a passing layer, it calls `lowlum.run` with the validated kernels,
+prints posteriors and host-stratified residual bins, and returns bin balance
+and posterior-predictive reports. The reduced sample, fit grid and
 gate values in this demonstration are for the synthetic dataset. Use the
 reference settings as an explicit starting point for real data.
 
@@ -61,7 +63,7 @@ python examples/lowlum_desi/prepare.py \
 
 The command writes `agn.parquet` and `controls.parquet` to a new directory
 and reads only the requested columns from local files. Read each output
-into a `SourceTable` for the stage 1–2 functions. The reference
+into a `SourceTable` for the [workflow](../../docs/guide/lowlum.md). The reference
 configuration keeps sample cuts, units, matching/PSF assumptions,
 optimizer settings and validation thresholds separate from the package
 API. The single-correction convention's kernels and bin quality have

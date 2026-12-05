@@ -1,4 +1,4 @@
-"""Run the DESI adapter and stage 1–2 API with synthetic local FITS tables."""
+"""Run the DESI adapter and all three stages with synthetic local FITS tables."""
 
 from dataclasses import replace
 from pathlib import Path
@@ -25,8 +25,42 @@ from reference_config import (
     w2_conversion,
 )
 
-from qsokit.lowlum import calibration, kernels, model, twins, validate
+from qsokit import lowlum
+from qsokit.lowlum import bins, calibration, kernels, twins, validate
 from qsokit.table import SourceTable
+
+CELLS = bins.CellConfig(
+    group_key="fit_group",
+    host_key="log_outer_r_lum",
+    eligible_key="eligible_bin",
+    n_host=2,
+    n_decrement=None,
+    ha_flux_key=None,
+    hb_flux_key=None,
+    hb_snr_key=None,
+    hb_snr_min=None,
+    decrement_key=None,
+    hb_detected_key=None,
+    stratify_undetected_by_host=False,
+    host_missing_cell=False,
+)
+OLS = bins.OLSConfig(
+    add_intercept=True,
+    n_boot=0,
+    interval=(0.025, 0.975),
+    orthogonality_tol=1e-10,
+    eligible_key="eligible_bin",
+    residual_key="c_resid",
+)
+BALANCE = validate.BalanceConfig(
+    median_keys=("log_outer_r_lum",),
+    rate_keys=(),
+    log_median_keys=(),
+    detected_mask_key=None,
+    n_boot=20,
+    interval=(0.025, 0.975),
+    compare_pairs=(),
+)
 
 
 def _hdu(name, **columns):
@@ -163,6 +197,64 @@ def _pool(table, role):
     return SourceTable(table.frame.loc[table.frame.role.eq(role)])
 
 
+def pipeline_config(noise, fit_config, match):
+    """Configure a toy run using kernels already checked on held-out controls."""
+    covariates = ("log_l5100_ha", "log10_1pz")
+    n_fine, merge_factor = 4, 2
+    return lowlum.RunConfig(
+        cosmology=COSMOLOGY,
+        photometry_convention=noise.photometry_convention,
+        luminosity_calibration=None,  # Already calibrated to choose the toy layer.
+        mass_calibration=None,
+        optical=OPTICAL,
+        match=match,
+        bands=("w1", "w2"),
+        w2_wavelength_micron=INJECTION.w2_wavelength_micron,
+        fit=fit_config,
+        cells=CELLS,
+        ols=OLS,
+        ols_value_key="c_hat",
+        ols_covariate_keys=covariates,
+        ols_group_key="fit_group",
+        redshift_covariate_key="log10_1pz",
+        bin_value_key="c_resid",
+        bin_cell_key="cell",
+        bin_group_key="fit_group",
+        n_fine=n_fine,
+        merge_factor=merge_factor,
+        fit_selection_key=None,
+        kernels=noise,
+        pair=None,
+        pairs=None,
+        injection=None,
+        kernel_config=None,
+        null=None,  # The example checks both validation reports before calling run.
+        null_roles=(),
+        recovery=(),
+        linear=None,
+        balance=BALANCE,
+        balance_bin_keys=("bin_coarse",),
+        ppc=validate.PPCConfig(
+            truth_modes=(("ha_truth", "none", 0.0),),
+            cell_key="cell",
+            n_fine=n_fine,
+            merge_factor=merge_factor,
+            residual_covariate_keys=covariates,
+            residual_add_intercept=OLS.add_intercept,
+            quantiles=(0.16, 0.84),
+            return_seeds=False,
+        ),
+        ppc_seeds={(LAYERS[0], "ha_truth"): (SEED + 31, SEED + 32)},
+        pair_seed=None,
+        kernel_seed=None,
+        null_seed=None,
+        fit_seed=SEED + 1,
+        linear_seed=None,
+        ols_seed=None,
+        balance_seed=SEED + 2,
+    )
+
+
 def run_example(agn, controls, *, max_lr):
     """Work one synthetic luminosity layer; publish only after both gates pass."""
     # Smaller sample and looser toy gates keep the demonstration quick.
@@ -180,9 +272,10 @@ def run_example(agn, controls, *, max_lr):
     log_l = agn.column("log_l5100_ha")
     layer = LAYERS[0]
     agn = SourceTable(agn.frame.loc[(log_l >= 42.5) & (log_l < 43.0)])
-    label = np.full(len(agn), layer)
+    labels = np.full(len(agn), layer)
+    agn = agn.assign(kernel_layer=labels, fit_group=labels)
     target = twins.host_features(
-        agn.assign(kernel_layer=label, fit_group=label),
+        agn,
         cosmology=COSMOLOGY,
         config=OPTICAL,
         nuclear_log_l5100_key="log_l5100_ha",
@@ -225,6 +318,7 @@ def run_example(agn, controls, *, max_lr):
     kernel_config = replace(
         KERNEL,
         layers=(layer,),
+        photometry_convention="synthetic FITS single aperture correction",
         min_weighted_native=12,
         min_unique_preferred=5,
         min_unique_available=3,
@@ -285,22 +379,14 @@ def run_example(agn, controls, *, max_lr):
         ),
         seeds=(SEED,),
     )
-    posterior = None
+    result = None
     if host_null.passes and recovery["passes"]:
-        inputs = predicted.assign(
-            delta_w2=predicted.column("excess_w2"),
-            conv_w2=w2_conversion(
-                predicted.column("z"), COSMOLOGY, INJECTION.w2_wavelength_micron
-            ),
-        )
-        fit = model.fit_population(
-            inputs, noise, config=fit_config, rng=np.random.default_rng(SEED)
-        )
-        posterior = model.posterior(inputs, noise, fit, grid=fit_config.grid)
+        config = pipeline_config(noise, fit_config, match)
+        result = lowlum.run(agn, controls, config=config)
     return {
         "host_null": host_null,
         "recovery": recovery,
-        "posterior": posterior,
+        "run": result,
         "kernels": noise,
     }
 
@@ -316,14 +402,25 @@ def main():
         f"Synthetic host null: {result['host_null'].passes}; "
         f"recovery: {result['recovery']['passes']}"
     )
-    if result["posterior"] is not None:
+    run = result["run"]
+    if run is not None:
         print(
-            result["posterior"]
-            .frame[["source_id", "c_hat", "c_sd"]]
-            .to_string(index=False)
+            run.binned_sources.frame[
+                [
+                    "source_id",
+                    "c_hat",
+                    "c_sd",
+                    "c_resid",
+                    "cell",
+                    "bin_fine",
+                    "bin_coarse",
+                ]
+            ].to_string(index=False)
         )
+        counts = run.binned_sources.frame.bin_coarse.value_counts().sort_index()
+        print(f"Coarse bin counts:\n{counts.to_string()}")
     else:
-        print("The example withheld per-source posteriors.")
+        print("The example withheld per-source posteriors and bins.")
     return result
 
 
