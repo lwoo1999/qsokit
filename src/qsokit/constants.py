@@ -132,3 +132,20 @@ SDSSWISE_ATLAS_NAME = "sdss-dr13-atlas.fits"
 SDSSWISE_NMGY_TO_JY = 3.631e-6
 SDSSWISE_FOOTPRINT_DEG = 1.2  # > max observed nearest-center offset 1.05 deg (pilot)
 SDSSWISE_NEIGHBOR_MAX_DEG = 2.5  # covers the 3x3 tile block (~1.56 deg step)
+
+# Greene & Ho (2005), ADS 2005ApJ...630..122G.
+# Eq. 1, optical continuum for broad-line AGN. The published fit uses the
+# total Hα line; using the broad component assumes it dominates the line.
+GH05_L5100_PIVOT_LOG_ERG_S = 44.0
+GH05_LHA_NORM_ERG_S = 5.25e42
+GH05_LHA_POWER = 1.157
+# Eq. 6, virial mass for broad-line AGN, using broad Hα luminosity and FWHM.
+GH05_MASS_NORM_MSUN = 2.0e6
+GH05_MASS_LHA_PIVOT_LOG_ERG_S = 42.0
+GH05_MASS_LHA_POWER = 0.55
+GH05_MASS_FWHM_PIVOT_KM_S = 1000.0
+GH05_MASS_FWHM_POWER = 2.06
+
+# Exact unit factors for wavelength-space and AB-equivalent flux calculations.
+C_ANGSTROM_S = 2.99792458e18
+AB_NMGY_CGS = 3.631e-29

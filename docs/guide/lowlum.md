@@ -1,7 +1,8 @@
 # Low-luminosity AGN W2 excess ratio
 
 **Interface draft.** The signatures below define the intended workflow. The
-calibration and optical twin estimator are the first implementation stages.
+calibration and optical twin estimator are available. Later stages below
+remain draft interfaces.
 
 The quantity used for ranking is
 `c = log10[ν Lν(W2 excess) / L5100(Hα)]`, with W2 evaluated in the observed
@@ -28,7 +29,7 @@ survey-specific photometry conversions belong in the caller or an example.
 | `ha_flux`, `ha_fwhm` | AGN line calibration | Broad Hα flux in erg s⁻¹ cm⁻² and FWHM in km s⁻¹. Supply finite positive measurements, or provide precomputed luminosity/mass columns. |
 | `log_l5100_ha`, `log_mbh` | AGN model and bins | The calibration can produce these columns. They are base-10 logs of erg s⁻¹ and solar masses, respectively. |
 | `hb_flux`, `hb_snr` | AGN decrement cells | Broad Hβ in the same flux units as Hα and its signed signal-to-noise ratio. Missing, invalid, or low-significance Hβ is assigned to the nondetection cell. |
-| `role` | Controls for `run` | Caller-assigned reference, kernel-training, or held-out role. Assign disjoint roles by physical source before pairing or injection. |
+| `role` | Controls for `run` | Exactly `reference`, `kernel`, or `heldout`. Assign disjoint roles by physical source before pairing or injection. |
 | `ra`, `dec` | Optional metadata | ICRS degrees. The core estimator does not match on sky position. |
 
 The caller declares the Galactic-extinction convention for the entire input.
@@ -47,7 +48,7 @@ implementation stage.
 
 | Record | Required fields and purpose |
 |---|---|
-| `OpticalConfig` | `wavelengths_angstrom` (g/r/z), `fnu_power`, `nuclear_scale`, `fiber_fraction`, `outer_fraction`, `max_r_fraction`, `max_4000_fraction`, `nuclear_dn4000`, `dn4000_range`. These specify the point-source spectrum, aperture fractions, and masking thresholds. |
+| `OpticalConfig` | `wavelengths_angstrom` (g/r/z), `fnu_power`, `nuclear_scale`, `fiber_fraction`, `outer_fraction`, `max_r_fraction`, `max_4000_fraction`, `nuclear_dn4000`, `dn4000_range`. These specify the point-source spectrum and masking thresholds. Compute `fiber_fraction` and `outer_fraction` from the PSF, seeing and aperture and pass the fractions of point-source light falling inside and outside the aperture, respectively. |
 | `MatchConfig` | `features`, `k`, `dz`, `z_slice`, `chunk_size`, `mad_scale`. Reference dispersion is computed before removing masked dimensions; distances use finite active coordinates and a hard redshift window. |
 | `PairConfig` | `features`, `dz`, `candidates`, `draws`, `repeats`. Sampling is without replacement within each repeat. |
 | `NullConfig` | Matching settings, support quantile, fractional-residual and rank-correlation limits, pressure subset thresholds, false-positive thresholds, and bootstrap count. |
@@ -76,9 +77,9 @@ and reports with the standard table and I/O utilities.
 | Module | Signature | Result |
 |---|---|---|
 | `lowlum` | `run(agn, controls, *, config)` | Pipeline result with host excess, kernel and validation reports, eligible posteriors, balance and bin-quality summaries. |
-| `calibration` | `broad_line_properties(agn, *, cosmology, luminosity_calibration, mass_calibration)` | Source table with line luminosity, Hα-based optical luminosity, and broad-line mass. The named Greene–Ho calibrations apply to broad lines. |
+| `calibration` | `broad_line_properties(agn, *, cosmology, luminosity_calibration, mass_calibration)` | Source table with line luminosity, Hα-based optical luminosity, and broad-line mass. Pass `gh05_ha` and `gh05_ha_virial` for the named Greene–Ho calibrations. The luminosity proxy assumes the broad component dominates the Hα line. |
 | `twins` | `host_features(sources, *, cosmology, config, nuclear_log_l5100_key)` | Source table with outer flux/colours, host concentration, D4000, mask flags, and estimated nuclear r flux. Pass explicit `None` for pure galaxies. |
-| `twins` | `predict_host(targets, reference, *, config, bands, return_neighbors)` | `HostPrediction` with aligned per-source values and, when requested, ordered neighbour IDs. Targets and reference are prepared by `host_features`. |
+| `twins` | `predict_host(targets, reference, *, config, bands, return_neighbors)` | `HostPrediction` with aligned per-source values and, when requested, ordered neighbour IDs. Targets and reference are prepared by `host_features`. Use `bands=()` for distances only. |
 | `validate` | `pair_controls(targets, controls, *, config, rng)`, `assess_host_null(controls, reference, *, config, rng)` | Optical pairing keyed by IDs, or a null/support/pressure report. |
 | `validate` | `inject_nuclei(controls, reference, *, signal_by_source, optical_config, match_config, injection_config, rng)` | Injected truth and recovered residuals, uncertainties and masks. |
 | `kernels` | `fit_noise_kernels(controls, reference, pairs, luminosity_by_layer, *, optical_config, match_config, kernel_config, rng)` | Serializable mixture parameters and availability keyed by kernel layer and mask. |
@@ -96,8 +97,9 @@ includes `host_*`, `sigma_host_*`, `excess_*`, `sigma_tot_*`, `s_*` and
 `f_*`. A match also includes the kth distance and bit mask (1 for masked
 concentration, 2 for masked D4000). Invalid outer flux and insufficient
 neighbour support leave the relevant estimates missing; the output retains
-the input source. In a tie, supply the same reference order to reproduce
-the neighbour query. Bin ties use the source order in the respective cell.
+the input source. Omit D4000 from the matching configuration if it is
+unavailable throughout the reference table. In a tie, supply the same
+reference order to reproduce the neighbour query. Bin ties use the source order in the respective cell.
 
 The signed residual and its total error go into the population likelihood,
 including measurements below detection threshold. Separate `kernel_layer`
@@ -105,3 +107,17 @@ and `fit_group` identifiers allow a group to use several sublayer kernels
 with one population prior. Valid sources require their own layer/mask
 kernel. Build these kernels in the declared photometry convention, and keep
 the held-out validation role separate by physical identity.
+
+## Minimal offline workflow
+
+From the repository root with qsokit installed, run the synthetic example:
+
+```bash
+python examples/lowlum_twins.py
+```
+
+The [example](../../examples/lowlum_twins.py) constructs a broad-line AGN
+and a small control pool, derives the Hα optical luminosity proxy, prepares
+both sets of optical features and predicts W1/W2 using two twins. It returns
+the predicted host, signed excess, and total W2 uncertainty and can include
+the ordered twin IDs. It needs no catalog, files, or network access.
