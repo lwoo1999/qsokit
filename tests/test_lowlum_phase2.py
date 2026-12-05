@@ -343,3 +343,43 @@ def test_host_null_reports_counts_support_and_pressure_color():
         "optical_luminosity_proxy",
         "optical_proxy_partial",
     }
+
+
+def test_posterior_zero_support_returns_no_support_status():
+    narrow = kernels.NoiseKernel(
+        ((1.0, 0.0, 1.0, 500.0),), 100, 100, 100, 100, "native", None, {}
+    )
+    kset = kernels.KernelSet({("L1", 0): narrow}, "synthetic", "hash")
+    inputs = SourceTable.from_records(
+        [
+            {
+                "source_id": "ext:ok0",
+                "fit_group": "G1",
+                "kernel_layer": "L1",
+                "match_mask": 0,
+                "delta_w2": 1.0e-4,
+                "sigma_tot_w2": 1.0,
+                "conv_w2": 1.0,
+                "log_l5100_ha": 1.0,
+            },
+            {
+                "source_id": "ext:no_overlap",
+                "fit_group": "G1",
+                "kernel_layer": "L1",
+                "match_mask": 0,
+                "delta_w2": 100.0,
+                "sigma_tot_w2": 1.0e-2,
+                "conv_w2": 1.0,
+                "log_l5100_ha": 1.0,
+            },
+        ]
+    )
+    # Prior peaks at mu=-5.0 (p=0 above c~0), while row 1 density peaks at c=1.0
+    # with zero numerical overlap on the grid.
+    prior = {"G1": model.GroupFit(-5.0, 0.05, 0.0, True, None, None)}
+    out = model.posterior(inputs, kset, prior, grid=GRID)
+    assert out.column("fit_status").tolist() == ["ok", "no_support"]
+    assert out.column("missing_input").tolist() == [False, False]
+    assert np.isfinite(out.column("c_hat")[0])
+    for col in ("c_hat", "c_sd", "lambda_info"):
+        assert np.isnan(out.column(col)[1])

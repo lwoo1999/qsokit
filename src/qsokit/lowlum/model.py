@@ -133,6 +133,7 @@ def _context(inputs, kernels, grid):
             "kernel_layer",
             "match_mask",
         ),
+        context="population-model",
     )
     nodes, edges = grid.arrays()
     delta, sigma, conv, log_lum = (
@@ -280,7 +281,7 @@ def _fit(ctx, config, *, profile=None, counts=None, start=None):
 
 
 def _groups(inputs):
-    _require(inputs, ("fit_group",))
+    _require(inputs, ("fit_group",), context="population-model")
     labels = inputs.column("fit_group")
     if any(not isinstance(label, str) or not label for label in labels):
         raise ContractError("fit_group must contain nonempty strings")
@@ -383,8 +384,13 @@ def _posterior_stats(ctx, fit):
         zpdf = np.where(np.isfinite(z), z, 0.0) * pdf
         g = ctx.density[sl]
         denom = (p * g).sum(axis=1)
-        moment1 = (-np.diff(pdf, axis=1) * g).sum(axis=1) / denom
-        moment2 = ((p - np.diff(zpdf, axis=1)) * g).sum(axis=1) / denom
+        ok = np.isfinite(denom) & (denom > 0.0)
+        moment1 = np.full(len(denom), np.nan)
+        moment2 = np.full(len(denom), np.nan)
+        num1 = (-np.diff(pdf, axis=1) * g).sum(axis=1)
+        num2 = ((p - np.diff(zpdf, axis=1)) * g).sum(axis=1)
+        np.divide(num1, denom, out=moment1, where=ok)
+        np.divide(num2, denom, out=moment2, where=ok)
         mean[sl] = center + sd * moment1
         var[sl] = sd**2 * np.maximum(moment2 - moment1**2, 0.0)
     return mean, np.sqrt(var), 1.0 - var / sd**2
@@ -413,8 +419,10 @@ def posterior(inputs, kernels: KernelSet, fit, *, grid: ModelGrid):
             and 0 < prior.sigma < np.inf
         ):
             raise ContractError(f"Invalid prior for fit group {label!r}")
-        vals[:, good] = _posterior_stats(ctx, prior)
-        status[good] = "ok"
+        stats = np.asarray(_posterior_stats(ctx, prior), dtype=float)
+        finite_post = np.all(np.isfinite(stats), axis=0)
+        vals[:, good] = np.where(finite_post[None, :], stats, np.nan)
+        status[good] = np.where(finite_post, "ok", "no_support")
     return inputs.assign(
         c_hat=vals[0],
         c_sd=vals[1],
@@ -439,7 +447,11 @@ class LinearConfig:
 
 def linear_summary(inputs, *, config: LinearConfig, rng):
     """Summarize signed W2 luminosity ratios with optional zero-point subtraction."""
-    _require(inputs, ("delta_w2", "sigma_tot_w2", "conv_w2", "log_l5100_ha"))
+    _require(
+        inputs,
+        ("delta_w2", "sigma_tot_w2", "conv_w2", "log_l5100_ha"),
+        context="linear-summary",
+    )
     d, s, conv, log_l = (
         inputs.frame[key].to_numpy(dtype=float, na_value=np.nan)
         for key in ("delta_w2", "sigma_tot_w2", "conv_w2", "log_l5100_ha")

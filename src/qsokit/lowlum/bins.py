@@ -80,7 +80,7 @@ class CellConfig:
 def _eligible_mask(sources: SourceTable, eligible_key: str | None) -> np.ndarray:
     if eligible_key is None:
         return np.ones(len(sources), dtype=bool)
-    _require(sources, (eligible_key,))
+    _require(sources, (eligible_key,), context="eligibility")
     series = sources.frame[eligible_key]
     if series.isna().any() or not pd.api.types.is_bool_dtype(series):
         raise ContractError(f"{eligible_key!r} must be a non-null boolean column")
@@ -93,7 +93,7 @@ def make_cells(sources: SourceTable, *, config: CellConfig) -> SourceTable:
     Row order within each cell is preserved for deterministic tie breaking.
     Ineligible rows receive empty cell labels and nullable ``<NA>`` strata.
     """
-    _require(sources, (config.group_key, config.host_key))
+    _require(sources, (config.group_key, config.host_key), context="cell-assignment")
     eligible = _eligible_mask(sources, config.eligible_key)
     n = len(sources)
     groups = sources.column(config.group_key)
@@ -115,7 +115,11 @@ def make_cells(sources: SourceTable, *, config: CellConfig) -> SourceTable:
         ext_stratum = pd.Series(pd.NA, index=sources.frame.index, dtype="Int64")
         if config.decrement_key is not None:
             assert config.hb_detected_key is not None
-            _require(sources, (config.decrement_key, config.hb_detected_key))
+            _require(
+                sources,
+                (config.decrement_key, config.hb_detected_key),
+                context="cell-assignment",
+            )
             balmer_dec = sources.frame[config.decrement_key].to_numpy(
                 dtype=float, na_value=np.nan
             )
@@ -133,7 +137,9 @@ def make_cells(sources: SourceTable, *, config: CellConfig) -> SourceTable:
                 and config.hb_snr_min is not None
             )
             _require(
-                sources, (config.ha_flux_key, config.hb_flux_key, config.hb_snr_key)
+                sources,
+                (config.ha_flux_key, config.hb_flux_key, config.hb_snr_key),
+                context="cell-assignment",
             )
             ha = sources.frame[config.ha_flux_key].to_numpy(
                 dtype=float, na_value=np.nan
@@ -239,7 +245,7 @@ def add_redshift_covariate(
     sources: SourceTable, *, z_key: str, out_key: str
 ) -> SourceTable:
     """Add ``log10(1 + z)`` as an explicit regression covariate column."""
-    _require(sources, (z_key,))
+    _require(sources, (z_key,), context="redshift-covariate")
     z = sources.frame[z_key].to_numpy(dtype=float, na_value=np.nan)
     if not (np.isfinite(z) & (z > -1.0)).all():
         raise ContractError(f"{z_key!r} must be finite and > -1")
@@ -438,7 +444,7 @@ def residualize(
     required = [value_key, *covariate_keys]
     if group_key is not None:
         required.append(group_key)
-    _require(sources, required)
+    _require(sources, required, context="OLS residualization")
 
     eligible = _eligible_mask(sources, config.eligible_key)
     n = len(sources)
@@ -505,7 +511,7 @@ def assign_bins(
     req = [value_key, cell_key]
     if group_key is not None:
         req.append(group_key)
-    _require(sources, req)
+    _require(sources, req, context="bin-assignment")
 
     eligible = _eligible_mask(sources, eligible_key)
     cells = sources.column(cell_key)

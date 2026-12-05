@@ -149,9 +149,24 @@ def run(
     config: RunConfig,
 ) -> RunResult:
     """Run calibration, host subtraction, fitting, binning, and checks in memory."""
+    if config.kernels is not None:
+        if config.kernels.photometry_convention != config.photometry_convention:
+            raise ContractError(
+                "RunConfig photometry_convention "
+                f"({config.photometry_convention!r}) does not match prebuilt "
+                f"kernels ({config.kernels.photometry_convention!r})"
+            )
+    else:
+        assert config.kernel_config is not None
+        if config.kernel_config.photometry_convention != config.photometry_convention:
+            raise ContractError(
+                "RunConfig photometry_convention "
+                f"({config.photometry_convention!r}) does not match "
+                f"kernel_config ({config.kernel_config.photometry_convention!r})"
+            )
     if controls.frame["source_id"].isin(agn.id_strings()).any():
         raise ContractError("AGN and control tables must have disjoint source_ids")
-    _require(controls, ("role",))
+    _require(controls, ("role",), context="pipeline control")
 
     # Stage 1: calibration, optical host features, and twin host subtraction
     if config.luminosity_calibration is not None:
@@ -163,7 +178,7 @@ def run(
             mass_calibration=config.mass_calibration,
         )
     else:
-        _require(agn, ("log_l5100_ha",))
+        _require(agn, ("log_l5100_ha",), context="pipeline AGN")
         agn_cal = agn
 
     ref_raw = SourceTable(controls.frame.loc[controls.frame["role"].eq("reference")])
@@ -239,12 +254,14 @@ def run(
         dist_k = agn_prepared.frame["distance_k"].to_numpy(dtype=float, na_value=np.nan)
         mm = agn_prepared.frame["match_mask"].to_numpy(dtype=int)
         thresh_arr = np.array([thresholds.get(int(m), np.nan) for m in mm], dtype=float)
-        outside = np.where(
-            np.isfinite(dist_k) & np.isfinite(thresh_arr),
-            dist_k > thresh_arr,
-            False,
+        valid_support = np.isfinite(dist_k) & np.isfinite(thresh_arr)
+        outside = pd.Series(pd.NA, index=agn_prepared.frame.index, dtype="boolean")
+        outside.iloc[np.flatnonzero(valid_support)] = (
+            dist_k[valid_support] > thresh_arr[valid_support]
         )
-        agn_prepared = agn_prepared.assign(outside_support=outside)
+        df_sup = agn_prepared.frame.copy()
+        df_sup["outside_support"] = outside
+        agn_prepared = SourceTable(df_sup, copy=False)
 
     # Stage 2: noise kernels (prebuilt or built from role='kernel' controls)
     if config.kernels is not None:
@@ -276,13 +293,13 @@ def run(
                 config=config.pair,
                 rng=np.random.default_rng(config.pair_seed),
             )
-        _require(agn_prepared, ("kernel_layer",))
-        lum_by_layer = {
-            layer: agn_prepared.frame.loc[
+        _require(agn_prepared, ("kernel_layer",), context="pipeline kernel-build")
+        lum_by_layer = {}
+        for layer in config.kernel_config.layers:
+            vals = agn_prepared.frame.loc[
                 agn_prepared.frame["kernel_layer"].eq(layer), "log_l5100_ha"
-            ].to_numpy(dtype=float)
-            for layer in config.kernel_config.layers
-        }
+            ].to_numpy(dtype=float, na_value=np.nan)
+            lum_by_layer[layer] = vals[np.isfinite(vals)]
         kernel_fit = kernels.fit_noise_kernels(
             kern_raw,
             ref_wise,
@@ -297,6 +314,12 @@ def run(
             return_draws=False,
         )
         kernel_set = kernel_fit.kernels
+        if kernel_set.photometry_convention != config.photometry_convention:
+            raise ContractError(
+                "RunConfig photometry_convention "
+                f"({config.photometry_convention!r}) does not match built "
+                f"kernels ({kernel_set.photometry_convention!r})"
+            )
 
     # Optional held-out recovery checks
     recovery_reports: dict[str, dict] = {}
@@ -307,11 +330,12 @@ def run(
             raise ContractError(
                 "controls must contain rows with role='heldout' for recovery checks"
             )
-        _require(agn_prepared, ("kernel_layer",))
+        _require(agn_prepared, ("kernel_layer",), context="pipeline recovery")
         for rec_cfg, rec_seeds in config.recovery:
-            lums = agn_prepared.frame.loc[
+            vals = agn_prepared.frame.loc[
                 agn_prepared.frame["kernel_layer"].eq(rec_cfg.layer), "log_l5100_ha"
-            ].to_numpy(dtype=float)
+            ].to_numpy(dtype=float, na_value=np.nan)
+            lums = vals[np.isfinite(vals)]
             recovery_reports[rec_cfg.layer] = validate.check_recovery(
                 held_raw,
                 ref_wise,
@@ -327,7 +351,11 @@ def run(
 
     # Subset for population fit and downstream binning
     if config.fit_selection_key is not None:
-        _require(agn_prepared, (config.fit_selection_key,))
+        _require(
+            agn_prepared,
+            (config.fit_selection_key,),
+            context="pipeline fit-selection",
+        )
         sel_mask = agn_prepared.frame[config.fit_selection_key].to_numpy(dtype=bool)
         fit_inputs = SourceTable(agn_prepared.frame.loc[sel_mask])
     else:

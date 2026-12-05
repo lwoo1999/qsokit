@@ -122,3 +122,19 @@ def test_public_example_runs_offline():
     result = runpy.run_path(str(path))["main"]()
     assert np.isfinite(result.sources.column("excess_w2")).all()
     assert len(result.neighbors) == 2
+
+
+def test_predict_host_rejects_nonfinite_reference_band_flux():
+    targets = prepare(rows(["a"], [20], [20], [0.05]))
+    reference = prepare(
+        rows(["x", "y", "z"], [12, 25, 40], [10, np.nan, 50], [0.05] * 3)
+    )
+    with pytest.raises(ContractError, match="flux_w2"):
+        predict_host(
+            targets, reference, config=MATCH, bands=("w2",), return_neighbors=False
+        )
+    # Distance-only mode does not use band fluxes and still succeeds.
+    dist_only = predict_host(
+        targets, reference, config=MATCH, bands=(), return_neighbors=False
+    )
+    assert np.isfinite(dist_only.sources.column("distance_k")[0])

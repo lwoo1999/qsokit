@@ -38,7 +38,7 @@ from .twins import (
 
 
 def _check_role(sources, expected):
-    _require(sources, ("role",))
+    _require(sources, ("role",), context="control")
     if not sources.frame["role"].eq(expected).fillna(False).all():
         raise ContractError(f"This step requires controls with role={expected!r}")
 
@@ -65,8 +65,8 @@ def pair_controls(targets, controls, *, config: PairConfig, rng):
         or config.repeats < 1
     ):
         raise ContractError("Invalid optical pairing scales or draw counts")
-    _require(targets, (*coords, "kernel_layer"))
-    _require(controls, coords)
+    _require(targets, (*coords, "kernel_layer"), context="control-pairing target")
+    _require(controls, coords, context="control-pairing")
     if controls.frame.source_id.isin(targets.id_strings()).any():
         raise ContractError("Targets and pairing controls must be disjoint")
     ref = controls.frame[coords].to_numpy() / scales
@@ -139,7 +139,7 @@ def _force_mask(sources, mode):
 
 def mask_matched_pairs(pairs, targets, controls, reference, *, match_config):
     """Keep pairs with valid W1 and W2 scores under their target's exact mask."""
-    _require(targets, ("match_mask",))
+    _require(targets, ("match_mask",), context="mask-matching")
     rows = pairs.copy()
     rows["target_mask"] = rows["target_source_id"].map(
         targets.frame.set_index("source_id")["match_mask"]
@@ -223,7 +223,11 @@ def inject_nuclei(
     z = _redshift(controls)
     total_keys = [f"flux_{band}" for band in OPTICAL_BANDS]
     fiber_keys = [f"fiber_flux_{band}" for band in OPTICAL_BANDS]
-    _require(controls, [*total_keys, *fiber_keys, "flux_w1", "flux_w2"])
+    _require(
+        controls,
+        [*total_keys, *fiber_keys, "flux_w1", "flux_w2"],
+        context="nuclear-injection",
+    )
     log_l = np.broadcast_to(np.asarray(log_l5100, float), z.shape)
     c = np.broadcast_to(np.asarray(c_true, float), z.shape)
     recovery = (
@@ -717,8 +721,8 @@ def compare_bin_assignments(
     key_b: str,
 ) -> dict:
     """Compare two integer bin assignments aligned by canonical ``source_id``."""
-    _require(table_a, (key_a,))
-    _require(table_b, (key_b,))
+    _require(table_a, (key_a,), context="bin-comparison")
+    _require(table_b, (key_b,), context="bin-comparison")
     joined = pd.merge(
         table_a.frame[["source_id", key_a]].rename(columns={key_a: "_a"}),
         table_b.frame[["source_id", key_b]].rename(columns={key_b: "_b"}),
@@ -777,7 +781,7 @@ def assess_balance(
     for k_a, k_b in config.compare_pairs:
         needed.add(k_a)
         needed.add(k_b)
-    _require(sources, needed)
+    _require(sources, needed, context="balance")
 
     frame = sources.frame
     det_all = (
@@ -1060,8 +1064,8 @@ def posterior_predictive(
     ]
     if ppc_config.residual_covariate_keys is not None:
         req.extend(ppc_config.residual_covariate_keys)
-    _require(inputs, req)
-    _require(cells, (ppc_config.cell_key,))
+    _require(inputs, req, context="posterior-predictive")
+    _require(cells, (ppc_config.cell_key,), context="posterior-predictive cell")
 
     aligned_cells = cells.reorder_to(inputs.id_strings())
     cell_col = aligned_cells.column(ppc_config.cell_key)

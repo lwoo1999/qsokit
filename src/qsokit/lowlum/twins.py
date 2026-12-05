@@ -86,10 +86,10 @@ class HostPrediction:
     neighbors: pd.DataFrame | None
 
 
-def _require(table, keys):
+def _require(table, keys, *, context="host-prediction"):
     missing = set(keys) - set(table.frame)
     if missing:
-        raise ContractError(f"Missing host-prediction columns: {sorted(missing)}")
+        raise ContractError(f"Missing {context} columns: {sorted(missing)}")
 
 
 def _redshift(table):
@@ -134,7 +134,7 @@ def host_features(
     z = _redshift(sources)
     amplitude = None
     if nuclear_log_l5100_key is not None:
-        _require(sources, [nuclear_log_l5100_key])
+        _require(sources, [nuclear_log_l5100_key], context="host-feature")
         log_l5100 = sources.column(nuclear_log_l5100_key).astype(float, copy=False)
         amplitude = _nuclear_amplitudes(z, log_l5100, cosmology, config)
     return _host_features(sources, z, config, amplitude)
@@ -154,7 +154,7 @@ def _nuclear_4000(amplitude, z, config):
 def _host_features(sources, z, config, amplitude):
     total_keys = [f"flux_{b}" for b in OPTICAL_BANDS]
     fiber_keys = [f"fiber_flux_{b}" for b in OPTICAL_BANDS]
-    _require(sources, [*total_keys, *fiber_keys])
+    _require(sources, [*total_keys, *fiber_keys], context="host-feature")
     total = sources.frame[total_keys].to_numpy(dtype=float)
     fiber = sources.frame[fiber_keys].to_numpy(dtype=float)
     outer = total - fiber
@@ -265,18 +265,42 @@ def predict_host(
     """Predict host flux and retain signed residuals for W1 and/or W2.
 
     The two prepared source tables must be disjoint. Empty `bands` requests
-    distances only. Ranked neighbours carry source IDs and one-based ranks;
-    sources with fewer than k eligible neighbours remain in the source table.
+    distances only. When `bands` is nonempty, every reference row must have
+    finite fluxes in the requested bands (filter the reference table first).
+    Ranked neighbours carry source IDs and one-based ranks; sources with fewer
+    than k eligible neighbours remain in the source table.
     """
     if set(bands) - {"w1", "w2"} or len(bands) != len(set(bands)):
         raise ContractError("bands must select distinct members of ('w1', 'w2')")
     z_outer = ["z", "outer_r"]
     flux_keys = [f"flux_{b}" for b in bands]
     ivar_keys = [f"ivar_{b}" for b in bands]
-    _require(targets, [*config.features, *z_outer, *flux_keys, *ivar_keys])
-    _require(reference, [*config.features, *z_outer, *flux_keys])
+    _require(
+        targets,
+        [*config.features, *z_outer, *flux_keys, *ivar_keys],
+        context="host-prediction target",
+    )
+    _require(
+        reference,
+        [*config.features, *z_outer, *flux_keys],
+        context="host-prediction reference",
+    )
     if reference.frame.source_id.isin(targets.id_strings()).any():
         raise ContractError("Targets and reference cannot share source IDs")
+    if flux_keys:
+        bad_flux = [
+            key
+            for key in flux_keys
+            if not np.isfinite(
+                reference.frame[key].to_numpy(dtype=float, na_value=np.nan)
+            ).all()
+        ]
+        if bad_flux:
+            raise ContractError(
+                f"Reference table contains non-finite values in {bad_flux}; "
+                "filter reference rows to finite band fluxes before calling "
+                "predict_host"
+            )
     target_z, ref_z = _redshift(targets), _redshift(reference)
     features = list(config.features)
     scale = reference.frame[features].std(ddof=0).to_numpy()
@@ -286,7 +310,7 @@ def predict_host(
     masks = np.zeros(len(out), dtype=np.int8)
     for bit, column, flag in MASKED_FEATURES:
         if column in features:
-            _require(targets, [flag])
+            _require(targets, [flag], context="host-prediction target")
             masks += bit * out[flag].to_numpy(np.int8)
     out["match_mask"] = masks
     out["distance_k"] = np.nan

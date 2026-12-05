@@ -593,3 +593,331 @@ def test_end_to_end_run_in_memory():
         (res.binned_sources.frame["bin_fine"] - 1) // 2 + 1
         == res.binned_sources.frame["bin_coarse"]
     ).all()
+
+
+def test_make_cells_host_missing_with_pooled_undetected():
+    tab = _synthetic_binned_sources(n_per_group=40, seed=303)
+    host = tab.column("log_outer_r_lum").copy()
+    host[2] = np.nan
+    host[3] = np.nan
+    hb_snr = tab.column("hb_snr").copy()
+    hb_snr[2] = 10.0  # detected + missing host
+    hb_snr[3] = 0.5  # undetected + missing host
+    tab2 = tab.assign(log_outer_r_lum=host, hb_snr=hb_snr)
+    cfg = bins.CellConfig(
+        group_key="fit_group",
+        host_key="log_outer_r_lum",
+        eligible_key="eligible",
+        n_host=3,
+        n_decrement=3,
+        ha_flux_key="ha_flux",
+        hb_flux_key="hb_flux",
+        hb_snr_key="hb_snr",
+        hb_snr_min=3.0,
+        decrement_key=None,
+        hb_detected_key=None,
+        stratify_undetected_by_host=False,
+        host_missing_cell=True,
+    )
+    out = bins.make_cells(tab2, config=cfg)
+    assert out.frame.loc[2, "cell"] == "G1_host_missing"
+    assert out.frame.loc[3, "cell"] == "G1_host_missing"
+    assert bool(out.frame.loc[2, "host_missing"])
+    assert bool(out.frame.loc[3, "host_missing"])
+    elig = tab2.frame["eligible"].to_numpy(bool)
+    cells_elig = set(out.frame.loc[elig, "cell"])
+    assert "G1_undet" in cells_elig and "G2_undet" in cells_elig
+    assert not any("_undet_h" in c for c in cells_elig)
+    assert out.frame.loc[~elig, "cell"].eq("").all()
+    assert (~out.frame.loc[~elig, "host_missing"]).all()
+
+
+def test_run_outside_support_missing_neighbor_and_threshold():
+    rng = np.random.default_rng(707)
+    n_ref = 30
+    n_null = 20
+    n_agn = 16
+    ctrl_rows = []
+    for i in range(n_ref + n_null):
+        r = rng.uniform(25.0, 75.0)
+        ctrl_rows.append(
+            {
+                "source_id": f"ext:c{i:03d}",
+                "role": "reference" if i < n_ref else "heldout",
+                "z": rng.uniform(0.049, 0.051),
+                "flux_g": r * 0.8 + 5.0,
+                "flux_r": r + 5.0,
+                "flux_z": r * 1.3 + 5.0,
+                "fiber_flux_g": 4.0,
+                "fiber_flux_r": 5.0,
+                "fiber_flux_z": 6.0,
+                "dn4000": rng.uniform(1.2, 1.8),
+                "flux_w1": r * 0.4 + rng.normal(0.0, 0.2),
+                "flux_w2": r * 0.3 + rng.normal(0.0, 0.2),
+                "ivar_w1": 4.0,
+                "ivar_w2": 4.0,
+            }
+        )
+    controls = SourceTable.from_records(ctrl_rows)
+
+    agn_rows = []
+    for i in range(n_agn):
+        r = rng.uniform(30.0, 70.0)
+        z_i = 0.095 if i == 0 else rng.uniform(0.049, 0.051)  # row 0: no neighbor
+        dn_i = np.nan if i == 1 else rng.uniform(1.2, 1.8)  # row 1: mask 2, no thresh
+        agn_rows.append(
+            {
+                "source_id": f"ext:a{i:03d}",
+                "fit_group": "G1",
+                "kernel_layer": "L1",
+                "z": z_i,
+                "flux_g": r * 0.8 + 20.0,
+                "flux_r": r + 20.0,
+                "flux_z": r * 1.3 + 20.0,
+                "fiber_flux_g": 16.0,
+                "fiber_flux_r": 20.0,
+                "fiber_flux_z": 24.0,
+                "dn4000": dn_i,
+                "flux_w1": r * 0.4 + 2.0,
+                "flux_w2": r * 0.3 + 3.0,
+                "ivar_w1": 4.0,
+                "ivar_w2": 4.0,
+                "ha_flux": 5.0e-16,
+                "ha_fwhm": 2500.0,
+                "hb_flux": 1.5e-16,
+                "hb_snr": 8.0,
+            }
+        )
+    agn = SourceTable.from_records(agn_rows)
+
+    krow = kernels.NoiseKernel(
+        ((1.0, 0.0, 1.0, 4.0),), 100, 100, 100, 100, "native", None, {}
+    )
+    kset = kernels.KernelSet({("L1", m): krow for m in range(4)}, "synthetic", "hash")
+    null_cfg = validate.NullConfig(
+        match=MATCH,
+        proxy_features=("log_outer_g", "log_outer_r", "log_outer_z", "z"),
+        proxy_wavelength_angstrom=6231.0,
+        correlation_features=("dn4000", "concentration_r"),
+        correlation_control="log_outer_r",
+        max_abs_median=0.2,
+        max_abs_rank_correlation=0.5,
+        pressure_concentration=0.30,
+        pressure_max_median=0.2,
+        w1_w2_frequency_ratio=4.60 / 3.35,
+        color_range=(-0.5, 0.5),
+        score_threshold=3.0,
+        support_masks=(0,),  # mask 2 intentionally absent -> missing threshold
+        support_quantile=0.90,
+        n_boot=5,
+        interval=(0.025, 0.975),
+    )
+    cfg = RunConfig(
+        cosmology=COS,
+        photometry_convention="synthetic",
+        luminosity_calibration="gh05_ha",
+        mass_calibration="gh05_ha_virial",
+        optical=OPTICAL,
+        match=MATCH,
+        bands=("w1", "w2"),
+        w2_wavelength_micron=4.6,
+        fit=FIT,
+        cells=bins.CellConfig(
+            group_key="fit_group",
+            host_key="log_outer_r_lum",
+            eligible_key="eligible_bin",
+            n_host=2,
+            n_decrement=None,
+            ha_flux_key=None,
+            hb_flux_key=None,
+            hb_snr_key=None,
+            hb_snr_min=None,
+            decrement_key=None,
+            hb_detected_key=None,
+            stratify_undetected_by_host=False,
+            host_missing_cell=False,
+        ),
+        ols=None,
+        ols_value_key="c_hat",
+        ols_covariate_keys=(),
+        ols_group_key="fit_group",
+        redshift_covariate_key=None,
+        bin_value_key="c_hat",
+        bin_cell_key="cell",
+        bin_group_key="fit_group",
+        n_fine=4,
+        merge_factor=2,
+        fit_selection_key=None,
+        kernels=kset,
+        pair=None,
+        pairs=None,
+        injection=None,
+        kernel_config=None,
+        null=null_cfg,
+        null_roles=("heldout",),
+        recovery=(),
+        linear=None,
+        balance=None,
+        balance_bin_keys=(),
+        ppc=None,
+        ppc_seeds=None,
+        pair_seed=None,
+        kernel_seed=None,
+        null_seed=12,
+        fit_seed=13,
+        linear_seed=None,
+        ols_seed=None,
+        balance_seed=None,
+    )
+    res = run(agn, controls, config=cfg)
+    out = res.binned_sources.frame
+    assert out["outside_support"].dtype == pd.BooleanDtype()
+    # Row 0 has no redshift-window neighbor -> missing distance -> <NA>
+    assert np.isnan(out.loc[0, "distance_k"])
+    assert pd.isna(out.loc[0, "outside_support"])
+    # Row 1 has match_mask=2 which has no support threshold -> <NA>
+    assert int(out.loc[1, "match_mask"]) == 2
+    assert pd.isna(out.loc[1, "outside_support"])
+    # Remaining mask-0 rows have finite distance and threshold -> concrete booleans
+    assert out.loc[2:, "outside_support"].notna().all()
+
+
+def test_run_photometry_convention_mismatch_rejected():
+    agn = SourceTable.from_records(
+        [{"source_id": "ext:a0", "z": 0.05, "log_l5100_ha": 43.0}]
+    )
+    controls = SourceTable.from_records(
+        [{"source_id": "ext:c0", "role": "reference", "z": 0.05}]
+    )
+    krow = kernels.NoiseKernel(
+        ((1.0, 0.0, 1.0, 4.0),), 100, 100, 100, 100, "native", None, {}
+    )
+    kset_other = kernels.KernelSet({("L1", 0): krow}, "other_convention", "hash")
+    base_kwargs = dict(
+        cosmology=COS,
+        photometry_convention="synthetic",
+        luminosity_calibration=None,
+        mass_calibration=None,
+        optical=OPTICAL,
+        match=MATCH,
+        bands=("w1", "w2"),
+        w2_wavelength_micron=4.6,
+        fit=FIT,
+        cells=None,
+        ols=None,
+        ols_value_key="c_hat",
+        ols_covariate_keys=(),
+        ols_group_key="fit_group",
+        redshift_covariate_key=None,
+        bin_value_key="c_hat",
+        bin_cell_key="cell",
+        bin_group_key="fit_group",
+        n_fine=4,
+        merge_factor=2,
+        fit_selection_key=None,
+        null=None,
+        null_roles=(),
+        recovery=(),
+        linear=None,
+        balance=None,
+        balance_bin_keys=(),
+        ppc=None,
+        ppc_seeds=None,
+        null_seed=None,
+        fit_seed=1,
+        linear_seed=None,
+        ols_seed=None,
+        balance_seed=None,
+    )
+    cfg_prebuilt = RunConfig(
+        **base_kwargs,
+        kernels=kset_other,
+        pair=None,
+        pairs=None,
+        injection=None,
+        kernel_config=None,
+        pair_seed=None,
+        kernel_seed=None,
+    )
+    with pytest.raises(ContractError, match="photometry_convention"):
+        run(agn, controls, config=cfg_prebuilt)
+
+    mix_cfg = kernels.MixtureConfig(
+        components=(1,),
+        nu_floor=2.0,
+        scale_floor=0.05,
+        center_quantiles=(0.25, 0.75),
+        init_scale=1.0,
+        init_nu_above_floor=4.0,
+        starts=1,
+        perturbation=0.1,
+        maxiter=50,
+        xatol=1e-4,
+        fatol=1e-4,
+        adaptive=False,
+    )
+    kcfg_other = kernels.KernelConfig(
+        layers=("L1",),
+        min_weighted_native=10,
+        min_unique_preferred=5,
+        min_unique_available=2,
+        seed_offset=100,
+        layer_stride=10,
+        photometry_convention="other_convention",
+        mixture=mix_cfg,
+    )
+    inj_cfg = validate.InjectionConfig(
+        amplitude_error_dex=0.1,
+        forced_mask=0,
+        w1_w2_color_dex=0.0,
+        w1_wavelength_micron=3.35,
+        w2_wavelength_micron=4.60,
+    )
+    pair_cfg = validate.PairConfig(
+        features=("log_outer_r",),
+        feature_scales=(0.2,),
+        dz=0.005,
+        z_slice=0.001,
+        candidates=5,
+        repeats=1,
+        per_target=1,
+    )
+    cfg_build = RunConfig(
+        **base_kwargs,
+        kernels=None,
+        pair=pair_cfg,
+        pairs=None,
+        injection=inj_cfg,
+        kernel_config=kcfg_other,
+        pair_seed=2,
+        kernel_seed=3,
+    )
+    with pytest.raises(ContractError, match="photometry_convention"):
+        run(agn, controls, config=cfg_build)
+
+
+def test_missing_column_errors_name_step():
+    tab = SourceTable.from_records([{"source_id": "ext:s0", "fit_group": "G1"}])
+    with pytest.raises(ContractError, match="OLS residualization"):
+        bins.residualize(
+            tab,
+            value_key="c_hat",
+            covariate_keys=("log_l5100_ha",),
+            group_key="fit_group",
+            config=bins.OLSConfig(
+                add_intercept=True,
+                n_boot=0,
+                interval=(0.025, 0.975),
+                orthogonality_tol=1e-10,
+                eligible_key=None,
+                residual_key="c_hat_k",
+            ),
+            rng=None,
+        )
+    no_group = SourceTable.from_records([{"source_id": "ext:s0"}])
+    krow = kernels.NoiseKernel(
+        ((1.0, 0.0, 1.0, 4.0),), 100, 100, 100, 100, "native", None, {}
+    )
+    kset = kernels.KernelSet({("L1", 0): krow}, "synthetic", "hash")
+    with pytest.raises(ContractError, match="population-model"):
+        model.fit_population(no_group, kset, config=FIT, rng=np.random.default_rng(1))

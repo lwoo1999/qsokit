@@ -77,7 +77,7 @@ and reports with the standard table and I/O utilities.
 | `lowlum` | `run(agn, controls, *, config)` | `RunResult` with host excess, kernel and validation reports, posteriors, OLS residuals, stratified bins, balance and PPC summaries. |
 | `calibration` | `broad_line_properties(agn, *, cosmology, luminosity_calibration, mass_calibration)` | Source table with line luminosity, Hα-based optical luminosity, and broad-line mass. Pass `gh05_ha` and `gh05_ha_virial` for the named Greene–Ho calibrations. The luminosity proxy assumes the broad component dominates the Hα line. |
 | `twins` | `host_features(sources, *, cosmology, config, nuclear_log_l5100_key)` | Source table with outer flux/colours, host concentration, D4000, mask flags, and estimated nuclear r flux. Pass explicit `None` for pure galaxies. |
-| `twins` | `predict_host(targets, reference, *, config, bands, return_neighbors)` | `HostPrediction` with aligned per-source values and, when requested, ordered neighbour IDs. Targets and reference are prepared by `host_features`. Use `bands=()` for distances only. |
+| `twins` | `predict_host(targets, reference, *, config, bands, return_neighbors)` | `HostPrediction` with aligned per-source values and, when requested, ordered neighbour IDs. Targets and reference are prepared by `host_features`. Use `bands=()` for distances only; when `bands` is nonempty, every reference row must have finite fluxes in the requested bands. |
 | `validate` | `pair_controls(targets, controls, *, config, rng)`, `mask_matched_pairs(pairs, targets, controls, reference, *, match_config)` | Optical pairing keyed by IDs and optional filtering to controls with finite WISE scores under each target's exact mask. |
 | `validate` | `assess_host_null(controls, reference, *, cosmology, config, rng)` | Null, support and pressure report on prepared optical features. |
 | `validate` | `inject_nuclei(controls, reference, *, log_l5100, c_true, recovery_log_l5100, cosmology, optical_config, match_config, config, rng)` | Injected truth and recovered residuals, uncertainties and masks. |
@@ -135,11 +135,14 @@ audit. The draw tables can be large.
 Pass the kernel set to `fit_population` and `posterior`. The fit retains
 per-source log likelihoods for both the fitted population and zero
 thermal amplitude. For fixed fitted parameters, `posterior` also accepts
-a mapping from fit-group names to `GroupFit` records. The
-`missing_input` flag identifies rows with unusable flux, uncertainty or
-luminosity conversion. A finite input in a layer/mask with no kernel raises
-an error. The `zero_amplitude` posterior status represents a model at
-exactly zero amplitude, where log-ratio moments are undefined.
+a mapping from fit-group names to `GroupFit` records. Per-source `fit_status`
+values are `ok` (finite posterior moments computed), `missing_input`
+(unusable flux, uncertainty, or luminosity conversion), `zero_amplitude`
+(model at the explicit `A=0` boundary, where log-ratio moments are undefined),
+and `no_support` (finite inputs whose prior bin mass times kernel density
+underflows to zero on the model grid, leaving posterior moments `NaN`).
+The `missing_input` flag matches `fit_status == "missing_input"`. A finite
+input in a layer/mask with no kernel raises an error.
 
 Supply an independent `heldout` pool to `check_recovery` with the same
 photometry and analysis conventions, one kernel layer at a time. Its
@@ -226,13 +229,21 @@ print(result.balance.by_bin_key["bin_coarse"]["top_minus_bottom"])
 The example passes validated, prebuilt kernels via `config.kernels`.
 To build kernels within `run`, supply injection and kernel settings and
 either a pairing configuration or a prepared `pairs` table. For exact-mask
-filtering, pass the pairs returned by `mask_matched_pairs`. Check that the
-kernel and input photometry conventions agree. Optional null and recovery
-checks return reports. `run` fits and bins the selected inputs regardless
-of report pass flags, so apply layer-level gates before publishing outputs.
-Use preselected AGN rows or `fit_selection_key` to restrict the fit to
-approved inputs. Within that selection, `eligible_bin` is set from the
-per-source fit status.
+filtering, pass the pairs returned by `mask_matched_pairs`. `run` verifies
+that `RunConfig.photometry_convention` matches `KernelSet.photometry_convention`
+(for prebuilt kernels) or `KernelConfig.photometry_convention` (when building
+kernels internally) and raises `ContractError` on a mismatch. When building
+kernels internally, optical luminosity draws use all finite `log_l5100_ha`
+values in each `kernel_layer` before `fit_selection_key` is applied; to build
+kernels from only an approved subset, slice the AGN table before calling `run`
+or call `fit_noise_kernels` directly with explicit luminosity arrays. Optional
+null and recovery checks return reports; when `null` is enabled, rows with
+non-finite neighbour distance or missing mask support threshold retain `<NA>`
+in the nullable boolean `outside_support` column. `run` fits and bins the
+selected inputs regardless of report pass flags, so apply layer-level gates
+before publishing outputs. Use preselected AGN rows or `fit_selection_key` to
+restrict the fit to approved inputs. Within that selection, `eligible_bin` is
+set from `fit_status == "ok"`.
 
 To run the binning stages directly, the following example supplies eight
 synthetic posterior means. Add `examples/lowlum_desi` to the Python import
