@@ -1,8 +1,7 @@
 # Low-luminosity AGN W2 excess ratio
 
-**Interface draft.** The signatures below define the intended workflow. The
-calibration and optical twin estimator are available. Later stages below
-remain draft interfaces.
+The calibration, host estimator, noise kernels, population model and
+held-out checks are available. The table marks the remaining planned stages.
 
 The quantity used for ranking is
 `c = log10[ν Lν(W2 excess) / L5100(Hα)]`, with W2 evaluated in the observed
@@ -50,11 +49,12 @@ implementation stage.
 |---|---|
 | `OpticalConfig` | `wavelengths_angstrom` (g/r/z), `fnu_power`, `nuclear_scale`, `fiber_fraction`, `outer_fraction`, `max_r_fraction`, `max_4000_fraction`, `nuclear_dn4000`, `dn4000_range`. These specify the point-source spectrum and masking thresholds. Compute `fiber_fraction` and `outer_fraction` from the PSF, seeing and aperture and pass the fractions of point-source light falling inside and outside the aperture, respectively. |
 | `MatchConfig` | `features`, `k`, `dz`, `z_slice`, `chunk_size`, `mad_scale`. Reference dispersion is computed before removing masked dimensions; distances use finite active coordinates and a hard redshift window. |
-| `PairConfig` | `features`, `dz`, `candidates`, `draws`, `repeats`. Sampling is without replacement within each repeat. |
+| `PairConfig` | `features`, `feature_scales`, `dz`, `z_slice`, `candidates`, `per_target`, `repeats`. Sampling is without replacement within each repeat. |
 | `NullConfig` | Matching settings, support quantile, fractional-residual and rank-correlation limits, pressure subset thresholds, false-positive thresholds, and bootstrap count. |
 | `InjectionConfig`, `KernelConfig` | Optical-scatter model, injected luminosities and amplitudes, candidate mixture sizes, exact-mask sample minima and fallback policy, mixture optimizer settings, and seed schedule. |
-| `FitConfig` | Kernel-layer and fit-group definitions, W2 wavelength, Gaussian prior family, quadrature grid and low tail, optimizer and bounds, starts, bootstrap count and workers. The first version uses an intercept-only population mean. |
-| `LinearConfig` | Grouping, trimming fraction, inverse-variance weight cap, optional additive zero-point convention and bootstrap count. |
+| `FitConfig` | `ModelGrid`, optimizer bounds and tolerances, initial guesses, coarse start grid, bootstrap count and workers. The first version uses an intercept-only population mean. |
+| `ProfileConfig`, `RecoveryConfig` | Profile search, A=0 starts, input layer, injection grid, random streams and validation gates. |
+| `LinearConfig` | Trimming fraction, inverse-variance weight cap, optional additive zero-point convention and bootstrap count. |
 | `CellConfig`, `OLSConfig`, `BalanceConfig` | Fit-group key, host/decrement columns, Hβ detection threshold, host/decrement cell counts, regression design and bootstrap settings, balance limits. |
 | `PPCConfig` | Truth conventions, optional equivalent-width scatter, bin settings and metrics. The caller supplies seeds. |
 | `RunConfig` | All component configurations, cosmology, calibrations, Galactic-extinction convention label, sample/role definitions and independent random streams. |
@@ -69,26 +69,26 @@ controls after the same optical nuclear injection and masking used in
 recovery. Withhold per-source results in layers where the configured gates
 fail. Numerical convergence alone does not establish that a gate has passed.
 
-## Planned public API
+## Public API and planned pipeline stages
 
 All routines operate in memory. A caller can serialize the returned tables
 and reports with the standard table and I/O utilities.
 
 | Module | Signature | Result |
 |---|---|---|
-| `lowlum` | `run(agn, controls, *, config)` | Pipeline result with host excess, kernel and validation reports, eligible posteriors, balance and bin-quality summaries. |
+| `lowlum` (planned) | `run(agn, controls, *, config)` | Pipeline result with host excess, kernel and validation reports, eligible posteriors, balance and bin-quality summaries. |
 | `calibration` | `broad_line_properties(agn, *, cosmology, luminosity_calibration, mass_calibration)` | Source table with line luminosity, Hα-based optical luminosity, and broad-line mass. Pass `gh05_ha` and `gh05_ha_virial` for the named Greene–Ho calibrations. The luminosity proxy assumes the broad component dominates the Hα line. |
 | `twins` | `host_features(sources, *, cosmology, config, nuclear_log_l5100_key)` | Source table with outer flux/colours, host concentration, D4000, mask flags, and estimated nuclear r flux. Pass explicit `None` for pure galaxies. |
 | `twins` | `predict_host(targets, reference, *, config, bands, return_neighbors)` | `HostPrediction` with aligned per-source values and, when requested, ordered neighbour IDs. Targets and reference are prepared by `host_features`. Use `bands=()` for distances only. |
-| `validate` | `pair_controls(targets, controls, *, config, rng)`, `assess_host_null(controls, reference, *, config, rng)` | Optical pairing keyed by IDs, or a null/support/pressure report. |
-| `validate` | `inject_nuclei(controls, reference, *, signal_by_source, optical_config, match_config, injection_config, rng)` | Injected truth and recovered residuals, uncertainties and masks. |
-| `kernels` | `fit_noise_kernels(controls, reference, pairs, luminosity_by_layer, *, optical_config, match_config, kernel_config, rng)` | Serializable mixture parameters and availability keyed by kernel layer and mask. |
+| `validate` | `pair_controls(targets, controls, *, config, rng)`, `assess_host_null(controls, reference, *, cosmology, config, rng)` | Optical pairing keyed by IDs, or a null/support/pressure report. |
+| `validate` | `inject_nuclei(controls, reference, *, log_l5100, c_true, recovery_log_l5100, cosmology, optical_config, match_config, config, rng)` | Injected truth and recovered residuals, uncertainties and masks. |
+| `kernels` | `fit_noise_kernels(controls, reference, pairs, luminosity_by_layer, *, cosmology, optical_config, match_config, injection_config, kernel_config, seed, return_draws)` | Serializable mixture parameters and availability keyed by kernel layer and mask. |
 | `model` | `fit_population(inputs, kernels, *, config, rng)`, `posterior(inputs, kernels, fit, *, grid)` | Fit and uncertainty by group, then aligned `c_hat`, `c_sd`, `lambda_info` and per-source status. |
 | `model` | `linear_summary(inputs, *, config, rng)` | Signed luminosity ratios, optional zero-point subtraction and bootstrap intervals. |
-| `validate` | `check_recovery(heldout, reference, kernels, *, configs, seeds)` | Zero-amplitude and injection outcomes on physically independent controls. |
-| `bins` | `make_cells(sources, *, config)`, `residualize(sources, *, value_key, covariate_keys, group_key, config, rng)` | Host/decrement cells and regression residuals by source ID, with coefficients by fit group. |
-| `bins` | `assign_bins(sources, *, value_key, cell_key, group_key, n_fine, merge_factor, eligible_key)` | Fine bins within group and cell, adjacent coarse bins, and unions of like-numbered bins across groups. |
-| `validate` | `assess_balance(sources, *, bin_keys, config, rng)`, `posterior_predictive(inputs, kernels, fit, cells, *, fit_config, ppc_config, seeds)` | Bin balance and posterior-predictive rank, classification and calibration metrics. |
+| `validate` | `check_recovery(heldout, reference, kernels, *, luminosities, cosmology, optical_config, match_config, injection_config, config, seeds)` | Zero-amplitude and injection outcomes on physically independent controls. |
+| `bins` (planned) | `make_cells(sources, *, config)`, `residualize(sources, *, value_key, covariate_keys, group_key, config, rng)` | Host/decrement cells and regression residuals by source ID, with coefficients by fit group. |
+| `bins` (planned) | `assign_bins(sources, *, value_key, cell_key, group_key, n_fine, merge_factor, eligible_key)` | Fine bins within group and cell, adjacent coarse bins, and unions of like-numbered bins across groups. |
+| `validate` (planned) | `assess_balance(sources, *, bin_keys, config, rng)`, `posterior_predictive(inputs, kernels, fit, cells, *, fit_config, ppc_config, seeds)` | Bin balance and posterior-predictive rank, classification and calibration metrics. |
 
 Twin matching scales each neighbour's flux by the target-to-neighbour outer
 r flux ratio. The median scaled flux estimates the host, and the scaled
@@ -107,6 +107,46 @@ and `fit_group` identifiers allow a group to use several sublayer kernels
 with one population prior. Valid sources require their own layer/mask
 kernel. Build these kernels in the declared photometry convention, and keep
 the held-out validation role separate by physical identity.
+
+### Pairing, building kernels and fitting
+
+Use prepared optical features for `pair_controls`. Its result records
+`(target_source_id, replicate, draw)`, `control_source_id` and
+`kernel_layer`. Select the pair rows belonging to the `kernel` pool before
+fitting. With `mask_matched_pairs`, you can also require finite W1 and W2
+scores under each target's exact mask. Keep the physical-source order in
+all pools to reproduce random assignments and tied neighbour matches.
+
+Pass the original corrected photometry to `inject_nuclei` and
+`fit_noise_kernels`. The reference pool uses prepared host features.
+Injection accepts scalars or vectors in control row order. A negative
+infinite `c_true` represents exactly zero thermal amplitude, while a finite
+`log_l5100` still injects an optical nucleus. Pass
+`recovery_log_l5100=None` to use the injected optical luminosity as the
+center of the configured recovery error.
+
+Access the fitted distributions as `kernel_fit.kernels`. Save and load
+them with `KernelSet.to_dict()` and `KernelSet.from_dict()`. An unavailable
+mask is recorded with an empty parameter tuple and sample counts. Supply
+explicit photometry provenance in `KernelConfig`; apply kernels only to
+inputs with the same photometric convention. With `return_draws=True`,
+the build also returns physical-source draws and their multiplicities for
+audit. The draw tables can be large.
+
+Pass the kernel set to `fit_population` and `posterior`. The fit retains
+per-source log likelihoods for both the fitted population and zero
+thermal amplitude. For fixed fitted parameters, `posterior` also accepts
+a mapping from fit-group names to `GroupFit` records. The
+`missing_input` flag identifies rows with unusable flux, uncertainty or
+luminosity conversion. A finite input in a layer/mask with no kernel raises
+an error. The `zero_amplitude` posterior status represents a model at
+exactly zero amplitude, where log-ratio moments are undefined.
+
+Supply an independent `heldout` pool to `check_recovery` with the same
+photometry and analysis conventions, one kernel layer at a time. Its
+configuration controls the amplitude-zero comparison, profile search,
+truth grid and gate thresholds. Pass those thresholds explicitly before
+evaluating the held-out sample.
 
 ## Minimal offline workflow
 

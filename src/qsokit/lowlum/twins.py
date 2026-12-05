@@ -131,31 +131,43 @@ def host_features(
     outside the aperture for the caller's seeing and PSF. Pure controls pass
     `nuclear_log_l5100_key=None`. Output D4000 is the inferred host value.
     """
+    z = _redshift(sources)
+    amplitude = None
+    if nuclear_log_l5100_key is not None:
+        _require(sources, [nuclear_log_l5100_key])
+        log_l5100 = sources.column(nuclear_log_l5100_key).astype(float, copy=False)
+        amplitude = _nuclear_amplitudes(z, log_l5100, cosmology, config)
+    return _host_features(sources, z, config, amplitude)
+
+
+def _continuum_4000(fiber, z, config):
+    g, r, _ = config.wavelengths_angstrom
+    a = (np.log(4000 * (1 + z)) - np.log(g)) / np.log(r / g)
+    return 10 ** ((1 - a) * _positive_log(fiber[:, 0]) + a * _positive_log(fiber[:, 1]))
+
+
+def _nuclear_4000(amplitude, z, config):
+    g = config.wavelengths_angstrom[0]
+    return amplitude[:, 0] * (4000.0 * (1.0 + z) / g) ** -config.fnu_power
+
+
+def _host_features(sources, z, config, amplitude):
     total_keys = [f"flux_{b}" for b in OPTICAL_BANDS]
     fiber_keys = [f"fiber_flux_{b}" for b in OPTICAL_BANDS]
-    required = ["z", *total_keys, *fiber_keys]
-    if nuclear_log_l5100_key is not None:
-        required.append(nuclear_log_l5100_key)
-    _require(sources, required)
-    z = _redshift(sources)
+    _require(sources, [*total_keys, *fiber_keys])
     total = sources.frame[total_keys].to_numpy(dtype=float)
     fiber = sources.frame[fiber_keys].to_numpy(dtype=float)
     outer = total - fiber
     amp_r = np.zeros(len(sources))
     fraction_4000 = np.zeros(len(sources))
-    if nuclear_log_l5100_key is not None:
-        log_l5100 = sources.column(nuclear_log_l5100_key).astype(float, copy=False)
-        amplitude = _nuclear_amplitudes(z, log_l5100, cosmology, config)
+    if amplitude is not None:
         if config.outer_fraction:
             outer -= config.outer_fraction * amplitude
         amp_r = amplitude[:, 1]
-        g, r, _ = config.wavelengths_angstrom
-        a = (np.log(4000 * (1 + z)) - np.log(g)) / np.log(r / g)
-        continuum = 10 ** (
-            (1 - a) * _positive_log(fiber[:, 0]) + a * _positive_log(fiber[:, 1])
+        fraction_4000 = _divide(
+            config.fiber_fraction * _nuclear_4000(amplitude, z, config),
+            _continuum_4000(fiber, z, config),
         )
-        nuclear_4000 = amplitude[:, 0] * (4000.0 * (1.0 + z) / g) ** -config.fnu_power
-        fraction_4000 = _divide(config.fiber_fraction * nuclear_4000, continuum)
         fraction_4000 = np.where(np.all(amplitude == 0.0, axis=1), 0.0, fraction_4000)
 
     log_g, log_r, log_z = _positive_log(outer).T
@@ -207,9 +219,10 @@ def host_features(
     )
 
 
-def _nearest(ref_values, ref_z, query_values, query_z, config):
+def _nearest(ref_values, ref_z, query_values, query_z, config, *, minimum=None):
     """Query exact redshift-window neighbours, expanding the candidate list."""
     k = config.k
+    minimum = k if minimum is None else minimum
     dz = config.dz + np.finfo(float).eps
     indices = np.full((len(query_z), k), -1, dtype=np.int64)
     distances = np.full((len(query_z), k), np.nan)
@@ -220,7 +233,7 @@ def _nearest(ref_values, ref_z, query_values, query_z, config):
         z_lo, z_hi = query_z[rows].min() - dz, query_z[rows].max() + dz
         candidates = np.flatnonzero((ref_z >= z_lo) & (ref_z <= z_hi))
         size = len(candidates)
-        if size < k:
+        if size < minimum:
             continue
         tree = cKDTree(ref_values[candidates])
         limit = min(size, 2 * k)
@@ -228,14 +241,15 @@ def _nearest(ref_values, ref_z, query_values, query_z, config):
             d, local = tree.query(query_values[rows], k=list(range(1, limit + 1)))
             selected = candidates[local]
             eligible = np.abs(ref_z[selected] - query_z[rows, None]) <= dz
-            enough = eligible.sum(axis=1) >= k
-            for i in np.flatnonzero(enough):
+            n_eligible = eligible.sum(axis=1)
+            complete = (n_eligible >= k) | (limit == size)
+            for i in np.flatnonzero(complete & (n_eligible >= minimum)):
                 take = np.flatnonzero(eligible[i])[:k]
-                indices[rows[i]] = selected[i, take]
-                distances[rows[i]] = d[i, take]
+                indices[rows[i], : len(take)] = selected[i, take]
+                distances[rows[i], : len(take)] = d[i, take]
             if limit == size:
                 break
-            rows = rows[~enough]
+            rows = rows[~complete]
             limit = min(size, 2 * limit)
     return indices, distances
 
