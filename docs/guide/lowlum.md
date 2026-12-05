@@ -1,7 +1,8 @@
 # Low-luminosity AGN W2 excess ratio
 
-The calibration, host estimator, noise kernels, population model and
-held-out checks are available. The table marks the remaining planned stages.
+The calibration, host estimator, noise kernels, population model,
+held-out checks, stratified binning, balance/PPC diagnostics, and
+in-memory `run` orchestrator are available.
 
 The quantity used for ranking is
 `c = log10[ν Lν(W2 excess) / L5100(Hα)]`, with W2 evaluated in the observed
@@ -55,9 +56,9 @@ implementation stage.
 | `FitConfig` | `ModelGrid`, optimizer bounds and tolerances, initial guesses, coarse start grid, bootstrap count and workers. The first version uses an intercept-only population mean. |
 | `ProfileConfig`, `RecoveryConfig` | Profile search, A=0 starts, input layer, injection grid, random streams and validation gates. |
 | `LinearConfig` | Trimming fraction, inverse-variance weight cap, optional additive zero-point convention and bootstrap count. |
-| `CellConfig`, `OLSConfig`, `BalanceConfig` | Fit-group key, host/decrement columns, Hβ detection threshold, host/decrement cell counts, regression design and bootstrap settings, balance limits. |
-| `PPCConfig` | Truth conventions, optional equivalent-width scatter, bin settings and metrics. The caller supplies seeds. |
-| `RunConfig` | All component configurations, cosmology, calibrations, Galactic-extinction convention label, sample/role definitions and independent random streams. |
+| `CellConfig`, `OLSConfig`, `BalanceConfig` | Fit-group key, host/decrement columns, Hβ detection threshold, host/decrement cell counts, optional host stratification of undetected rows and missing-host cells, regression design and pairs-bootstrap settings, balance metrics and bin-shift pairs. |
+| `PPCConfig` | Truth conventions (`none`, `additive`, `variance_conserving` with explicit EW scatter), cell key, fine/coarse bin settings, optional OLS covariate projection, and summary quantiles. The caller supplies per-group/mode seeds. |
+| `RunConfig` | All component configurations, cosmology, calibrations, Galactic-extinction convention label, optional prebuilt kernels or kernel-build configs, and independent random seeds. |
 
 Reference settings for a worked example may use 30 twins, a redshift
 window of ±0.005, a pure-control median fractional residual of at most
@@ -76,7 +77,7 @@ and reports with the standard table and I/O utilities.
 
 | Module | Signature | Result |
 |---|---|---|
-| `lowlum` (planned) | `run(agn, controls, *, config)` | Pipeline result with host excess, kernel and validation reports, eligible posteriors, balance and bin-quality summaries. |
+| `lowlum` | `run(agn, controls, *, config)` | `RunResult` with host excess, kernel and validation reports, posteriors, OLS residuals, stratified bins, balance and PPC summaries. |
 | `calibration` | `broad_line_properties(agn, *, cosmology, luminosity_calibration, mass_calibration)` | Source table with line luminosity, Hα-based optical luminosity, and broad-line mass. Pass `gh05_ha` and `gh05_ha_virial` for the named Greene–Ho calibrations. The luminosity proxy assumes the broad component dominates the Hα line. |
 | `twins` | `host_features(sources, *, cosmology, config, nuclear_log_l5100_key)` | Source table with outer flux/colours, host concentration, D4000, mask flags, and estimated nuclear r flux. Pass explicit `None` for pure galaxies. |
 | `twins` | `predict_host(targets, reference, *, config, bands, return_neighbors)` | `HostPrediction` with aligned per-source values and, when requested, ordered neighbour IDs. Targets and reference are prepared by `host_features`. Use `bands=()` for distances only. |
@@ -86,9 +87,9 @@ and reports with the standard table and I/O utilities.
 | `model` | `fit_population(inputs, kernels, *, config, rng)`, `posterior(inputs, kernels, fit, *, grid)` | Fit and uncertainty by group, then aligned `c_hat`, `c_sd`, `lambda_info` and per-source status. |
 | `model` | `linear_summary(inputs, *, config, rng)` | Signed luminosity ratios, optional zero-point subtraction and bootstrap intervals. |
 | `validate` | `check_recovery(heldout, reference, kernels, *, luminosities, cosmology, optical_config, match_config, injection_config, config, seeds)` | Zero-amplitude and injection outcomes on physically independent controls. |
-| `bins` (planned) | `make_cells(sources, *, config)`, `residualize(sources, *, value_key, covariate_keys, group_key, config, rng)` | Host/decrement cells and regression residuals by source ID, with coefficients by fit group. |
-| `bins` (planned) | `assign_bins(sources, *, value_key, cell_key, group_key, n_fine, merge_factor, eligible_key)` | Fine bins within group and cell, adjacent coarse bins, and unions of like-numbered bins across groups. |
-| `validate` (planned) | `assess_balance(sources, *, bin_keys, config, rng)`, `posterior_predictive(inputs, kernels, fit, cells, *, fit_config, ppc_config, seeds)` | Bin balance and posterior-predictive rank, classification and calibration metrics. |
+| `bins` | `make_cells(sources, *, config)`, `add_redshift_covariate(sources, *, z_key, out_key)`, `residualize(sources, *, value_key, covariate_keys, group_key, config, rng)` | Host or host-by-decrement cells (with optional host stratification of undetected sources and missing-host cells), explicit `log10(1 + z)` covariate, and per-group OLS residuals with pairs-bootstrap intervals and orthogonality diagnostics. |
+| `bins` | `assign_bins(sources, *, value_key, cell_key, group_key, n_fine, merge_factor, eligible_key)` | Fine 1-based equal-n bins within each group and cell via `qsokit.binning.bin_equal_n`, adjacent merged coarse bins, and per-group nullable bin columns. |
+| `validate` | `assess_balance(sources, *, bin_keys, config, rng)`, `compare_bin_assignments(table_a, table_b, *, key_a, key_b)`, `posterior_predictive(inputs, kernels, fit, cells, *, fit_config, ppc_config, seeds)` | Per-bin covariate medians/rates with top-minus-bottom bootstrap intervals, ID-aligned bin-shift matrices, and real-noise PPC rank, classification, calibration, and span-retention summaries. |
 
 Twin matching scales each neighbour's flux by the target-to-neighbour outer
 r flux ratio. The median scaled flux estimates the host, and the scaled
@@ -147,6 +148,34 @@ photometry and analysis conventions, one kernel layer at a time. Its
 configuration controls the amplitude-zero comparison, profile search,
 truth grid and gate thresholds. Pass those thresholds explicitly before
 evaluating the held-out sample.
+
+### Stratified cells, OLS residuals, binning and `run`
+
+Use `bins.make_cells` to assign equal-n host strata (or host-by-decrement
+cells when `n_decrement` is set) within each fit group. Set
+`stratify_undetected_by_host=True` to subdivide Hβ-undetected rows by host
+luminosity rather than placing them in a single cell, and set
+`host_missing_cell=True` to isolate rows with missing host luminosity into a
+dedicated per-group cell without dropping them.
+
+Use `bins.residualize` to fit per-group unweighted OLS via
+`np.linalg.lstsq(..., rcond=None)`. Non-finite inputs or rank-deficient
+designs on eligible rows raise `ContractError`. Construct transformed
+covariates explicitly before fitting (for example with
+`bins.add_redshift_covariate`).
+
+Use `bins.assign_bins` to assign 1-based equal-n fine bins within each cell
+using `qsokit.binning.bin_equal_n`, merge adjacent fine bins into coarse
+bins (`(fine - 1) // merge_factor + 1`), and retain nullable `<NA>` on
+ineligible rows. When `group_key` is provided, `bin_fine` and `bin_coarse`
+carry the cross-group union of like-numbered bins, while `bin_fine_<group>`
+and `bin_coarse_<group>` isolate each individual group.
+
+Use `validate.assess_balance` and `validate.posterior_predictive` to audit
+covariate balance, bin-shift confusion matrices, and real-noise bin recovery
+(including optional OLS residual projection of both simulated truth and
+posterior). For end-to-end in-memory execution, pass an AGN table, a
+role-labelled control table, and a complete `RunConfig` to `lowlum.run`.
 
 ## Quickstart
 
