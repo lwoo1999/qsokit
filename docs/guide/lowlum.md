@@ -34,9 +34,9 @@ survey-specific photometry conversions belong in the caller or an example.
 The caller declares the Galactic-extinction convention for the entire input.
 The package expects the corrected totals, aperture fluxes, and inverse
 variances in that convention. Its numerical routines do not read transmission
-columns or apply Galactic extinction. The single-correction DESI example is
-planned. The example convention's kernels and bin quality have not been
-independently validated.
+columns or apply Galactic extinction. The linked DESI example specifies
+the single-correction convention. Its kernels and bin quality have not
+been independently validated. [DESI example](../../examples/lowlum_desi/README.md)
 
 ## Configuration
 
@@ -148,16 +148,43 @@ configuration controls the amplitude-zero comparison, profile search,
 truth grid and gate thresholds. Pass those thresholds explicitly before
 evaluating the held-out sample.
 
-## Minimal offline workflow
+## Quickstart
 
-From the repository root with qsokit installed, run the synthetic example:
+With qsokit installed, run the complete synthetic stage 1–2 example from
+the repository root.
 
 ```bash
-python examples/lowlum_twins.py
+python examples/lowlum_desi/quickstart.py
 ```
 
-The [example](../../examples/lowlum_twins.py) constructs a broad-line AGN
-and a small control pool, derives the Hα optical luminosity proxy, prepares
-both sets of optical features and predicts W1/W2 using two twins. It returns
-the predicted host, signed excess, and total W2 uncertainty and can include
-the ordered twin IDs. It needs no catalog, files, or network access.
+The [script](../../examples/lowlum_desi/quickstart.py) creates local DESI-like
+FITS tables and traces one optical-luminosity layer through these calls:
+
+1. `broad_line_properties` derives the Hα-based optical luminosity. Use
+   `host_features` on each table. Pass the optical luminosity key for
+   AGN and `None` for pure galaxies.
+2. `predict_host` uses only `reference` galaxies for host twins.
+   `pair_controls` and `mask_matched_pairs` create eligible physical
+   control pairs for `fit_noise_kernels`. Pass the original corrected
+   photometry for the `kernel` pool and an optical luminosity distribution
+   per layer. Construct the kernels from your own data and retain their
+   layer and mask metadata.
+3. Run `assess_host_null` and `check_recovery` on independent
+   `heldout` galaxies. Check the ordinary and pressure null, zero thermal
+   amplitude, and recovery over the registered injection grid. A layer
+   that fails its applicable gates is withheld from per-source reporting.
+4. For a passing layer, pass the signed `excess_w2` as `delta_w2`,
+   together with `sigma_tot_w2`, `conv_w2`, the optical luminosity,
+   `kernel_layer`, `fit_group`, and `match_mask` to `fit_population`.
+   Use `posterior` for `c_hat`, `c_sd`, and `lambda_info`. W2 excess
+   ratio `c` is a ranking proxy within the analyzed sample.
+
+The example uses small synthetic samples and toy gates. The input adapter
+and reference configuration cover the local DESI DR1 files. [DESI input adapter](../../examples/lowlum_desi/README.md)
+A shorter [optical twins example](../../examples/lowlum_twins.py) runs
+stage 1 on in-memory data.
+
+### End-to-end pipeline and bins
+
+The `run` and `bins` quickstart examples will be added with the
+integrated pipeline and binning API.
