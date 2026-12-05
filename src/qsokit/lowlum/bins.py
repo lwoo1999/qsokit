@@ -223,17 +223,16 @@ def make_cells(sources: SourceTable, *, config: CellConfig) -> SourceTable:
             else:
                 cell[undet_idx] = f"{group}_undet"
 
-    columns: dict[str, object] = {
-        "host_stratum": host_stratum,
-        "cell": cell,
-    }
+    df = sources.frame.copy()
+    df["host_stratum"] = host_stratum
+    df["cell"] = cell
     if config.n_decrement is not None:
-        columns["balmer_dec"] = balmer_dec
-        columns["hb_detected"] = hb_detected
-        columns["ext_stratum"] = ext_stratum
+        df["balmer_dec"] = balmer_dec
+        df["hb_detected"] = hb_detected
+        df["ext_stratum"] = ext_stratum
     if config.host_missing_cell:
-        columns["host_missing"] = host_missing
-    return sources.assign(**columns)
+        df["host_missing"] = host_missing
+    return SourceTable(df, copy=False)
 
 
 def add_redshift_covariate(
@@ -552,8 +551,9 @@ def assign_bins(
             extra_cols[f"bin_fine_{g_label}"] = g_fine
             extra_cols[f"bin_coarse_{g_label}"] = g_coarse
 
-    return sources.assign(
-        bin_fine=bin_fine,
-        bin_coarse=bin_coarse,
-        **extra_cols,
-    )
+    df = sources.frame.copy()
+    df["bin_fine"] = bin_fine
+    df["bin_coarse"] = bin_coarse
+    for col_name, series in extra_cols.items():
+        df[col_name] = series
+    return SourceTable(df, copy=False)

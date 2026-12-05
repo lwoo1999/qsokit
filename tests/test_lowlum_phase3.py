@@ -147,6 +147,8 @@ def test_make_cells_host_only_decrement_and_undet_host_modes():
         "G1_undet",
         "G2_undet",
     }
+    assert out_e.frame["host_stratum"].dtype == pd.Int64Dtype()
+    assert out_e.frame["ext_stratum"].dtype == pd.Int64Dtype()
     assert out_e.frame.loc[~elig, "ext_stratum"].isna().all()
 
     # 3. Precomputed decrement with undetected host stratification + missing-host cell
@@ -261,7 +263,16 @@ def test_assign_bins_ties_small_cells_and_contracts():
     assert int(out.frame.loc[6, "bin_fine"]) == 1
     assert out.frame.loc[7:8, "bin_fine"].tolist() == [1, 4]
     assert out.frame.loc[7:8, "bin_coarse"].tolist() == [1, 2]
-    # Ineligible row is <NA>; group columns isolate each group
+    # Ineligible row is <NA>; group columns isolate groups; preserve nullable Int64
+    for col in (
+        "bin_fine",
+        "bin_coarse",
+        "bin_fine_A",
+        "bin_coarse_A",
+        "bin_fine_B",
+        "bin_coarse_B",
+    ):
+        assert out.frame[col].dtype == pd.Int64Dtype()
     assert pd.isna(out.frame.loc[9, "bin_fine"])
     assert out.frame.loc[7:8, "bin_fine_A"].isna().all()
     assert out.frame.loc[:6, "bin_fine_B"].isna().all()
