@@ -27,7 +27,7 @@ def test_catalog_cli_corrects_aperture_once_and_builds_disjoint_roles(
     allowlist = tmp_path / "vetted.csv"
     pd.DataFrame({"TARGETID": pure[pure != 2006]}).to_csv(allowlist, index=False)
     output = tmp_path / "prepared"
-    subprocess.run(
+    result = subprocess.run(
         [
             sys.executable,
             str(EXAMPLE / "prepare.py"),
@@ -46,8 +46,9 @@ def test_catalog_cli_corrects_aperture_once_and_builds_disjoint_roles(
         ],
         capture_output=True,
         text=True,
-        check=True,
+        check=False,
     )
+    assert result.returncode == 0, result.stderr
     agn = pd.read_parquet(output / "agn.parquet").set_index("source_id")
     controls = pd.read_parquet(output / "controls.parquet").set_index("source_id")
     assert len(agn) == 12
