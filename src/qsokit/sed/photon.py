@@ -13,7 +13,13 @@ from pathlib import Path
 import numpy as np
 from scipy.integrate import trapezoid
 
-from qsokit.constants import AB_FNU_JY, C_CM_S, CM_PER_MPC, WISE_FLAT_FNU_JY
+from qsokit.constants import (
+    AB_FNU_JY,
+    AB_NMGY_CGS,
+    C_CM_S,
+    CM_PER_MPC,
+    WISE_FLAT_FNU_JY,
+)
 from qsokit.errors import ContractError
 from qsokit.sed.linear import ALLOWED_NONIR_BANDS
 
@@ -196,3 +202,34 @@ def fnu_jy_from_lambda_l_lambda(s_erg_s, z: float, lambda_obs_um, *, cosmo):
     lam_cm = lam_um * 1e-4
     fnu_cgs = s * lam_cm / (4.0 * np.pi * dl_cm**2 * C_CM_S)
     return fnu_cgs / 1e-23
+
+
+def line_band_fnu_nmgy(flux, rest_wavelength_angstrom, z, kernel: PhotonKernel):
+    """AB-equivalent flat Fν (nanomaggy) of an emission line in a photon band.
+
+    Photon-counting convention, matching the packaged total responses:
+    ``<Fν> = F_line λ_obs R(λ_obs) / (c ∫ R dλ/λ)`` with the line treated as
+    monochromatic at ``λ_obs = λ_rest (1 + z)``. ``flux`` is the observed
+    integrated line flux in erg s⁻¹ cm⁻² (already extinction-corrected by the
+    caller, in the same convention as the band photometry); the result is the
+    flat-Fν AB nanomaggy value that would produce the same line counts.
+    Outside the tabulated response the result is exactly zero. ``flux`` and
+    ``z`` broadcast against each other.
+    """
+    f = np.asarray(flux, dtype=float)
+    lam_rest = float(rest_wavelength_angstrom)
+    zz = np.asarray(z, dtype=float)
+    if not np.isfinite(lam_rest) or lam_rest <= 0:
+        raise ContractError("rest wavelength must be finite and > 0")
+    if not (np.isfinite(f) & (f >= 0)).all():
+        raise ContractError("line flux must be finite and >= 0")
+    if not (np.isfinite(zz) & (zz > 0)).all():
+        raise ContractError("z must be finite and > 0")
+    f, zz = np.broadcast_arrays(f, zz)
+    lam = kernel.wavelength_um
+    resp = kernel.response
+    denom = _trapz(resp / lam, lam)
+    lam_obs_um = lam_rest * (1.0 + zz) / 1e4
+    sampled = np.interp(lam_obs_um, lam, resp, left=0.0, right=0.0)
+    fnu_cgs = f * (lam_obs_um * 1e-4) * sampled / (C_CM_S * denom)
+    return fnu_cgs / AB_NMGY_CGS

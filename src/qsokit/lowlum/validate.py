@@ -1,5 +1,6 @@
 """Optical pairing, nuclear injection, and independent W2 validation."""
 
+from collections.abc import Mapping
 from dataclasses import dataclass, replace
 
 import numpy as np
@@ -28,6 +29,7 @@ from .twins import (
     _continuum_4000,
     _divide,
     _host_features,
+    _line_flux_matrix,
     _nearest,
     _nuclear_4000,
     _nuclear_amplitudes,
@@ -214,11 +216,21 @@ def inject_nuclei(
     match_config: MatchConfig,
     config: InjectionConfig,
     rng,
+    nuclear_line_flux: Mapping[str, object] | None = None,
 ) -> InjectionResult:
     """Inject optical nuclei, perturb the optical recovery, and predict excesses.
 
     Input scalars broadcast over controls. Arrays must follow control row
     order. Setting c_true to negative infinity gives exactly zero thermal flux.
+
+    `nuclear_line_flux` optionally maps g/r/z band names to broad-line
+    equivalent fluxes in AB-equivalent nanomaggies (scalars or arrays in
+    control row order; see `qsokit.sed.photon.line_band_fnu_nmgy`). The line
+    flux is added to both the injected and the recovered amplitude without
+    `nuclear_scale` or recovery scatter, which apply to the continuum only;
+    the D4000 dilution uses the continuum only. `true_amplitude_r` then
+    includes the line contribution. Omitting it reproduces the
+    continuum-only behavior exactly.
     """
     z = _redshift(controls)
     total_keys = [f"flux_{band}" for band in OPTICAL_BANDS]
@@ -243,15 +255,21 @@ def inject_nuclei(
     total = controls.frame[total_keys].to_numpy(dtype=float)
     fiber = controls.frame[fiber_keys].to_numpy(dtype=float)
     unit = replace(optical_config, nuclear_scale=1.0)
-    amp = _nuclear_amplitudes(z, log_l, cosmology, unit)
+    cont = _nuclear_amplitudes(z, log_l, cosmology, unit)
     estimate = (
-        amp
+        cont
         if recovery_log_l5100 is None
         else _nuclear_amplitudes(z, recovery, cosmology, unit)
     )
+    line = (
+        None
+        if nuclear_line_flux is None
+        else _line_flux_matrix(nuclear_line_flux, len(controls))
+    )
+    amp = cont if line is None else cont + line
     injected_fiber = fiber + unit.fiber_fraction * amp
     host4000 = _continuum_4000(fiber, z, unit)
-    near_break = unit.fiber_fraction * _nuclear_4000(amp, z, unit)
+    near_break = unit.fiber_fraction * _nuclear_4000(cont, z, unit)
     fraction = _divide(near_break, host4000 + near_break)
     dn = controls.frame.get(
         "dn4000", pd.Series(np.nan, index=controls.frame.index)
@@ -263,7 +281,8 @@ def inject_nuclei(
         np.nan,
     )
     amp_error = 10 ** rng.normal(0.0, config.amplitude_error_dex, len(controls))
-    estimate = estimate * (optical_config.nuclear_scale * amp_error[:, None])
+    estimate_cont = estimate * (optical_config.nuclear_scale * amp_error[:, None])
+    estimate = estimate_cont if line is None else estimate_cont + line
     conv = _conversion(z, cosmology, config.w2_wavelength_micron)
     excess_w2 = 10 ** (c + log_l) * conv
     excess_w1 = (
@@ -279,7 +298,8 @@ def inject_nuclei(
         flux_w2=controls.column("flux_w2") + excess_w2,
     )
     features = _force_mask(
-        _host_features(pseudo, z, unit, estimate), config.forced_mask
+        _host_features(pseudo, z, unit, estimate, continuum=estimate_cont),
+        config.forced_mask,
     )
     result = predict_host(
         features,

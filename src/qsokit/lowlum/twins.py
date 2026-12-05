@@ -1,5 +1,6 @@
 """Optical nuclear subtraction and redshift-limited host twins."""
 
+from collections.abc import Mapping
 from dataclasses import dataclass
 
 import numpy as np
@@ -118,26 +119,66 @@ def _nuclear_amplitudes(z, log_l5100, cosmology, config):
     return observed_lnu[:, None] * slope / AB_NMGY_CGS * config.nuclear_scale
 
 
+def _line_flux_matrix(line_flux, n):
+    """Broadcast caller-supplied per-band line fluxes (nmgy) to (n, 3)."""
+    if not isinstance(line_flux, Mapping):
+        raise ContractError("nuclear line flux must map g/r/z bands to values")
+    unknown = set(line_flux) - set(OPTICAL_BANDS)
+    if unknown:
+        raise ContractError(f"Unknown nuclear line bands: {sorted(unknown)}")
+    line = np.zeros((n, len(OPTICAL_BANDS)))
+    for band, values in line_flux.items():
+        arr = np.broadcast_to(np.asarray(values, dtype=float), (n,))
+        if not (np.isfinite(arr) & (arr >= 0)).all():
+            raise ContractError(
+                f"Nuclear line flux in band {band!r} must be finite and >= 0"
+            )
+        line[:, OPTICAL_BANDS.index(band)] = arr
+    return line
+
+
 def host_features(
     sources: SourceTable,
     *,
     cosmology: Cosmology,
     config: OpticalConfig,
     nuclear_log_l5100_key: str | None,
+    nuclear_line_flux_keys: Mapping[str, str] | None = None,
 ) -> SourceTable:
     """Prepare host optical features from already corrected fluxes.
 
     The two aperture fractions describe point-source throughput inside and
     outside the aperture for the caller's seeing and PSF. Pure controls pass
     `nuclear_log_l5100_key=None`. Output D4000 is the inferred host value.
+
+    `nuclear_line_flux_keys` optionally maps g/r/z band names to columns of
+    broad-line equivalent flux in AB-equivalent nanomaggies (see
+    `qsokit.sed.photon.line_band_fnu_nmgy`). The line flux is added to the
+    continuum amplitude for outer-flux and concentration subtraction, without
+    `nuclear_scale`; the D4000 nuclear fraction uses the continuum only.
+    Omitting it reproduces the continuum-only behavior exactly.
     """
     z = _redshift(sources)
     amplitude = None
+    continuum = None
     if nuclear_log_l5100_key is not None:
         _require(sources, [nuclear_log_l5100_key], context="host-feature")
         log_l5100 = sources.column(nuclear_log_l5100_key).astype(float, copy=False)
-        amplitude = _nuclear_amplitudes(z, log_l5100, cosmology, config)
-    return _host_features(sources, z, config, amplitude)
+        continuum = _nuclear_amplitudes(z, log_l5100, cosmology, config)
+        amplitude = continuum
+    if nuclear_line_flux_keys is not None:
+        if not isinstance(nuclear_line_flux_keys, Mapping):
+            raise ContractError("nuclear_line_flux_keys must map band names to columns")
+        _require(sources, list(nuclear_line_flux_keys.values()), context="host-feature")
+        columns = {
+            band: sources.frame[column].to_numpy(dtype=float, na_value=np.nan)
+            for band, column in nuclear_line_flux_keys.items()
+        }
+        line = _line_flux_matrix(columns, len(sources))
+        if continuum is None:
+            continuum = np.zeros_like(line)
+        amplitude = line if amplitude is None else amplitude + line
+    return _host_features(sources, z, config, amplitude, continuum=continuum)
 
 
 def _continuum_4000(fiber, z, config):
@@ -151,7 +192,7 @@ def _nuclear_4000(amplitude, z, config):
     return amplitude[:, 0] * (4000.0 * (1.0 + z) / g) ** -config.fnu_power
 
 
-def _host_features(sources, z, config, amplitude):
+def _host_features(sources, z, config, amplitude, *, continuum=None):
     total_keys = [f"flux_{b}" for b in OPTICAL_BANDS]
     fiber_keys = [f"fiber_flux_{b}" for b in OPTICAL_BANDS]
     _require(sources, [*total_keys, *fiber_keys], context="host-feature")
@@ -164,8 +205,9 @@ def _host_features(sources, z, config, amplitude):
         if config.outer_fraction:
             outer -= config.outer_fraction * amplitude
         amp_r = amplitude[:, 1]
+        cont = amplitude if continuum is None else continuum
         fraction_4000 = _divide(
-            config.fiber_fraction * _nuclear_4000(amplitude, z, config),
+            config.fiber_fraction * _nuclear_4000(cont, z, config),
             _continuum_4000(fiber, z, config),
         )
         fraction_4000 = np.where(np.all(amplitude == 0.0, axis=1), 0.0, fraction_4000)

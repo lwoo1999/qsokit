@@ -67,6 +67,60 @@ controls after the same optical nuclear injection and masking used in
 recovery. Withhold per-source results in layers where the configured gates
 fail. Numerical convergence alone does not establish that a gate has passed.
 
+## Broad emission lines in the optical bands
+
+The point-source model behind `nuclear_log_l5100_key` is a pure power-law
+continuum. When a broad emission line redshifts into one of the optical
+bands (for example broad Hα into z, or broad Hβ and [O III]λ5007 into r
+near z ≈ 0.3 for DECam-like filters), the continuum alone underestimates
+the nuclear light in that band. Convert measured line fluxes to per-band
+equivalent fluxes and pass them explicitly.
+
+`qsokit.sed.photon.line_band_fnu_nmgy(flux, rest_wavelength_angstrom, z, kernel)`
+returns the AB-equivalent flat Fν in nanomaggies that would produce the same
+line counts in a photon-counting band:
+`<Fν> = F_line λ_obs R(λ_obs) / (c ∫ R dλ/λ)` with `λ_obs = λ_rest (1 + z)`.
+`flux` is the observed integrated line flux in erg s⁻¹ cm⁻², in the same
+extinction convention as the band photometry. `kernel` is a `PhotonKernel`
+such as `decam_grz_kernels()`, `bass_g_kernel()`, `bass_r_kernel()` or
+`mzls_z_kernel()` from `qsokit.sed.photon`; the response is the packaged
+total throughput, and outside it the result is exactly zero. `flux` and `z`
+broadcast against each other.
+
+Pass the converted columns to `host_features` and the converted arrays to
+`inject_nuclei`:
+
+```python
+from qsokit.sed.photon import decam_grz_kernels, line_band_fnu_nmgy
+
+_, r_kernel, z_kernel = decam_grz_kernels()
+agn = agn.assign(
+    ha_nmgy_z=line_band_fnu_nmgy(agn.column("ha_flux"), 6563.0, agn.column("z"), z_kernel),
+    hb_nmgy_r=line_band_fnu_nmgy(agn.column("hb_flux"), 4861.0, agn.column("z"), r_kernel),
+)
+features = twins.host_features(
+    agn,
+    cosmology=cosmo,
+    config=optical,
+    nuclear_log_l5100_key="log_l5100_ha",
+    nuclear_line_flux_keys={"z": "ha_nmgy_z", "r": "hb_nmgy_r"},
+)
+```
+
+Conventions:
+
+- Line fluxes add to the continuum for outer-flux and concentration
+  subtraction. `nuclear_scale` and the injection recovery scatter apply to
+  the continuum only; the line component is treated as known.
+- The D4000 nuclear fraction uses the continuum only, since the lines are
+  not near 4000 Å. The host 4000 Å continuum estimate still interpolates the
+  observed fiber fluxes, so line light in r shifts that estimate slightly.
+- In `inject_nuclei`, `nuclear_line_flux` maps g/r/z band names to scalars or
+  arrays in control row order, and `true_amplitude_r` then includes the line
+  contribution. Draw injected line fluxes from the target sample's empirical
+  line distribution (a caller choice, like the luminosity draws).
+- Omitting the new arguments reproduces the continuum-only behavior exactly.
+
 ## Public API
 
 All routines operate in memory. A caller can serialize the returned tables
@@ -76,11 +130,11 @@ and reports with the standard table and I/O utilities.
 |---|---|---|
 | `lowlum` | `run(agn, controls, *, config)` | `RunResult` with host excess, kernel and validation reports, posteriors, OLS residuals, stratified bins, balance and PPC summaries. |
 | `calibration` | `broad_line_properties(agn, *, cosmology, luminosity_calibration, mass_calibration)` | Source table with line luminosity, Hα-based optical luminosity, and broad-line mass. Pass `gh05_ha` and `gh05_ha_virial` for the named Greene–Ho calibrations. The luminosity proxy assumes the broad component dominates the Hα line. |
-| `twins` | `host_features(sources, *, cosmology, config, nuclear_log_l5100_key)` | Source table with outer flux/colours, host concentration, D4000, mask flags, and estimated nuclear r flux. Pass explicit `None` for pure galaxies. |
+| `twins` | `host_features(sources, *, cosmology, config, nuclear_log_l5100_key, nuclear_line_flux_keys=None)` | Source table with outer flux/colours, host concentration, D4000, mask flags, and estimated nuclear r flux. Pass explicit `None` for pure galaxies. Optional per-band line flux columns (nanomaggies) add to the continuum; see [broad emission lines](#broad-emission-lines-in-the-optical-bands). |
 | `twins` | `predict_host(targets, reference, *, config, bands, return_neighbors)` | `HostPrediction` with aligned per-source values and, when requested, ordered neighbour IDs. Targets and reference are prepared by `host_features`. Use `bands=()` for distances only; when `bands` is nonempty, every reference row must have finite fluxes in the requested bands. |
 | `validate` | `pair_controls(targets, controls, *, config, rng)`, `mask_matched_pairs(pairs, targets, controls, reference, *, match_config)` | Optical pairing keyed by IDs and optional filtering to controls with finite WISE scores under each target's exact mask. |
 | `validate` | `assess_host_null(controls, reference, *, cosmology, config, rng)` | Null, support and pressure report on prepared optical features. |
-| `validate` | `inject_nuclei(controls, reference, *, log_l5100, c_true, recovery_log_l5100, cosmology, optical_config, match_config, config, rng)` | Injected truth and recovered residuals, uncertainties and masks. |
+| `validate` | `inject_nuclei(controls, reference, *, log_l5100, c_true, recovery_log_l5100, cosmology, optical_config, match_config, config, rng, nuclear_line_flux=None)` | Injected truth and recovered residuals, uncertainties and masks. Optional per-band line fluxes (nanomaggies) add to the injected and recovered continuum. |
 | `kernels` | `fit_noise_kernels(controls, reference, pairs, luminosity_by_layer, *, cosmology, optical_config, match_config, injection_config, kernel_config, seed, return_draws)` | Serializable mixture parameters and availability keyed by kernel layer and mask. |
 | `model` | `fit_population(inputs, kernels, *, config, rng)`, `posterior(inputs, kernels, fit, *, grid)` | Fit and uncertainty by group, then aligned `c_hat`, `c_sd`, `lambda_info` and per-source status. |
 | `model` | `linear_summary(inputs, *, config, rng)` | Signed luminosity ratios, optional zero-point subtraction and bootstrap intervals. |
