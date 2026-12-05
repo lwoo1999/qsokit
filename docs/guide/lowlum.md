@@ -1,0 +1,107 @@
+# Low-luminosity AGN W2 excess ratio
+
+**Interface draft.** The signatures below define the intended workflow. The
+calibration and optical twin estimator are the first implementation stages.
+
+The quantity used for ranking is
+`c = log10[ν Lν(W2 excess) / L5100(Hα)]`, with W2 evaluated in the observed
+band. It is a hot-dust covering-factor proxy for ranking within a sample.
+Its zero point cannot be interchanged with the integrated 1–3 µm dust CF.
+The W2 excess can also include warm dust.
+
+## The two input tables
+
+Provide one AGN table and one pure-galaxy control table from the same survey
+and selection regime. Each is a [SourceTable](sources.md), with one row per
+physical source, a unique canonical `source_id`, and no shared ID between
+the tables. IDs beginning with `ext:` are supported. Deduplication, sample
+cuts, control-pool purity, catalog downloads, angular cross-matches and
+survey-specific photometry conversions belong in the caller or an example.
+
+| Columns | Required for | Units and meaning |
+|---|---|---|
+| `source_id`, `z` | Both | Canonical source ID; finite, positive redshift. Selection bounds are caller choices. |
+| `flux_g`, `flux_r`, `flux_z` | Both | Already corrected total flux in AB-equivalent nanomaggies. |
+| `fiber_flux_g`, `fiber_flux_r`, `fiber_flux_z` | Both | Already corrected aperture flux in the same units and filter system. Both tables must use the same aperture definition. |
+| `flux_w1`, `flux_w2`, `ivar_w1`, `ivar_w2` | Both for the full workflow | Already corrected signed linear flux and statistical inverse variance in AB-equivalent nanomaggies and nanomaggies⁻². Convert Vega-scaled flux and errors before entry. Preserve negative flux. |
+| `dn4000` | Optional on either table | Dimensionless narrow D4000 index. A missing value masks this coordinate. Concentration is derived from total and aperture r flux. |
+| `ha_flux`, `ha_fwhm` | AGN line calibration | Broad Hα flux in erg s⁻¹ cm⁻² and FWHM in km s⁻¹. Supply finite positive measurements, or provide precomputed luminosity/mass columns. |
+| `log_l5100_ha`, `log_mbh` | AGN model and bins | The calibration can produce these columns. They are base-10 logs of erg s⁻¹ and solar masses, respectively. |
+| `hb_flux`, `hb_snr` | AGN decrement cells | Broad Hβ in the same flux units as Hα and its signed signal-to-noise ratio. Missing, invalid, or low-significance Hβ is assigned to the nondetection cell. |
+| `role` | Controls for `run` | Caller-assigned reference, kernel-training, or held-out role. Assign disjoint roles by physical source before pairing or injection. |
+| `ra`, `dec` | Optional metadata | ICRS degrees. The core estimator does not match on sky position. |
+
+The caller declares the Galactic-extinction convention for the entire input.
+The package expects the corrected totals, aperture fluxes, and inverse
+variances in that convention. Its numerical routines do not read transmission
+columns or apply Galactic extinction. The single-correction DESI example is
+planned. The example convention's kernels and bin quality have not been
+independently validated.
+
+## Configuration
+
+Configuration records use required keyword fields. Pass a named calibration,
+an Astropy cosmology and the analysis settings explicitly. Stage-specific
+configuration fields listed here are draft contracts for the corresponding
+implementation stage.
+
+| Record | Required fields and purpose |
+|---|---|
+| `OpticalConfig` | `wavelengths_angstrom` (g/r/z), `fnu_power`, `nuclear_scale`, `fiber_fraction`, `outer_fraction`, `max_r_fraction`, `max_4000_fraction`, `nuclear_dn4000`, `dn4000_range`. These specify the point-source spectrum, aperture fractions, and masking thresholds. |
+| `MatchConfig` | `features`, `k`, `dz`, `z_slice`, `chunk_size`, `mad_scale`. Reference dispersion is computed before removing masked dimensions; distances use finite active coordinates and a hard redshift window. |
+| `PairConfig` | `features`, `dz`, `candidates`, `draws`, `repeats`. Sampling is without replacement within each repeat. |
+| `NullConfig` | Matching settings, support quantile, fractional-residual and rank-correlation limits, pressure subset thresholds, false-positive thresholds, and bootstrap count. |
+| `InjectionConfig`, `KernelConfig` | Optical-scatter model, injected luminosities and amplitudes, candidate mixture sizes, exact-mask sample minima and fallback policy, mixture optimizer settings, and seed schedule. |
+| `FitConfig` | Kernel-layer and fit-group definitions, W2 wavelength, Gaussian prior family, quadrature grid and low tail, optimizer and bounds, starts, bootstrap count and workers. The first version uses an intercept-only population mean. |
+| `LinearConfig` | Grouping, trimming fraction, inverse-variance weight cap, optional additive zero-point convention and bootstrap count. |
+| `CellConfig`, `OLSConfig`, `BalanceConfig` | Fit-group key, host/decrement columns, Hβ detection threshold, host/decrement cell counts, regression design and bootstrap settings, balance limits. |
+| `PPCConfig` | Truth conventions, optional equivalent-width scatter, bin settings and metrics. The caller supplies seeds. |
+| `RunConfig` | All component configurations, cosmology, calibrations, Galactic-extinction convention label, sample/role definitions and independent random streams. |
+
+Reference settings for a worked example may use 30 twins, a redshift
+window of ±0.005, a pure-control median fractional residual of at most
+0.03 in magnitude and residual rank correlations below 0.10 in magnitude.
+A held-out zero-amplitude check can use LR < 4 and a 95% upper limit on μ
+at least 1.5 dex below the injection reference. Treat these as example
+inputs for validation, with no package defaults. Build kernels from your own
+controls after the same optical nuclear injection and masking used in
+recovery. Withhold per-source results in layers where the configured gates
+fail. Numerical convergence alone does not establish that a gate has passed.
+
+## Planned public API
+
+All routines operate in memory. A caller can serialize the returned tables
+and reports with the standard table and I/O utilities.
+
+| Module | Signature | Result |
+|---|---|---|
+| `lowlum` | `run(agn, controls, *, config)` | Pipeline result with host excess, kernel and validation reports, eligible posteriors, balance and bin-quality summaries. |
+| `calibration` | `broad_line_properties(agn, *, cosmology, luminosity_calibration, mass_calibration)` | Source table with line luminosity, Hα-based optical luminosity, and broad-line mass. The named Greene–Ho calibrations apply to broad lines. |
+| `twins` | `host_features(sources, *, cosmology, config, nuclear_log_l5100_key)` | Source table with outer flux/colours, host concentration, D4000, mask flags, and estimated nuclear r flux. Pass explicit `None` for pure galaxies. |
+| `twins` | `predict_host(targets, reference, *, config, bands, return_neighbors)` | `HostPrediction` with aligned per-source values and, when requested, ordered neighbour IDs. Targets and reference are prepared by `host_features`. |
+| `validate` | `pair_controls(targets, controls, *, config, rng)`, `assess_host_null(controls, reference, *, config, rng)` | Optical pairing keyed by IDs, or a null/support/pressure report. |
+| `validate` | `inject_nuclei(controls, reference, *, signal_by_source, optical_config, match_config, injection_config, rng)` | Injected truth and recovered residuals, uncertainties and masks. |
+| `kernels` | `fit_noise_kernels(controls, reference, pairs, luminosity_by_layer, *, optical_config, match_config, kernel_config, rng)` | Serializable mixture parameters and availability keyed by kernel layer and mask. |
+| `model` | `fit_population(inputs, kernels, *, config, rng)`, `posterior(inputs, kernels, fit, *, grid)` | Fit and uncertainty by group, then aligned `c_hat`, `c_sd`, `lambda_info` and per-source status. |
+| `model` | `linear_summary(inputs, *, config, rng)` | Signed luminosity ratios, optional zero-point subtraction and bootstrap intervals. |
+| `validate` | `check_recovery(heldout, reference, kernels, *, configs, seeds)` | Zero-amplitude and injection outcomes on physically independent controls. |
+| `bins` | `make_cells(sources, *, config)`, `residualize(sources, *, value_key, covariate_keys, group_key, config, rng)` | Host/decrement cells and regression residuals by source ID, with coefficients by fit group. |
+| `bins` | `assign_bins(sources, *, value_key, cell_key, group_key, n_fine, merge_factor, eligible_key)` | Fine bins within group and cell, adjacent coarse bins, and unions of like-numbered bins across groups. |
+| `validate` | `assess_balance(sources, *, bin_keys, config, rng)`, `posterior_predictive(inputs, kernels, fit, cells, *, fit_config, ppc_config, seeds)` | Bin balance and posterior-predictive rank, classification and calibration metrics. |
+
+Twin matching scales each neighbour's flux by the target-to-neighbour outer
+r flux ratio. The median scaled flux estimates the host, and the scaled
+median absolute deviation describes its uncertainty. The per-band output
+includes `host_*`, `sigma_host_*`, `excess_*`, `sigma_tot_*`, `s_*` and
+`f_*`. A match also includes the kth distance and bit mask (1 for masked
+concentration, 2 for masked D4000). Invalid outer flux and insufficient
+neighbour support leave the relevant estimates missing; the output retains
+the input source. In a tie, supply the same reference order to reproduce
+the neighbour query. Bin ties use the source order in the respective cell.
+
+The signed residual and its total error go into the population likelihood,
+including measurements below detection threshold. Separate `kernel_layer`
+and `fit_group` identifiers allow a group to use several sublayer kernels
+with one population prior. Valid sources require their own layer/mask
+kernel. Build these kernels in the declared photometry convention, and keep
+the held-out validation role separate by physical identity.
