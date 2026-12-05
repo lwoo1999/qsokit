@@ -7,19 +7,19 @@
 仓库目前是私有的，需要先被邀请为协作者，并在 GitHub 账户里配置好 SSH key。
 
 ```bash
-uv add "qsokit @ git+ssh://git@github.com/lwoo1999/qsokit@v0.4.1"
+uv add "qsokit @ git+ssh://git@github.com/lwoo1999/qsokit@v0.5.0"
 ```
 
 没有配 SSH key、用 HTTPS 登录 GitHub（例如 `gh auth login` 之后）的话，把地址换成 HTTPS：
 
 ```bash
-uv add "qsokit @ git+https://github.com/lwoo1999/qsokit@v0.4.1"
+uv add "qsokit @ git+https://github.com/lwoo1999/qsokit@v0.5.0"
 ```
 
 固定到某个 tag，可以保证结果可复现。不用 uv 项目管理时，可以改用：
 
 ```bash
-uv pip install "qsokit @ git+ssh://git@github.com/lwoo1999/qsokit@v0.4.1"
+uv pip install "qsokit @ git+ssh://git@github.com/lwoo1999/qsokit@v0.5.0"
 ```
 
 可选依赖：
@@ -29,7 +29,7 @@ uv pip install "qsokit @ git+ssh://git@github.com/lwoo1999/qsokit@v0.4.1"
 | `mcmc` | `qsokit.spectra.lines` 里谱线的 MCMC 拟合（`emcee`） |
 | `dev` | 运行测试和 ruff |
 
-带 extra 安装：`uv add "qsokit[mcmc] @ git+ssh://git@github.com/lwoo1999/qsokit@v0.4.1"`。
+带 extra 安装：`uv add "qsokit[mcmc] @ git+ssh://git@github.com/lwoo1999/qsokit@v0.5.0"`。
 
 ## 从源码开发
 

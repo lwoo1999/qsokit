@@ -11,7 +11,8 @@ in as keyword arguments. There are no data paths in this package.
 
 **Documentation / 文档：** [docs/guide/](docs/guide/README.md) — install, quickstart,
 source IDs, photometry table format, W3/W4 forced photometry, SED model, output
-columns and status codes. Runnable scripts: [examples/](examples/README.md).
+columns and status codes, and the low-luminosity AGN W2 excess-ratio workflow
+([docs/guide/lowlum.md](docs/guide/lowlum.md)). Runnable scripts: [examples/](examples/README.md).
 
 ## Quickstart: fit your own sources
 
@@ -87,9 +88,9 @@ Dust models, filter response curves and Fe II templates ship under
 As a dependency (private repository; needs collaborator access and an SSH key):
 
 ```bash
-uv add "qsokit @ git+ssh://git@github.com/lwoo1999/qsokit@v0.4.1"
+uv add "qsokit @ git+ssh://git@github.com/lwoo1999/qsokit@v0.5.0"
 # or over HTTPS after `gh auth login`:
-uv add "qsokit @ git+https://github.com/lwoo1999/qsokit@v0.4.1"
+uv add "qsokit @ git+https://github.com/lwoo1999/qsokit@v0.5.0"
 ```
 
 For development:

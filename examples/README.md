@@ -182,3 +182,19 @@ QSOKIT_NETWORK_TESTS=1 uv run --no-project --python .venv/bin/python python -m p
 The normal suite injects the recorded TAP CSV and never requests the network.
 The opt-in test alone contacts Data Lab and runs the real three-source example
 01. / 常规测试注入已记录 CSV、完全离线；只有显式 opt-in 的测试访问 Data Lab。
+
+## Low-luminosity AGN W2 excess ratio / 低光度 AGN 的 W2 超额比
+
+```bash
+python examples/lowlum_desi/quickstart.py
+```
+
+Runs the `qsokit.lowlum` workflow offline on synthetic DESI-like tables:
+optical host twins, noise kernels from your own controls, held-out null and
+injection checks, population posteriors and stratified bins. See
+[lowlum_desi/README.md](lowlum_desi/README.md) for building the two input
+tables from DESI DR1 files and [the guide](../docs/guide/lowlum.md) for the
+contract. The output ratio is a ranking proxy within the analysed sample.
+
+用合成的类 DESI 表离线跑通 `qsokit.lowlum`：光学双胞胎扣宿主、用自己的对照池建误差核、
+留出零检验与注入检验、群体后验和分层分档。输出量只用于样本内排序。

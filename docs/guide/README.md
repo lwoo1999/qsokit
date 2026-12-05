@@ -16,6 +16,7 @@ qsokit 是类星体巡天分析的共用方法库，代码来自已经跑过生�
 | 取测光、自带测光、测光表格式 | [photometry.md](photometry.md) |
 | 做 W3/W4 强制测光 | [w34_forced.md](w34_forced.md) |
 | 理解 SED 模型、输出列和状态码 | [sed_cf.md](sed_cf.md) |
+| 低光度 AGN：扣宿主后的 W2 超额比（热尘 CF 的排序代理）、误差核、分档 | [lowlum.md](lowlum.md) |
 | 其他模块（FIR 叠加、光谱、星表读取等） | [modules.md](modules.md) |
 
 能直接运行的脚本在 [`examples/`](../../examples/README.md)。
