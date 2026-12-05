@@ -22,6 +22,26 @@
       }
     ],
     [
+      "AB_NMGY_CGS",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3a0703a2643731b7"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
       "ALLWISE_DN_MAGZP",
       {
         "tag": "dict",
@@ -238,6 +258,26 @@
       }
     ],
     [
+      "C_ANGSTROM_S",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "43c4cd6242cb27f4"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
       "C_CM_S",
       {
         "tag": "dict",
@@ -374,6 +414,166 @@
                       }
                     ]
                   ]
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "GH05_L5100_PIVOT_LOG_ERG_S",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "4046000000000000"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "GH05_LHA_NORM_ERG_S",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "48ce222e8266d27f"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "GH05_LHA_POWER",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3ff283126e978d50"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "GH05_MASS_FWHM_PIVOT_KM_S",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "408f400000000000"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "GH05_MASS_FWHM_POWER",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "40007ae147ae147b"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "GH05_MASS_LHA_PIVOT_LOG_ERG_S",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "4045000000000000"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "GH05_MASS_LHA_POWER",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "3fe199999999999a"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    [
+      "GH05_MASS_NORM_MSUN",
+      {
+        "tag": "dict",
+        "items": [
+          [
+            "line_1_23",
+            {
+              "tag": "list",
+              "items": [
+                {
+                  "tag": "float",
+                  "bits": "413e848000000000"
                 }
               ]
             }

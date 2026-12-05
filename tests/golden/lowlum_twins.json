@@ -1,0 +1,7 @@
+{
+  "source_id": "ext:target",
+  "neighbors": ["ext:ref1", "ext:ref2"],
+  "host_w2": 30.0,
+  "sigma_host_w2": 14.825999999999999,
+  "excess_w2": -10.0
+}
