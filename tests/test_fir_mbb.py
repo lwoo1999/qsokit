@@ -160,5 +160,18 @@ def test_mbb_matches_frozen():
         template_idx=TEMPLATE,
         cosmo=Planck18,
     )
-    same(resid, golden("line_213_17"), rtol=1e-3)
+    frozen_resid = golden("line_213_17")
+    # The noiseless cold-only fit has pulls of order 1e-8. Compare differences
+    # in units of the fitted error to avoid dividing by a near-zero residual.
+    # Keep the bound to 1e-9 sigma, also for the residual in flux units.
+    for actual, expected in zip(resid["bands"], frozen_resid["bands"], strict=True):
+        fit_error = expected["fit_err_mJy"]
+        same(
+            actual.pop("resid_mJy"),
+            expected.pop("resid_mJy"),
+            rtol=0,
+            atol=1e-9 * fit_error if fit_error is not None else 0,
+        )
+        same(actual.pop("pull_fit"), expected.pop("pull_fit"), rtol=0, atol=1e-9)
+    same(resid, frozen_resid, rtol=1e-3)
     golden.finish()

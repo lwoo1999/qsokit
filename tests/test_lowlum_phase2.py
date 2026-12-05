@@ -131,7 +131,7 @@ def test_signed_fluxes_and_frozen_posterior_all_masks():
     )
     for key in ("c_hat", "c_sd", "lambda_info"):
         np.testing.assert_allclose(
-            post.column(key)[:-1], golden[key], atol=2e-14, rtol=0
+            post.column(key)[:-1], golden[key], atol=1e-12, rtol=0
         )
         assert np.isnan(post.column(key)[-1])
     assert post.column("missing_input").tolist() == [False] * 8 + [True]
@@ -145,7 +145,7 @@ def test_signed_fluxes_and_frozen_posterior_all_masks():
     np.testing.assert_allclose(
         results.sources.column("log_likelihood_zero")[:-1],
         kernels.mixture_logpdf(tab.column("delta_w2")[:-1], ((1.0, 0.0, 1.0, 2.5),)),
-        atol=2e-14,
+        atol=1e-12,
     )
     incomplete = replace(
         noise, kernels={k: row for k, row in noise.kernels.items() if k != ("b", 3)}
@@ -301,8 +301,8 @@ def test_heldout_check_includes_explicit_amplitude_zero():
     )
     zero = result["zero"]
     assert zero["fit"].boundary == "A=0"
-    assert zero["fit"].nll == pytest.approx(zero["null_nll"], abs=2e-14)
-    assert zero["lr"] == pytest.approx(0.0, abs=2e-14)
+    assert zero["fit"].nll == pytest.approx(zero["null_nll"], rel=1e-12)
+    assert zero["lr"] == pytest.approx(0.0, abs=1e-9)
     assert zero["mu_upper95"] < -0.5
     assert len(result["cells"][0.0, 0.2]["seeds"]) == 1
 

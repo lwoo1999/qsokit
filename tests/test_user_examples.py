@@ -23,20 +23,24 @@ def test_coordinate_replay_and_own_photometry_keep_missing_sources_and_equal_cf(
     sources.loc[len(sources)] = ["no-catalog", 180.0, 60.0, 1.0]
     sources.to_csv(source_file, index=False)
     recorded = pd.read_csv(ROOT / "tests/data/ls_dr9_quasars.csv")
+    coordinate_dir = tmp_path / "coordinates"
     coordinate = example("01_sed_cf_from_coordinates.py")(
         [
             str(source_file),
             "--out-dir",
-            str(tmp_path / "coordinates"),
+            str(coordinate_dir),
             "--n-workers",
             "1",
         ],
         tap=lambda query, **kwargs: recorded.copy(),
     )
+    # Replay the photometry actually fitted above. The bundled CSV was
+    # generated on a different platform, where the optical correction can
+    # differ by an ulp before either route reaches the fitter.
     own = example("02_sed_cf_own_photometry.py")(
         [
             str(source_file),
-            str(ROOT / "examples/data/photometry_long.csv"),
+            str(coordinate_dir / "photometry_long.csv"),
             "--out-dir",
             str(tmp_path / "own"),
             "--n-workers",
@@ -65,7 +69,7 @@ def test_coordinate_replay_and_own_photometry_keep_missing_sources_and_equal_cf(
             coordinate[col].to_numpy(float).view(np.uint64),
             own[col].to_numpy(float).view(np.uint64),
         )
-    matches = pd.read_parquet(tmp_path / "coordinates/ls_dr9_matches.parquet")
+    matches = pd.read_parquet(coordinate_dir / "ls_dr9_matches.parquet")
     assert matches.matched.tolist() == [True, True, True, False]
     assert matches.ls_id.iloc[:3].tolist() == [
         9906620662284445,
