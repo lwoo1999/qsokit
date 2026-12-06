@@ -6,7 +6,7 @@ from hashlib import sha256
 
 import numpy as np
 from scipy.optimize import minimize
-from scipy.special import gammaln
+from scipy.special import betaln
 
 from qsokit.errors import ContractError
 from qsokit.table import SourceTable
@@ -146,6 +146,17 @@ class KernelFit:
     draws: dict[tuple[str, int | None, str], SourceTable]
 
 
+def _student_t_lognorm(nu):
+    """Log normalization of the unit Student-t density.
+
+    Uses -log B(nu/2, 1/2) - log(nu)/2, which equals
+    log Gamma((nu+1)/2) - log Gamma(nu/2) - log(nu*pi)/2 but stays accurate
+    for very large nu, where the difference of two log-gamma values cancels.
+    """
+    nu = np.asarray(nu, float)
+    return -betaln(nu / 2, 0.5) - 0.5 * np.log(nu)
+
+
 def mixture_logpdf(s, params):
     """Return log density in standardized flux residuals."""
     s = np.asarray(s, float)
@@ -153,11 +164,7 @@ def mixture_logpdf(s, params):
     for w, mu, sigma, nu in params:
         z = (s - mu) / sigma
         logt = (
-            gammaln((nu + 1) / 2)
-            - gammaln(nu / 2)
-            - 0.5 * np.log(nu * np.pi)
-            - np.log(sigma)
-            - (nu + 1) / 2 * np.log1p(z**2 / nu)
+            _student_t_lognorm(nu) - np.log(sigma) - (nu + 1) / 2 * np.log1p(z**2 / nu)
         )
         out = np.logaddexp(out, np.log(w) + logt)
     return out
